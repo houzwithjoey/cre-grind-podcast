@@ -1,0 +1,300 @@
+# EPISODE 2 — Retail: Grocery Anchors, Triple Net Leases, and Why Retail Is Quietly Winning
+# COLD OPEN
+MAYA: Here's a number that doesn't fit the story everybody tells about retail. In the third quarter of this year, the amount of new retail space finished across the entire United States over the past twelve months was seven point four million square feet. That's the lowest on record. For comparison, back in the mid two thousands, the country was adding that much in a few weeks.
+
+DEV: And at the same time, the big shopping center landlords are posting the highest occupancy they've ever had. Kimco, one of the largest owners of grocery-anchored centers in the country, just reported ninety-six point six percent leased, the highest in its history. Regency Centers reported ninety-seven percent. When Kimco signs a brand new lease on a space that was vacant, the rent is coming in more than thirty percent above what the last tenant paid. They've been above thirty percent for twenty straight quarters.
+
+MAYA: So for fifteen years the headline was "the retail apocalypse." And quietly, the best part of retail turned into one of the tightest property types in the country.
+
+DEV: The best part of retail. That qualifier matters. Because in the same month, the C M B S delinquency rate on retail loans jumped by the most of any property type, and a couple of big malls right here in New Jersey got sent to special servicing. So today is really about the split. Why the grocery-anchored center down the street is a lender's favorite borrower, and why the mall ten miles away might be a special servicer's problem.
+
+[MUSIC]
+
+# INTRO
+MAYA: Welcome back to The CRE Grind, one commercial real estate topic per episode, deep enough to talk about in an interview. I'm Maya.
+
+DEV: And I'm Dev. Longtime lender, and later on, a special servicer, which means I spent a lot of years looking at retail from the bottom of the capital stack up.
+
+MAYA: Last week we built the capital stack on a Jersey City apartment deal. This week we're doing our first asset type, and it's retail. Here's the plan. First, the market right now: vacancy, rents, construction, and why the numbers look so strong. Second, the anatomy of a grocery-anchored shopping center and the triple net lease, using one example center we'll carry all the way through. Third, the lender's view: how you size a loan on that center, and what happens to the numbers if the grocery store leaves. That's the part interviewers love. And fourth, single-tenant net lease, the drive-through pads and pharmacies that trade like bonds, plus a quick look at Texas. Then the five things to remember.
+
+DEV: And the one idea I want people to walk away with is this: in retail, you're not really underwriting a building. You're underwriting a set of leases, and one lease in particular.
+
+# SEGMENT 1 — WHY RETAIL IS QUIETLY WINNING
+MAYA: Let's start with the scoreboard. What do the national numbers actually say right now?
+
+DEV: The cleanest snapshot is CBRE's third quarter report. Retail availability, which is space that's being marketed for lease, was four point eight percent. It's been stuck between four point seven and four point nine percent since the end of twenty twenty-two. That's about as tight as retail has ever been measured. Net absorption, meaning space tenants moved into minus space they moved out of, was positive nine point six million square feet. That's the fifth straight positive quarter. And average asking rent was up about two and a half percent from a year ago, to just under twenty-five dollars a square foot.
+
+MAYA: And other brokers agree?
+
+DEV: They measure it differently, so the numbers don't match exactly, but the direction is the same. Colliers had national retail vacancy at four point three percent, near an all-time low, with shopping centers at five point four and malls at eight point two. Cushman and Wakefield uses a broader definition and gets closer to six percent. The point isn't the decimal. The point is that every shop worth having is mostly full.
+
+MAYA: Okay, but why? We've all watched stores shut down. Online shopping didn't go away.
+
+DEV: Three reasons, and the first one is the big one. Nobody has built anything. After the financial crisis, retail construction basically stopped, and it never came back. That seven point four million square feet over twelve months I mentioned is a rounding error on a national inventory of billions of square feet. And now construction costs and labor shortages make it even harder. If you want new space today, the rent you'd need to justify building it is way above what existing centers charge. So existing centers have pricing power.
+
+MAYA: Supply is the story, not demand.
+
+DEV: Supply is most of the story. The second reason is that the weak tenants already left. The stores that were going to die mostly died in the last decade, through a long run of bankruptcies. What's left is a tenant base that's been through a stress test. Coresight counted ten retail bankruptcies through the middle of this year, versus thirty-two at the same point last year. Store closures were down about forty-four percent year over year.
+
+MAYA: And the third?
+
+DEV: The third is what kind of retail survived. Think about the businesses that can't be replaced by a delivery box. Groceries, especially perishables. The pharmacy. Your nail salon, your barber, your dentist, the urgent care clinic, the gym, the fast-casual restaurant. The industry calls this needs-based or service retail. People go there every week, often several times a week. That traffic is what makes the grocery-anchored center work.
+
+MAYA: So retail isn't one asset class. It's several.
+
+DEV: At least four, and lenders treat them very differently. Grocery-anchored neighborhood centers, which are the stars right now. Power centers with big boxes like the home stores and off-price apparel. Single-tenant net lease, which we'll get to in segment four. And enclosed regional malls, which are a world of their own. The best malls, the class A ones, are doing fine. The commodity malls are where the C M B S pain is.
+
+MAYA: Give me that pain with numbers.
+
+DEV: Trepp's October report had the overall C M B S delinquency rate at seven point eight seven percent. Retail was seven point two one, up sixty-three basis points in one month, the biggest jump of any property type. And over the summer, Trepp's retail special servicing rate was above thirteen and a half percent. A lot of that was regional malls that hit their maturity dates and couldn't refinance.
+
+MAYA: And some of those are local.
+
+DEV: Two in New Jersey. A two hundred thirty-five million dollar C M B S loan on Bridgewater Commons, a big mall in Somerset County, was sent to special servicing because it couldn't meet the debt yield test it needed to extend the loan. The borrower had already sold off a piece of the property for about fifty-four million to pay the loan down, and it still wasn't enough. And a one hundred eighty million dollar loan on Quaker Bridge Mall, near Princeton, moved to special servicing after it didn't pay off at its May maturity.
+
+MAYA: So the mall can be full of shoppers and still be in trouble.
+
+DEV: Because the problem is the debt, not the parking lot. A loan written ten years ago at a low rate, on income that's lower today, can't be refinanced at today's rates. The ten-year Treasury finished around four point eight six percent in early November. That's a very different world from the one those loans were written in. We'll come back to this exact math on our own center in segment three.
+
+MAYA: Before we leave the scoreboard, what are investors paying?
+
+DEV: For grocery-anchored centers, JLL's tracker had average cap rates around six point seven percent at the end of last year, and the best centers in the best markets trade in the low to mid fives. Weaker centers with a regional grocer and shorter leases are seven and up. And capital is picky. CBRE had retail investment volume down about six percent year over year in the third quarter, at about sixteen point eight billion dollars. Buyers want the good stuff, and there isn't much of it for sale.
+
+[MUSIC]
+
+# SEGMENT 2 — ANATOMY OF A GROCERY-ANCHORED CENTER
+MAYA: Let's build our example. Give me a center.
+
+DEV: We're in Edison, New Jersey, Middlesex County, along one of the big state highways. We'll call it Brook Commons. It's a hundred thousand square feet of leasable space, what the industry calls G L A, gross leasable area. It has three pieces. First, the anchor: a fifty-five thousand square foot supermarket. Think of a ShopRite, a Stop and Shop, a Wegmans in a bigger format. Second, forty thousand square feet of in-line shop space, the strip of smaller stores attached to the grocer. And third, one pad site out by the road, five thousand square feet, ground leased to a bank with a drive-through.
+
+MAYA: Let's do the rent roll.
+
+DEV: The grocer pays fifteen dollars a square foot, triple net. Fifty-five thousand times fifteen is eight hundred twenty-five thousand dollars a year. The shop space rents for thirty-four dollars a square foot, and it's ninety-two percent leased. Forty thousand times ninety-two percent is thirty-six thousand eight hundred square feet occupied. Times thirty-four is about one point two five million dollars. And the bank on the pad pays two hundred thousand a year in ground rent. Add it up and base rent is about two point two eight million dollars.
+
+MAYA: Wait. The grocer is more than half the building, and it pays fifteen dollars, while the shops pay thirty-four? That seems backwards.
+
+DEV: It's the most important idea in shopping center economics. The grocer is the reason anyone comes. It drives the traffic, so it gets a deal. The landlord makes its real money on the small shops, who pay a premium to be next to that traffic. The nail salon is paying thirty-four dollars a foot for the privilege of being next to the supermarket that pays fifteen.
+
+MAYA: So in our center, what share of base rent comes from the grocer?
+
+DEV: Eight twenty-five out of two point two eight million. About thirty-six percent. Hold onto that number, because in segment three we're going to find out the grocer is worth a lot more than thirty-six percent of the value.
+
+MAYA: Now explain triple net. We say it constantly, and I want the real mechanics.
+
+DEV: In a triple net lease, the tenant pays base rent plus its share of the three big property costs: real estate taxes, insurance, and common area maintenance, which everyone calls CAM. CAM is everything that keeps the shared parts of the center running. Parking lot, snow removal, landscaping, lighting, security, and usually a management or administrative fee on top.
+
+MAYA: And the share is based on square feet.
+
+DEV: Pro rata, yes. A tenant with three thousand square feet in a hundred thousand square foot center pays three percent of the pool. At Brook Commons, let's say taxes, insurance and CAM together run twelve dollars a square foot. That's high nationally, but this is New Jersey, where property taxes are among the highest in the country. So the total pool is one point two million dollars a year, and in a perfect world the tenants reimburse all of it.
+
+MAYA: But it's not a perfect world.
+
+DEV: It never is, and this is where junior analysts get burned. There are three leaks. The first is vacancy. Eight percent of the shop space is empty, three thousand two hundred square feet. Nobody is paying the twelve dollars on that space, so the landlord eats it. That's about thirty-eight thousand dollars.
+
+MAYA: Second?
+
+DEV: Caps. Big anchors negotiate caps on what they'll pay. Our grocer's lease caps its CAM contribution at three dollars a foot, even though its true share of CAM is four. That's a dollar a foot on fifty-five thousand feet, fifty-five thousand dollars a year the landlord can't recover. And third, there are costs that aren't recoverable at all, like asset management, leasing legal fees, and some of the landlord's overhead. Call it seventy-five thousand. Then lenders want you to set aside reserves for the roof and the parking lot, about twenty cents a foot, another twenty thousand.
+
+MAYA: So net operating income is?
+
+DEV: Two point two eight million of base rent, minus about thirty-eight thousand of vacancy leakage, fifty-five thousand from the anchor's cap, seventy-five thousand non-recoverable, and twenty thousand in reserves. N O I lands at about two point oh nine million dollars.
+
+MAYA: So "triple net" doesn't mean the landlord pays nothing.
+
+DEV: It means the landlord pays a lot less. But the difference between a lease that says triple net and the N O I you actually collect is exactly where diligence happens. When I was a lender, the first thing I'd ask for was the CAM reconciliation, the year-end true-up of what tenants were billed versus what they actually owed. That tells you whether the landlord is really recovering what the rent roll says it is.
+
+MAYA: What else is in a grocery lease that I need to know?
+
+DEV: Four clauses. And if you can talk about these four in an interview, you sound like you've actually gone through a lease. First, the term and the options. A typical grocery lease is a twenty-year initial term with several five-year renewal options. The options belong to the tenant. That's important. The landlord can't make the grocer stay, but the grocer can choose to stay, usually at a pre-set rent bump, maybe ten percent every five years.
+
+MAYA: Ten percent every five years is what per year?
+
+DEV: About one point nine percent a year. Which, by the way, is below inflation in most recent years. The grocer's lease is a long, cheap, sticky lease. Great for stability, not great for growth. The growth in a center comes from the shop space, where leases are shorter, five to ten years, and roll to market. That's where Kimco's and Regency's leasing spreads come from.
+
+MAYA: Second clause?
+
+DEV: Go-dark rights. Most anchor leases have what's called an operating covenant, or more often, they don't. Many big grocers have the right to stop operating the store while continuing to pay rent. That's called going dark. The tenant decides the store isn't worth running, shuts the doors, and keeps mailing the rent check, often to keep a competitor out of the space.
+
+MAYA: Why would the landlord care, if the check still comes?
+
+DEV: Because of clause three, co-tenancy. The small shop tenants signed their leases because the grocer was there. So their leases often say: if the anchor stops operating, I get to pay reduced rent, sometimes half, sometimes a percentage of my sales instead, and if it isn't fixed within a year or so, I can terminate my lease. That's a co-tenancy clause. So a dark grocer that's still paying rent can still cut your income, because it triggers the shops.
+
+MAYA: And the fourth?
+
+DEV: Exclusives and radius restrictions. The grocer usually has an exclusive, meaning the landlord can't lease another space in the center to a food store. Pharmacies get exclusives too. That limits who you can lease to. And the landlord sometimes gets a radius restriction, which stops a tenant from opening a competing store within a few miles. Lenders review all of these, because each one changes what happens in a downside.
+
+MAYA: What does a center like Brook Commons sell for?
+
+DEV: Let's say a buyer pays thirty-two million dollars. Two point oh nine million of N O I over thirty-two million is about a six and a half percent cap rate. That's about three hundred twenty dollars a square foot. Realistic for a solid, well-located New Jersey center with a strong grocer. And you see trades like this every month in this state. JLL just sold The Hills Village Center in Bedminster, about a hundred ten thousand feet, anchored by Kings Food Markets and C V S. Wafra and Crossroads bought a grocery-anchored center in Ramsey that hadn't traded since the early nineteen nineties.
+
+MAYA: And grocers are still opening stores here.
+
+DEV: In unusual places. In October, Inserra Supermarkets opened an eighty-five thousand square foot ShopRite on the second floor of a residential tower in Jersey City. That's a grocery store on top of retail, under apartments. Urban grocery is its own fascinating topic.
+
+[MUSIC]
+
+# SEGMENT 3 — THE LENDER'S VIEW: WHAT IF THE GROCER LEAVES?
+MAYA: Okay. I'm a lender. The buyer comes to me for a loan on Brook Commons. How do I size it?
+
+DEV: Same three tests from last week. Loan to value, debt service coverage, and debt yield. Let's say we're a life insurance company, which loves this kind of asset, or a C M B S conduit lender. We offer a ten-year fixed-rate loan at six and a quarter percent, with thirty-year amortization. That rate is roughly a hundred forty basis points over the ten-year Treasury, which is about right for a strong grocery-anchored center today.
+
+MAYA: And the loan amount?
+
+DEV: Let's say nineteen million dollars. On a thirty-two million dollar price, that's about fifty-nine percent loan to value. Now debt service. A nineteen million dollar loan at six and a quarter percent, amortizing over thirty years, has a monthly payment of about a hundred seventeen thousand dollars. Annual debt service is about one point four million.
+
+MAYA: So D S C R is two point oh nine million over one point four million.
+
+DEV: About one point four nine times. Very comfortable. And the debt yield is two point oh nine million over nineteen million, almost exactly eleven percent. A lender would be happy with that. Most would want at least nine or nine and a half percent on retail today.
+
+MAYA: Could the borrower get more?
+
+DEV: A bit. At a ten percent debt yield, the loan could be about twenty point nine million. At one point three times coverage, it could be about twenty-one point seven million. But at sixty-five percent loan to value it's about twenty point eight million. So the most an aggressive lender would do is around twenty point eight or twenty point nine million. The borrower took nineteen to keep some cushion. Which is smart, and you'll see why in a minute.
+
+MAYA: What does the equity look like?
+
+DEV: Thirty-two million minus nineteen is thirteen million of equity. Cash flow after debt service is about six hundred eighty-four thousand. That's a five point three percent cash-on-cash return. Not exciting. And notice something from last week. The loan constant, the annual debt service divided by the loan, is about seven point four percent. The cap rate is six and a half. So every dollar of debt costs more than the property yields. That's negative leverage again.
+
+MAYA: So why would anyone buy it?
+
+DEV: Because of the shop space. Remember, the shop leases roll every five to ten years, and Kimco is signing new leases thirty percent above the old rents. If you can roll your shops from thirty-four dollars to forty over the next few years and lease up the vacant eight percent, your N O I grows, and the grocer's long lease protects the downside while you do it. That's the investment thesis for almost every grocery-anchored center deal right now.
+
+MAYA: Okay. Now the stress test. You keep hinting at it.
+
+DEV: This is the part I'd actually ask you in an interview. Let's say the grocer's lease has seven years left on its current term, and our loan is ten years. So the anchor lease expires before the loan does. That's called anchor rollover risk, and every credit committee in the country will ask about it.
+
+MAYA: Scenario one. The grocer goes dark but keeps paying rent.
+
+DEV: Good. The grocer's eight hundred twenty-five thousand keeps coming. But let's say sixty percent of the shop tenants, by rent, have co-tenancy clauses that cut their rent in half if the anchor stops operating. Shop rent is about one point two five million. Sixty percent of that, cut in half, is a loss of about three hundred seventy-five thousand dollars a year.
+
+MAYA: So N O I drops to?
+
+DEV: About one point seven one million. Debt service is still one point four million. D S C R falls from one point four nine to about one point two two times. Debt yield falls from eleven percent to about nine. The loan is still paying, but it's now below where most lenders would have written it. And the clock is ticking, because after a year, those shop tenants can leave.
+
+MAYA: Scenario two. The grocer leaves. The lease expires, it doesn't renew, it's gone.
+
+DEV: Now three things happen at once. You lose the eight hundred twenty-five thousand of grocer rent. You lose the same three hundred seventy-five thousand from co-tenancy. And here's the one people forget: the grocer was also paying its share of taxes, insurance and CAM. With the cap, that was about six hundred five thousand dollars a year. Now the landlord pays that.
+
+MAYA: Add that up.
+
+DEV: Eight twenty-five plus three seventy-five plus six oh five. That's about one point eight million dollars of lost income, out of an N O I of two point oh nine million. N O I falls to about two hundred eighty thousand dollars before any cost-cutting.
+
+MAYA: That's a collapse.
+
+DEV: It's an eighty-six percent drop in N O I from losing a tenant that paid thirty-six percent of base rent. That's the lesson. The grocer is worth far more than its rent, because everybody else's rent depends on it, and because it covers a big piece of the expenses. D S C R falls to about point two times. Debt yield, about one and a half percent. The borrower can't pay the loan from the property. On an income basis, the center is worth maybe three million dollars, and really at that point you're valuing the land and the empty box.
+
+MAYA: So that's how a center ends up with a special servicer.
+
+DEV: Exactly. And as a special servicer, the first call you make isn't to the borrower. It's to every grocery broker in the region. Because scenario three is what actually saves the loan.
+
+MAYA: Scenario three. Re-tenant.
+
+DEV: Let's say the landlord finds a new grocer. Maybe a discounter, an Aldi or a Lidl, plus a fitness user. To keep it simple, a new grocer takes the whole fifty-five thousand feet at twelve dollars instead of fifteen. Co-tenancy is cured, so the shops go back to full rent. Recoveries come back. Stabilized N O I is about one point nine two million. D S C R is back up to about one point three seven, and debt yield is about ten percent.
+
+MAYA: So the loan survives.
+
+DEV: The loan survives. But look at the cost. Re-tenanting a grocery box often means the landlord pays for a lot of the build-out. Sixty dollars a square foot of landlord work on fifty-five thousand feet is three point three million dollars. Plus a year or more of downtime and free rent. And if the market now values this center at a seven percent cap rate, because it's got a weaker grocer, it's worth about twenty-seven and a half million. The nineteen million loan is now about sixty-nine percent of value. Still covered. But if the borrower had taken that twenty point nine million loan, it would be over seventy-five percent loan to value, and it would be a much harder refinance.
+
+MAYA: That's why taking less debt was smart.
+
+DEV: That cushion is the whole point. And lenders build protection for this right into the loan documents. The most common tool is a cash flow sweep. The loan says: if the grocer hasn't renewed eighteen months before its lease expires, all the excess cash flow gets trapped in a reserve account controlled by the lender. In our deal, that's about six hundred eighty-four thousand a year, so eighteen months of sweep builds up about a million dollars. That money pays for the re-leasing costs if the grocer leaves.
+
+MAYA: What else does a lender look at on the grocer?
+
+DEV: Sales. Most grocery leases require the tenant to report store sales, sometimes just to the landlord. And the key metric is occupancy cost, the tenant's total rent plus recoveries divided by its sales. A grocer doing six hundred dollars a square foot in sales, paying about eighteen dollars all-in, has an occupancy cost of three percent. That store isn't going anywhere. If that grocer were doing two hundred and fifty dollars a foot, it would be a seven percent occupancy cost, and you'd worry. Grocery margins are thin. A store that's a strong performer will renew. A weak one is the risk.
+
+MAYA: And the credit of the grocer itself.
+
+DEV: Matters, but less than people think. A big national grocer with an investment-grade rating can still shut an individual store that doesn't perform. The store's sales tell you more than the corporate credit rating does. That said, lenders do favor national chains over regional independents, and recent research has found local grocers' centers have more volatile performance.
+
+MAYA: Let's go back to the malls for a second. Why is Bridgewater Commons in special servicing when a center like ours is fine?
+
+DEV: Scale and the debt yield test. A regional mall has multiple department store anchors, and many of those department stores shut down or shrank over the last decade, triggering co-tenancy all through the mall. Then the borrower has a big loan, two hundred thirty-five million in that case, and an extension option that requires a minimum debt yield. If the income has fallen and the loan hasn't, the debt yield fails, the extension fails, and the loan goes to the special servicer. Our center has one anchor, short shop leases that are rolling up, and a nineteen million loan. Different animal.
+
+[MUSIC]
+
+# SEGMENT 4 — SINGLE-TENANT NET LEASE AND TEXAS
+MAYA: Let's talk about that pad site. The bank paying two hundred thousand a year in ground rent. Why does every center have those now?
+
+DEV: Pads are the most valuable dirt in the center. They sit right on the road, they get visibility, and drive-through tenants, coffee, fast food, banks, urgent care, will pay a lot for them. Many landlords are adding pads in their parking lots, because most centers built decades ago have far more parking than they need. And here's the trick. A pad leased to a strong tenant can be split off and sold separately, as a single-tenant net lease property.
+
+MAYA: Explain single-tenant net lease to someone who's never seen one.
+
+DEV: One building, one tenant, usually a long lease, ten to twenty years, absolute net or triple net. The tenant pays everything: taxes, insurance, maintenance, sometimes even the roof. The landlord collects a check. Investors buy these the way they'd buy a bond. They're really buying the tenant's credit and the length of the lease.
+
+MAYA: And what's the pricing?
+
+DEV: The Boulder Group, which tracks this market, had the average single-tenant net lease cap rate at about six point nine two percent in the third quarter, up ten basis points, the second straight quarterly increase. They tied it to the Fed's September hike and the ten-year Treasury pushing toward five percent. And the credit split is huge. A quick-service restaurant leased to the corporate parent traded at about a five point nine percent cap rate. The same restaurant leased to a franchisee, a smaller operator, was about six point eight seven.
+
+MAYA: Put that in dollars.
+
+DEV: Take a drive-through restaurant paying a hundred fifty thousand dollars a year. If the tenant is corporate, at a five point nine cap, it's worth about two point five four million. If it's a franchisee, at six point eight seven, it's worth about two point one eight million. Same building, same rent, same corner. Three hundred sixty thousand dollars of difference, purely from whose name is on the lease.
+
+MAYA: Who buys these?
+
+DEV: A lot of individuals, frankly. Doctors, dentists, families selling an apartment building who need to buy something else to defer taxes. That's a ten thirty-one exchange, which we'll do a full episode on later this season. Net lease is the classic ten thirty-one replacement property, because it's simple to own. Plus the net lease reets, and private funds.
+
+MAYA: What's the risk? It sounds too easy.
+
+DEV: Three risks. One, the tenant leaves at lease expiry and you own a single-purpose building that only fits a drive-through. Two, the rent is flat or barely grows, so in a world of five percent Treasury yields, a six point nine percent cap rate with tiny rent bumps isn't a huge premium. And three, financing. Single-tenant deals often have negative leverage today, so a lot of buyers pay all cash or use low leverage. As a lender, I'd size a single-tenant loan heavily on the remaining lease term and the tenant's credit, and I'd want the loan to amortize down a lot before the lease ends.
+
+MAYA: Let's go to Texas. You said there's a different story there.
+
+DEV: Texas is the one place in the country where people are building a meaningful amount of retail. In CBRE's third quarter numbers, Dallas led the country in retail completions, about nine hundred ninety thousand square feet in a single quarter. And Southern markets held eight of the top ten spots.
+
+MAYA: Who's building?
+
+DEV: Mostly grocers. Specifically H E B, the San Antonio grocer that's been expanding hard into Dallas-Fort Worth. When H E B commits to a new store in a growing suburb north of Dallas, developers build shop space around it, because they know the traffic will come. Weitzman, the Texas retail brokerage, has said grocery-anchored retail is driving Dallas-Fort Worth toward a fourth straight year of all-time high occupancy, and expects dozens of new grocery stores to open across twenty twenty-six and twenty twenty-seven.
+
+MAYA: And Houston?
+
+DEV: Houston is a little softer but healthy. Lee and Associates had Houston retail vacancy at about five point six percent in the third quarter, up slightly from year-end. Asking triple net rents hit an all-time high of about twenty-two dollars a square foot. And construction underway was over five million square feet, the most since twenty nineteen. Much of it is in the outer suburbs, following rooftops. New homes come first, the grocer follows, and then the shops.
+
+MAYA: So for a lender, Texas retail is new construction risk, and New Jersey retail is old-center rollover risk.
+
+DEV: That's a really good way to put it. In New Jersey and the New York suburbs, almost nothing new gets built. Land is expensive, approvals take years, and the existing centers are locked in. Your risk is an old center with an anchor lease that's rolling and a lot of deferred maintenance. In Texas, your risk is that the next new center down the road, with a newer H E B, pulls traffic from yours. Supply can come back in Texas. In New Jersey it really can't.
+
+MAYA: And what are the big landlords saying about next year? Should we expect this to keep going?
+
+DEV: They're optimistic, but they're signaling a slowdown in the growth rate. Regency raised its twenty twenty-six guidance and said same-property N O I should grow about four and a quarter percent this year. But for twenty twenty-seven, they guided to the mid-threes. Occupancy is already at an all-time high. You can't go much higher than ninety-seven percent leased. From here, growth has to come from raising rents, not filling space. And CoStar has noted that national retail asking rent growth slowed to its weakest pace since twenty seventeen. So the question for twenty twenty-seven is whether tenants can keep absorbing the rent increases.
+
+MAYA: Any risks that could break the story?
+
+DEV: Three I'd watch. First, the consumer. Grocery-anchored centers survived because people still need to eat, but the shop tenants, the restaurants and services, depend on discretionary spending. If unemployment rises, those small tenants feel it first. Second, rates. If the Fed hikes again in December, which the futures market was pricing at about seventy-five percent odds in early November, cap rates could drift up, and that hits values even if rents are fine. And third, refinancing. There are still a lot of retail loans written years ago that have to refinance at today's rates. The good centers will get done. The weaker ones will end up where Bridgewater Commons did.
+
+[MUSIC]
+
+# WRAP — FIVE THINGS TO REMEMBER
+MAYA: Let's wrap it up. Five things to remember.
+
+DEV: Number one. Retail is tight because nothing has been built. Availability is around four point eight percent, construction is at an all-time low, and the weak tenants already left. That's why landlords like Kimco and Regency are at all-time high occupancy and signing new leases at thirty percent above the old rent.
+
+MAYA: Number two.
+
+DEV: The grocer is the reason the center works. It pays below-market rent, around fifteen dollars a foot in our Edison example, versus thirty-four for the shops, because it drives the traffic. The landlord makes its money on the shop space next to the grocer.
+
+MAYA: Number three.
+
+DEV: Triple net isn't zero cost. Vacancy, caps on anchor CAM, and non-recoverable expenses all leak. Always check the CAM reconciliation, and know the four clauses in a grocery lease: term and options, go-dark rights, co-tenancy, and exclusives.
+
+MAYA: Number four.
+
+DEV: The grocer is worth far more than its rent. In our example, the grocer paid thirty-six percent of base rent, but losing it cut N O I by eighty-six percent, from about two point oh nine million to under three hundred thousand, because of co-tenancy and lost expense recoveries. That's why lenders focus on anchor rollover, require cash flow sweeps, and look at the store's sales and occupancy cost.
+
+MAYA: And number five.
+
+DEV: Retail is several asset classes. Grocery-anchored centers are lenders' favorites. Single-tenant net lease trades on the tenant's credit, with a full percentage point of cap rate difference between corporate and franchisee tenants. Texas is building, led by grocers like H E B. And commodity malls are where the C M B S distress is, with retail delinquency at seven point two percent in October and malls like Bridgewater Commons and Quaker Bridge in special servicing.
+
+MAYA: Now the interview line. If someone asks you, "What do you think of retail right now?" what do you say?
+
+DEV: Say this: "Retail isn't one asset class. Grocery-anchored centers are at all-time high occupancy because there's been almost no new supply for fifteen years, but when I underwrite one, I'm really underwriting the grocer, because if it goes dark, co-tenancy and lost recoveries can wipe out most of the N O I. So I focus on the store's sales, the anchor's lease term versus the loan term, and structure like a cash flow sweep."
+
+MAYA: That's a great answer, because it shows you know the market and the mechanics at the same time.
+
+[MUSIC]
+
+# TEASE
+MAYA: Next week, we follow a loan that went wrong. We've mentioned special servicing a few times today, Bridgewater Commons, Quaker Bridge, our own center if the grocer leaves. So next week is Special Servicing and Workouts. What happens step by step when a C M B S loan goes bad, who the special servicer works for, how a loan modification or a discounted payoff actually gets negotiated, and why the special servicer and the borrower are sometimes on the same side.
+
+DEV: And it's the job I did for years. So I'll bring some war stories.
+
+MAYA: Can't wait. Thanks for listening to The CRE Grind. See you next week.

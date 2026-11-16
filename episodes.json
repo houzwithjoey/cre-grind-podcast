@@ -10,7 +10,7 @@
     "custom_domain": "podcast.houzrealestate.com"
   },
   "ticker": {
-    "as_of": "2026-11-10",
+    "as_of": "2026-11-16",
     "items": [
       {
         "label": "FED FUNDS",
@@ -18,35 +18,33 @@
         "tone": "neutral"
       },
       {
+        "label": "10-YR UST",
+        "value": "4.86%",
+        "tone": "bad"
+      },
+      {
         "label": "CMBS DQ (OCT)",
         "value": "7.87% ▼15bp",
         "tone": "good"
       },
       {
-        "label": "OFFICE DQ (SEP)",
-        "value": "12.2%",
+        "label": "OFFICE DQ (OCT)",
+        "value": "12.33% ▲17bp",
         "tone": "bad"
       },
       {
-        "label": "ALT LENDER SHARE Q3",
-        "value": "48%",
-        "tone": "neutral"
+        "label": "RETAIL DQ (OCT)",
+        "value": "7.21% ▲63bp",
+        "tone": "bad"
       },
       {
-        "label": "2026 MATURITIES",
-        "value": "$875B",
-        "tone": "neutral"
+        "label": "RETAIL AVAIL Q3",
+        "value": "4.8%",
+        "tone": "good"
       }
     ]
   },
   "upcoming": [
-    {
-      "number": 2,
-      "date": "2026-11-15",
-      "type": "Asset Types",
-      "title": "Retail: Grocery Anchors, NNN Leases, and Why Retail Is Quietly Winning",
-      "season": 1
-    },
     {
       "number": 3,
       "date": "2026-11-22",
@@ -59,6 +57,13 @@
       "date": "2026-11-29",
       "type": "Market Watch",
       "title": "Q3 REIT Earnings Season: What Management Teams Told Us",
+      "season": 1
+    },
+    {
+      "number": 5,
+      "date": "2026-12-06",
+      "type": "Capital Markets",
+      "title": "Underwriting a Deal: NOI, Cap Rates, DCF and Sensitivity Tables",
       "season": 1
     }
   ],
@@ -116,6 +121,63 @@
         [
           "$875B",
           "Commercial mortgages maturing in 2026 (MBA)"
+        ]
+      ],
+      "season": 1
+    },
+    {
+      "number": 2,
+      "slug": "e02-grocery-anchored-retail",
+      "title": "Retail: Grocery Anchors, NNN Leases, and Why Retail Is Quietly Winning",
+      "headline": "The Grocery Store Is Worth Far More Than Its Rent",
+      "summary": "Why grocery-anchored centers are at record occupancy while malls land in special servicing, how triple net leases really work, and what happens to a New Jersey shopping center's loan if the supermarket goes dark.",
+      "type": "Asset Types",
+      "date": "2026-11-16",
+      "audio_file": "cre-grind-e02.mp3",
+      "duration_sec": 2238,
+      "size_bytes": 17904429,
+      "interview_line": "Retail isn't one asset class. Grocery-anchored centers are at record occupancy because there's been almost no new supply for fifteen years, but underwriting one means underwriting the grocer: if it goes dark, co-tenancy and lost recoveries can wipe out most of the NOI, so I focus on store sales, anchor lease term versus loan term, and a cash flow sweep.",
+      "panel": {
+        "title": "Worked example · Edison, NJ grocery-anchored center",
+        "rows": [
+          [
+            "Price / cap rate",
+            "$32.0M / 6.5%"
+          ],
+          [
+            "Base rent (grocer 36%)",
+            "$2.28M"
+          ],
+          [
+            "NOI",
+            "$2.09M"
+          ],
+          [
+            "Loan @ 6.25%, 30-yr am",
+            "$19.0M (59% LTV)"
+          ],
+          [
+            "DSCR / debt yield",
+            "1.49x / 11.0%"
+          ],
+          [
+            "If grocer leaves: NOI",
+            "$0.28M (−86%)"
+          ]
+        ]
+      },
+      "stats": [
+        [
+          "4.8%",
+          "CBRE U.S. retail availability rate, Q3 2026"
+        ],
+        [
+          "7.21%",
+          "Trepp CMBS retail delinquency, October 2026 (up 63 bp)"
+        ],
+        [
+          "96.6%",
+          "Kimco leased occupancy, a company record, Q3 2026"
         ]
       ],
       "season": 1

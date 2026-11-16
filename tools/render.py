@@ -26,6 +26,8 @@ PRON = {
     r"\bQ([1-4])\b": r"Q \1", r"\bvs\.?": "versus", r"\be\.g\.": "for example", r"\bi\.e\.": "that is",
     r"\bWALT\b": "walt", r"\bFFO\b": "F F O", r"\bAFFO\b": "A F F O", r"\bNAV\b": "N A V",
     r"\bA-note\b": "A note", r"\bB-note\b": "B note", r"\bIO\b": "interest only", r"\bSASB\b": "sass-bee",
+    r"\bCAM\b": "cam", r"\bJLL\b": "J L L", r"\bCVS\b": "C V S", r"\bH-E-B\b": "H E B", r"\bAldi\b": "Al-dee", r"\bLidl\b": "Lee-dle",
+    r"\bKimco\b": "Kim-co", r"\bInserra\b": "In-sair-ah", r"\bWeitzman\b": "Wites-man", r"\bWafra\b": "Wah-fra", r"\bGLA\b": "G L A", r"\bQSR\b": "Q S R",
     r"\bSF\b": "square feet", r"\bpsf\b": "per square foot", r"\bYoY\b": "year over year",
 }
 
