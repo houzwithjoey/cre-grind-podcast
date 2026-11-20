@@ -28,6 +28,9 @@ PRON = {
     r"\bA-note\b": "A note", r"\bB-note\b": "B note", r"\bIO\b": "interest only", r"\bSASB\b": "sass-bee",
     r"\bCAM\b": "cam", r"\bJLL\b": "J L L", r"\bCVS\b": "C V S", r"\bH-E-B\b": "H E B", r"\bAldi\b": "Al-dee", r"\bLidl\b": "Lee-dle",
     r"\bKimco\b": "Kim-co", r"\bInserra\b": "In-sair-ah", r"\bWeitzman\b": "Wites-man", r"\bWafra\b": "Wah-fra", r"\bGLA\b": "G L A", r"\bQSR\b": "Q S R",
+    r"Swiatycki": "Shvee-ah-tits-kee", r"Portzamparc": "Portz-ahm-park", r"Snohetta": "Snow-het-ah", r"\bEngoron\b": "Eng-oh-ron",
+    r"\bUCC\b": "U C C", r"\bSitus\b": "Sigh-tus", r"\bJVP\b": "J V P", r"\bJDS\b": "J D S", r"\bABC\b": "A B C",
+    r"\bMacklowe\b": "Mack-low", r"\bInnovo\b": "In-no-vo", r"\bIntell\b": "In-tell",
     r"\bSF\b": "square feet", r"\bpsf\b": "per square foot", r"\bYoY\b": "year over year",
 }
 
