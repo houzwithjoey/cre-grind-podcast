@@ -11,8 +11,8 @@ Joey can request topics anytime; requested topics jump the queue.
 |---|------|-------|--------|
 | 1 | Concept + market | The Capital Stack: Who's Actually Lending in Late 2026 | Released 2026-11-10 |
 | 2 | Asset | Retail: Grocery anchors, NNN leases, and why retail is quietly winning | Released 2026-11-16 |
-| 3 | Concept | Special Servicing & Workouts: what happens when a CMBS loan goes bad | Next |
-| 4 | Market | Q3 REIT Earnings Season: what management teams told us | |
+| 3 | Concept | Special Servicing & Workouts: what happens when a CMBS loan goes bad | Released 2026-11-22 |
+| 4 | Market | Q3 REIT Earnings Season: what management teams told us | Next |
 | 5 | Concept | Underwriting a Deal: NOI, cap rates, DCF and sensitivity tables | |
 | 6 | Asset | Data Centers: power, hyperscalers, and financing digital infrastructure | |
 | 7 | Market | Office Distress & Conversions: the New York playbook | |

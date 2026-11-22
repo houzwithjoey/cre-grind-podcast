@@ -31,6 +31,8 @@ PRON = {
     r"Swiatycki": "Shvee-ah-tits-kee", r"Portzamparc": "Portz-ahm-park", r"Snohetta": "Snow-het-ah", r"\bEngoron\b": "Eng-oh-ron",
     r"\bUCC\b": "U C C", r"\bSitus\b": "Sigh-tus", r"\bJVP\b": "J V P", r"\bJDS\b": "J D S", r"\bABC\b": "A B C",
     r"\bMacklowe\b": "Mack-low", r"\bInnovo\b": "In-no-vo", r"\bIntell\b": "In-tell",
+ r"\bLNR\b": "L N R", r"\bCREFC\b": "Cref-see", r"\bJACX\b": "Jacks", r"\bSoHo\b": "Soho", r"\bKeyBank\b": "Key Bank",
+    r"\bParsippany\b": "Par-sip-uh-nee", r"\bSpeyer\b": "Spy-er", r"\bRudin\b": "Roo-din", r"\bArgentic\b": "Ar-jen-tick", r"\bREO\b": "R E O",
     r"\bSF\b": "square feet", r"\bpsf\b": "per square foot", r"\bYoY\b": "year over year",
 }
 

@@ -1,0 +1,290 @@
+# EPISODE 3 — Special Servicing and Workouts: What Happens When a C M B S Loan Goes Bad
+# COLD OPEN
+MAYA: Here's the number that tells you where commercial real estate is right now. In October, the share of C M B S loans sitting with a special servicer hit eleven point seven four percent. That's the highest level since December of twenty twelve. More than one dollar in every nine of securitized commercial mortgage debt is now being handled by the people whose job is to deal with loans that went wrong.
+
+DEV: And here's the number that worries me more. Trepp looked at loans that special servicers modified in twenty twenty-four. One in five of them was back in special servicing within a year. For office, it was closer to three in ten. So the industry did a lot of workouts, bought a lot of time, and a meaningful share of that time ran out.
+
+MAYA: So the question isn't just how many loans are going bad. It's whether the fixes are working.
+
+DEV: Exactly. And there's a twist. Modifications used to be the default answer. In twenty twenty-four, modifications were more than half of all the loan balance that special servicers resolved. This year, they're down to about thirty-seven percent, and foreclosures are up to almost a quarter. The patience is running out. Today we walk through what that actually looks like, one loan, start to finish.
+
+[MUSIC]
+
+# INTRO
+MAYA: Welcome back to The CRE Grind, one commercial real estate topic per episode, deep enough to talk about in an interview. I'm Maya.
+
+DEV: And I'm Dev. I spent the first half of my career making loans, and the second half working out the ones that broke. So this episode is personal.
+
+MAYA: Last week we did retail, and we kept running into special servicing. The malls in New Jersey, and what would happen to our shopping center if the grocer left. So this week we go inside the room. Here's the plan. First, the cast of characters: who the special servicer is, who it works for, and what makes a loan get transferred. Second, the moment a loan breaks. We'll take one made-up office loan in New Jersey and follow it from the day it gets transferred, through the new appraisal and something called an appraisal reduction, which is where the bondholders start to feel it. Third, the menu of options: a modification, a foreclosure, a note sale, or a discounted payoff, and how a special servicer actually decides between them with a net present value test. And fourth, the real world: who's doing this work, what the big New York and Texas cases look like, and why some workouts are failing the second time around. Then the five things to remember.
+
+DEV: And the one idea I want you to keep is this. A special servicer doesn't ask, "How do I get my money back?" It asks, "Which path gives the whole trust the most money, in today's dollars?" Everything follows from that.
+
+# SEGMENT 1 — THE CAST OF CHARACTERS
+MAYA: Start at the beginning. A loan gets made, it goes into a C M B S deal. Who's looking after it?
+
+DEV: Two different companies, and that split is the whole design. When a loan is healthy, it sits with the master servicer. The master servicer is basically an operations shop. It collects the monthly payments, holds the tax and insurance escrows, checks the borrower's financial statements, and sends the money to the trustee, who pays the bondholders. It's high volume and low touch. Think of thousands of loans, all paying on time, with a team making sure the checks clear.
+
+MAYA: And the special servicer?
+
+DEV: The special servicer is the emergency room. It's named in the deal from day one, but it does nothing on a loan until something goes wrong. When a loan has a problem, it gets transferred, and from that moment the special servicer runs it. It talks to the borrower, orders the appraisals, negotiates the workout, and if it comes to that, it forecloses and sells the building.
+
+MAYA: What actually triggers a transfer? Is it just missing a payment?
+
+DEV: Missing payments is one way, usually once a payment is sixty days late. But the triggers are broader than that, and they matter. The common ones are a payment default, a borrower bankruptcy, the borrower failing to pay off the loan at maturity, and the one people forget, imminent default. If the servicer reasonably believes a default is coming, the loan can transfer before anything has actually been missed. That's how a lot of big office loans in New York have landed in special servicing. The borrower calls a few months before maturity and says, "I can't refinance this." The loan transfers for imminent maturity default while it's still paying perfectly.
+
+MAYA: So a loan can be in special servicing and still be current.
+
+DEV: Very often. That's why you'll hear two different numbers. The delinquency rate, which Trepp had at seven point eight seven percent in October, counts loans that are actually behind on payments, or past maturity. The special servicing rate, eleven point seven four percent, includes everything the special servicer is handling, including loans that are current but in trouble. The gap between those two numbers is basically the pipeline of loans that are paying but probably won't make it to a clean payoff.
+
+MAYA: Okay. Who does the special servicer work for? Because the borrower is calling them, but the borrower isn't the client.
+
+DEV: Right. The special servicer works for the trust, which means all the bondholders together, from the triple A bonds at the top down to the unrated piece at the bottom. And the contract that governs all of this, the pooling and servicing agreement, sets something called the servicing standard. In plain words, the special servicer has to act in the best interest of all the certificate holders as a collective whole, and when it's choosing between options, it has to pick the one that maximizes recovery on a net present value basis.
+
+MAYA: "As a collective whole" sounds nice. But the bondholders don't all want the same thing, do they?
+
+DEV: They don't, and this is the part interviewers love. Picture the stack of bonds. The senior bondholders at the top want safety. They'd often prefer a quick sale, take the loss now, and get their money back, because the loss lands on someone below them. The bondholders at the very bottom want the opposite. They'd take the first loss on a quick sale and get wiped out. So they'd rather wait, extend, and hope the building recovers, because waiting is a free option for them.
+
+MAYA: And who controls the special servicer?
+
+DEV: Usually the bottom of the stack. In a typical conduit deal, the buyer of the most junior bonds, the B piece buyer, is the controlling class. They get to approve major decisions, and in many deals they can replace the special servicer. A lot of B piece buyers own a special servicer, or are affiliated with one. That's on purpose. The idea is that the people with the first loss have the strongest reason to work the loans out carefully.
+
+MAYA: That sounds like a conflict of interest.
+
+DEV: It's a known tension, and the deals have guardrails for it. There's the servicing standard I mentioned. There's an operating advisor, an independent party that reviews the special servicer's big decisions. And there's a rule that comes up later in our example. When appraisals fall far enough that the controlling class's bonds are mostly wiped out on paper, it loses control. The control moves up the stack to the next class. The logic is simple: if you've lost your stake, you shouldn't get to drive.
+
+MAYA: How do special servicers get paid? Because that's part of the incentive story too.
+
+DEV: Three main fees. A monthly special servicing fee, which is a small annual percentage of the loan balance, often around a quarter of a percent. A workout fee, which is usually one percent of the payments the loan makes after it's been modified and returned to the master servicer. And a liquidation fee, usually one percent of what comes in when the loan is sold off or the building is sold. In twenty twenty-six deal documents, both of those one percent fees are typically capped at a million dollars per loan, with a floor of about twenty-five thousand dollars. And the special servicer gets one or the other, the workout fee or the liquidation fee, not both on the same money.
+
+MAYA: So there's no huge bonus for foreclosing versus modifying.
+
+DEV: Not directly, by design. But KBRA did a study a few years ago that I still think about. Special servicers that were affiliated with the B piece buyer collected a workout fee on almost half of the loans they fixed, about forty-nine percent. Third party special servicers did it on about thirty-one percent. That doesn't prove anything bad, but it tells you incentives shape behavior at the margin.
+
+MAYA: Let me ask about Rialto, since it's on a lot of people's target list, including mine.
+
+DEV: Rialto is a good one to understand. It's both an investor and one of the biggest special servicers in the country. It's been named special servicer on a lot of the big bank conduit programs. As of the middle of twenty twenty-four, the ratings agencies had it named on more than five thousand seven hundred assets, nearly two hundred billion dollars of loan balance across about a hundred and fifty-seven deals, if you include C R E C L Os. Back at the end of twenty twenty-one, it ranked as the second largest C M B S special servicer by named appointments. The other big names you'll hear are firms like LNR, Midland, KeyBank, C W Capital, Greystone and Argentic. And many of them sit next to an investment arm that buys B pieces.
+
+MAYA: So if you're interviewing at one of these shops, you're interviewing at a firm that sits on both sides: it buys the risk and it manages the risk.
+
+DEV: That's exactly the right way to say it.
+
+[MUSIC]
+
+# SEGMENT 2 — THE LOAN BREAKS
+MAYA: Okay, let's build our example. Give me the loan.
+
+DEV: This is made up, but it's built from real deals. Ridgeview Corporate Center, a three hundred thousand square foot suburban office campus in Parsippany, New Jersey, off Route Eighty. Back in late twenty sixteen, the owner took out an eighty million dollar loan that went into a conduit C M B S deal. Ten year term, so it matures in December twenty twenty-six. Fixed rate of four point one percent. The first five years were interest only, and then it started paying principal on a thirty year schedule.
+
+MAYA: And what did the building look like back then?
+
+DEV: Healthy. Ninety-two percent leased, with a pharmaceutical company taking about a third of the space. Net operating income was eight million dollars a year. It appraised at a hundred and twenty-five million. So run the three tests from our capital stack episode. Loan to value, eighty over a hundred and twenty-five, sixty-four percent. Debt yield, eight million of income over eighty million of loan, ten percent. And once the loan started amortizing, the annual payment was about four point six four million, so the debt service coverage was about one point seven two times. That's a perfectly normal loan for twenty sixteen.
+
+MAYA: So what happened?
+
+DEV: The pharma tenant had a lease that ran out in twenty twenty-five, and like a lot of companies after the pandemic, it consolidated into a newer building and took a smaller footprint. It left. Occupancy dropped from ninety-two percent to fifty-eight percent. Net operating income fell from eight million to four point six million.
+
+MAYA: And the payment is still four point six four million.
+
+DEV: Right. So debt service coverage is now about point nine nine times. The building doesn't quite cover its own mortgage payment. And here's the real problem. The loan matures in December. After four years of paying down principal, the balance at maturity is about seventy-two and a half million dollars. To pay that off, the owner needs a new lender. But with four point six million of income on a seventy-two and a half million dollar loan, the debt yield is about six point three percent. Today a lender wants something like ten percent on suburban office, maybe more. At ten percent, four point six million of income supports a loan of about forty-six million.
+
+MAYA: So there's a gap of about twenty-six and a half million dollars between what the owner owes and what anybody will lend.
+
+DEV: That's the refinancing gap. And this is the pattern behind most of today's special servicing. Rates went up, office values went down, and loans written in twenty fifteen, twenty sixteen and twenty seventeen are hitting maturity in a world that can't refinance them. Trepp counted about twenty-five billion dollars of C M B S loans in February that were past their maturity date and not paid off, not sold, not formally extended. That was the highest since the cleanup after the financial crisis.
+
+MAYA: So walk me through the transfer. What does the special servicer actually do in the first few weeks?
+
+DEV: Let's say the owner stops paying in August, and the loan transfers in September for payment default and imminent maturity default. Day one, the special servicer sends a pre negotiation letter. Both sides sign it. It basically says, "we can talk, and nothing we say is binding, and nobody is waiving any rights." Without that letter, every email could be used in court later. Then the asset manager at the special servicer does three things fast. Orders a new appraisal. Sends someone to walk the building. And asks for everything: the rent roll, the leasing pipeline, the bank statements, the owner's plan.
+
+MAYA: And meanwhile the bondholders are still getting paid?
+
+DEV: Yes, and that's a piece of C M B S plumbing people miss. When a borrower stops paying, the master servicer generally advances the missed principal and interest to the trust out of its own pocket, as long as it believes it'll get the money back eventually. It also advances the property taxes and insurance so the building doesn't lose its coverage or get a tax lien. Those advances get paid back first, with interest, before the bondholders see a dollar from the eventual recovery.
+
+MAYA: So in our case, how big are the advances?
+
+DEV: Four months of missed payments at about three hundred eighty-seven thousand dollars a month is roughly one point five five million. Plus whatever taxes and insurance. Let's keep it to the one point five five million to keep the numbers clean.
+
+MAYA: Okay, the appraisal comes back.
+
+DEV: Fifty-five million dollars. That's about an eight point four percent cap rate on four point six million of income. Remember it was worth a hundred and twenty-five. That's a fifty-six percent drop. And that's not crazy. Morningstar looked at about twelve hundred and fifty office loans this year and found the average decline from original appraisal to latest appraisal was about fifty-six percent. In the real world, Tishman Speyer's JACX office complex in Long Island City appraised at eight hundred sixty million in twenty twenty-one. The new appraisal in this year's workout was four hundred eighty million, a forty-four percent drop.
+
+MAYA: So now the loan is bigger than the building.
+
+DEV: Seventy-two and a half million of debt on a fifty-five million dollar building. Loan to value of about a hundred and thirty-two percent. And this is where the appraisal reduction comes in. This is a term you should be able to explain in one breath in an interview.
+
+MAYA: Go.
+
+DEV: An appraisal reduction amount is how the trust admits, on paper, that a loan probably won't be paid back in full, so it stops advancing money it will never recover. The formula in most deals is roughly this. Take what's owed: the loan balance, plus the advances, plus any unpaid interest and expenses. Then subtract ninety percent of the new appraised value. Whatever is left over is the appraisal reduction.
+
+MAYA: Do it with our numbers.
+
+DEV: Seventy-two and a half million of balance, plus one point five five million of advances, is about seventy-four million owed. Ninety percent of the fifty-five million appraisal is forty-nine and a half million. Seventy-four minus forty-nine and a half is about twenty-four and a half million dollars. That's the appraisal reduction.
+
+MAYA: And what does it actually do?
+
+DEV: Two things, and both hurt the bottom of the stack. First, it cuts the interest advances. The master servicer now only advances interest as if the loan were smaller, as if the balance were reduced by that twenty-four and a half million. So the monthly interest advance drops by about a third, from about two hundred forty-eight thousand dollars to about a hundred sixty-four thousand. Over a year that's roughly a million dollars of interest that doesn't get paid to the trust.
+
+MAYA: And somebody doesn't get paid.
+
+DEV: The most junior bonds that are still outstanding. Interest shortfalls work bottom up. The unrated class and the single B class stop getting their coupons first. If you ever look at a C M B S remittance report and see the bottom classes getting zero interest while the loan is still technically outstanding, appraisal reductions are usually why.
+
+MAYA: And the second thing?
+
+DEV: Control. For the purpose of deciding who's in charge, the appraisal reduction is applied to the bonds from the bottom up. If the controlling class's balance, after you subtract the appraisal reductions on all the troubled loans in the pool, falls below about twenty-five percent of its original size, you're in what's called a control appraisal period. The B piece buyer loses its right to direct the special servicer, and control moves up to the next class. One loan won't usually do that on its own in a big conduit, but a pool with a handful of Ridgeviews will. CREFC, the industry trade group, put out a whole explainer on appraisal reductions this year because they've been climbing so fast. Some forecasts had them on track to double from twenty twenty-four levels.
+
+MAYA: So the appraisal is not just a number. It changes the cash flow and it changes who's in charge.
+
+DEV: Which is why borrowers and B piece buyers fight about appraisals. They'll commission their own, argue about the cap rate, argue about the leasing assumptions. Half a point of cap rate on our building is worth three or four million dollars of appraisal reduction.
+
+[MUSIC]
+
+# SEGMENT 3 — THE MENU, AND THE NET PRESENT VALUE TEST
+MAYA: Okay, the special servicer knows what the building is worth. Now what are the options?
+
+DEV: Four main paths. One, a modification, which usually means an extension. Give the borrower more time, in exchange for something. Two, foreclose, take the building, run it, and sell it. In the industry they call the foreclosed building R E O, for real estate owned. Three, sell the loan itself to an investor, a note sale. And four, a discounted payoff, where the borrower, or someone the borrower brings in, pays less than the full balance to make the loan go away.
+
+MAYA: Let's start with the modification, because it's the most common. What does our borrower propose?
+
+DEV: The owner of Ridgeview comes in and says, "Give me three years. I have two tenants touring the pharma space. Interest rates may come down. Let me lease it up and refinance." And a good special servicer says, "Fine. What are you putting in?" Because time is not free. KBRA actually titled one of its research pieces on this, "Time Is Not Free."
+
+MAYA: What's a realistic ask?
+
+DEV: In twenty twenty-six, the typical office extension has converged on about three years, and the borrower has to write a check. So let's say the deal is this. The owner brings in eight million dollars of new equity. Five million goes to pay down the loan, taking it from seventy-two and a half million to about sixty-seven and a half million. Three million goes into a leasing reserve, so there's cash for tenant improvements and broker commissions when the new tenants sign. The maturity gets extended three years, to December twenty twenty-nine. The rate stays at four point one percent, but it goes back to interest only, so the payment drops to about two point seven seven million a year.
+
+MAYA: And with four point six million of income, the coverage is fine again.
+
+DEV: About one point six six times. And every extra dollar of cash after the payment and the leasing costs gets swept into a lockbox controlled by the lender. The borrower doesn't get distributions until the loan is fixed. The servicer also catches up all the advances, and the borrower pays the special servicer's legal costs and fees. That's pretty much what the real cases look like. Brookfield's One New York Plaza, an eight hundred thirty-five million dollar loan, got a two year extension to January twenty twenty-eight. Brookfield paid the balance down by twenty-five million, to eight hundred ten million, and put twenty million into a leasing reserve. At JACX, Tishman Speyer put in twenty million of its own equity for a three year extension, plus an option for a year and a half more, with debt yield tests it has to pass.
+
+MAYA: You mentioned an A B split earlier. Where does that come in?
+
+DEV: Sometimes the gap between the debt and the value is too big to pretend it isn't there. So the special servicer splits the loan into two pieces. An A note, sized to what the building can actually support, and a B note, sometimes called a hope note, for the rest. In our case you might make the A note fifty million, which is a nine point two percent debt yield on the current income and about ninety-one percent of the new appraisal. The B note is the other seventeen and a half million. The A note pays current interest. The B note accrues, and it only gets paid if the building recovers and sells or refinances for more than the A note plus some return for the borrower's new money.
+
+MAYA: Why would the borrower agree to that?
+
+DEV: Because the alternative is losing the building. And why would the trust agree? Because the borrower's new eight million is real money, and the hope note keeps the upside for the trust if the market comes back. It's a way of saying, "we both know the value is lower today, so let's agree on how we share the recovery."
+
+MAYA: Now foreclosure. Walk me through that in New Jersey.
+
+DEV: New Jersey is a judicial foreclosure state. You have to go through the courts, and it is slow. The first step is usually to ask the court for a receiver, a neutral party that takes over running the building, collecting the rents and paying the bills, so the property doesn't fall apart while the case goes on. Then the foreclosure itself, then a sheriff's sale, then the trust owns the building, then the special servicer hires a broker and sells it. Trepp's data says foreclosures take around forty months from start to finish. Cures, where the borrower just catches up, take about ten.
+
+MAYA: Forty months. Over three years.
+
+DEV: Let's model it as three years for Ridgeview. In the first year, the receiver collects rent, but legal fees, the receiver's fees and some deferred maintenance eat about two and a half million dollars, so the trust nets about zero. In years two and three, the receiver sends about two and a half million a year to the trust. Remember, there's no leasing money, and tenants hate signing leases in a building that's in foreclosure. Then in year three, the trust sells the building for fifty-two million. Take off four percent for selling costs, and you have about forty-nine point nine million. Take off a liquidation fee of one percent, about half a million. Add it all up and the trust collects about fifty-four point four million dollars over three years.
+
+MAYA: Against seventy-four million owed.
+
+DEV: So the loss is about nineteen point six million dollars, roughly twenty-seven percent of the loan balance. That's what we call loss severity. And twenty-seven percent is actually on the kind side for office. One recent analysis found loans that were liquidated without ever being modified lost about thirty-five percent on average, and loans that were modified first lost about twenty-three percent.
+
+MAYA: Okay, now the test. How does the special servicer actually choose?
+
+DEV: It runs a net present value comparison. For each path, write down the cash the trust gets and when, and discount it back to today. Let's use an eight percent discount rate, which is a reasonable return for this kind of risky collection.
+
+MAYA: Start with foreclosure.
+
+DEV: Zero in year one, two and a half million in year two, and two and a half million plus about forty-nine point four million of net sale proceeds in year three. Discount that at eight percent, and the present value is about forty-three point four million dollars.
+
+MAYA: The note sale?
+
+DEV: The special servicer could hire a broker and sell the loan to an investor today. A buyer of a defaulted suburban office loan wants a high return, maybe in the high teens, because they're going to go through the same foreclosure. Let's say the best bid is forty-six million. That's cash today, so the present value is forty-six million. It beats foreclosure, because the buyer takes on the time and the risk. It's a common choice when the trust wants certainty, or the deal is near its end.
+
+MAYA: And the modification?
+
+DEV: Here you need two scenarios, because the outcome is uncertain. In the good case, the owner leases up the pharma space, income gets to about six and a half million, and in twenty twenty-nine the building is worth about eighty-four million at a seven and three quarter percent cap rate. The loan pays off in full. The trust gets the five million paydown now, about two point seven seven million of interest each year for three years, and sixty-seven and a half million at the end. The present value of that is about sixty-five point seven million.
+
+MAYA: And the bad case?
+
+DEV: Leasing doesn't happen, income stays at four point six million, and in twenty twenty-nine the building is worth about fifty-four million. The trust forecloses then, or sells, and recovers about fifty and a half million at the end, after costs. Plus the paydown and the interest along the way. Present value about fifty-two point two million.
+
+MAYA: So even the bad case for the modification beats foreclosing today?
+
+DEV: In this example, yes, and that's an important insight. The borrower's eight million of new money and three years of interest payments are worth a lot. Now weight them. If you think there's a sixty percent chance of the good case, the expected present value is about sixty point three million. Compare that to forty-six million for the note sale and forty-three point four for foreclosure. The modification wins by about fourteen million dollars over the next best option.
+
+MAYA: So that's the answer. Modify.
+
+DEV: In this version of the facts. But watch what changes the answer. If the borrower won't put in new money, the modification just delays the foreclosure and adds three more years of carry. If the building needs fifteen million of capital that the owner won't fund, the bad case falls apart. And if the trust is in a control appraisal period and a different bondholder class is in charge, they may weigh the risk differently. The right answer depends on the facts, and that's why special servicing is a judgment business.
+
+MAYA: What about the discounted payoff?
+
+DEV: That's when the borrower says, "I have a partner who'll pay forty-eight million to take out the loan, right now, and you release us." Compare that to the forty-six million note sale and the sixty million expected value of the modification. You'd probably counter, or say no. But in a pool that's winding down, or a building with real downside, a discounted payoff at or above the note sale price is often the cleanest answer. The trick is that the special servicer has to be sure it's not leaving money on the table for the borrower's benefit, because the borrower will keep the building and the upside.
+
+MAYA: And the workout fee on our modification?
+
+DEV: One percent of what the loan pays after it's fixed, which on this loan works out to about eight hundred thousand dollars over the life of the extension, under the million dollar cap. That's paid out of the cash the trust collects, so it's a real cost to the bondholders. But on a fourteen million dollar difference in value, it's a cost the bondholders should happily pay.
+
+[MUSIC]
+
+# SEGMENT 4 — THE REAL WORLD: NEW YORK, TEXAS AND THE RE-DEFAULT PROBLEM
+MAYA: Let's zoom out. Where is all this happening right now?
+
+DEV: Start with October's numbers from Trepp. The overall special servicing rate rose a quarter of a point to eleven point seven four percent. About three billion dollars of loans transferred into special servicing in the month, and the biggest piece, about thirty-seven percent, was hotels. The lodging special servicing rate jumped more than a full point, to about ten point two percent. Office is still the biggest pile, at sixteen point six percent, though it ticked down a bit. Retail was about thirteen point seven percent.
+
+MAYA: And the backlog?
+
+DEV: Trepp counts about seventy-two billion dollars of conduit loans sitting with special servicers as of October. That's about five times the level of October twenty nineteen. And about forty-three percent of that balance has been in special servicing for at least two years, up from twenty-eight percent in late twenty twenty-four. So these aren't quick fixes. Loans are getting stuck.
+
+MAYA: Give me the New York stories.
+
+DEV: New York is where you see the full menu. One New York Plaza, downtown, we already talked about: a modification with a paydown and a leasing reserve. Brookfield's loan on the New York Times Building matured without being paid off and went to special servicing, and the special servicer worked out a participation arrangement with the borrower and the mezzanine lender. Rudin got a four year extension on thirty-two Avenue of the Americas in exchange for committing about a hundred million dollars to improve the building. And in September, KBRA flagged One SoHo Square, a four hundred sixty-nine million dollar loan spread across six conduit deals, moving to special servicing for imminent default. That's the thing about the big Manhattan loans. One loan can show up in half a dozen deals.
+
+MAYA: And Texas?
+
+DEV: Texas is interesting because the stress is broader than office. In Houston, Brookfield's loan on One and Three Allen Center downtown, four hundred seventy million dollars, had already been extended three times by one year each. It went to special servicing in April ahead of its final maturity. That was about a year after Brookfield handed Houston Center, the city's largest office complex, to its mezzanine lender. In Dallas, a trust now controls twenty-one hundred Ross Avenue after a foreclosure sale, which is the R E O path we modeled. And in multifamily, KBRA flagged a Texas specific issue earlier this year. Some apartment owners had structured deals around property tax exemptions through local housing finance corporations and public facility corporations. When those exemptions failed, the tax bill jumped and the loans went into distress.
+
+MAYA: That's such a specific risk.
+
+DEV: And it's exactly the kind of thing a good underwriter or special servicer has to catch. The building didn't change. The tax bill did.
+
+MAYA: Now the re-default problem from the cold open. Why are the fixes failing?
+
+DEV: Because a lot of the early extensions were what people call "extend and pretend." Give the borrower a year or two, no real paydown, and hope rates come down. Rates didn't come down. The Fed actually raised them in September, the funds rate is three and three quarters to four percent, and the ten year Treasury has been trading around five percent this month. So a loan that couldn't refinance in twenty twenty-four still can't refinance in twenty twenty-six. Trepp found twenty percent of loans modified in twenty twenty-four were back in special servicing within a year, versus nine percent for twenty twenty-two modifications. Twenty-six percent of loans that cured in twenty twenty-five came back. And of all the loans modified since January twenty twenty-two that are still outstanding, about twenty-one percent are delinquent, compared to under five percent for loans that were never modified.
+
+MAYA: Trepp has a name for that, right?
+
+DEV: Maturity recidivism. The loan cycles in and out of trouble. And that's why the mix is shifting. Modifications went from fifty-four percent of resolved balance in twenty twenty-four to thirty-seven percent this year. Foreclosures are at twenty-three percent and payoffs at twenty-four percent. The payoffs are actually good news, about double the twenty twenty-three level. But the losses are real too. Realized losses this year have already beaten all of twenty twenty-two by about seventy-two percent.
+
+MAYA: So for our Ridgeview example, what would a twenty twenty-six special servicer do differently from a twenty twenty-three one?
+
+DEV: Demand more real money and real structure. The twenty twenty-three version might have been a two year extension with a small paydown. The twenty twenty-six version is the one we built: eight million of new equity, a leasing reserve, a cash sweep, debt yield tests to get the next extension, and maybe an A B split so everyone's honest about the value. And if the borrower won't do it, the servicer moves faster to the receiver and foreclosure, or the note sale. That's the "patience is running out" story in one deal.
+
+MAYA: Last question for this segment. If I'm interviewing at a special servicer, what does the job actually look like day to day?
+
+DEV: As an analyst or asset manager, you'll own a book of maybe fifteen to thirty troubled loans. You'll go through the loan documents, so you know exactly what rights the trust has, and what the guarantees cover. You'll build the cash flow model and the net present value comparison we just did. You'll review appraisals and argue about cap rates. You'll write the case memo that goes to the credit committee and, depending on the deal, to the controlling class and the operating advisor. And you'll spend a lot of time on the phone with borrowers who are having the worst year of their careers. So credit skills matter, but so does being calm and direct.
+
+MAYA: That's useful. And honestly, it makes me like the job more.
+
+[MUSIC]
+
+# WRAP — FIVE THINGS TO REMEMBER
+MAYA: Let's wrap it up. Five things to remember. Number one.
+
+DEV: Two servicers, two jobs. The master servicer handles healthy loans and advances missed payments. The special servicer takes over when there's a payment default, a maturity default, a bankruptcy or an imminent default, which means a loan can be in special servicing while it's still current. In October, the special servicing rate was eleven point seven four percent, the highest since twenty twelve, while delinquency was seven point eight seven percent.
+
+MAYA: Number two.
+
+DEV: The special servicer works for the whole trust, not the borrower and not one bondholder. The servicing standard says maximize recovery on a net present value basis. But the controlling class, usually the B piece buyer, typically directs the special servicer, and often owns one. The guardrails are the operating advisor and the control appraisal period.
+
+MAYA: Number three.
+
+DEV: The appraisal reduction is where bondholders feel the pain. It's roughly what's owed minus ninety percent of the new appraised value. In our Ridgeview example, about seventy-four million owed against a fifty-five million appraisal gave an appraisal reduction of about twenty-four and a half million. That cut the interest advances by about a third, shorted the bottom bonds about a million dollars a year, and it's what can shift control up the stack.
+
+MAYA: Number four.
+
+DEV: The decision is a net present value test. For Ridgeview, foreclosure was worth about forty-three point four million in today's dollars, a note sale about forty-six million, and a three year modification with eight million of new equity about sixty point three million on a weighted basis. Foreclosure takes around forty months and the loss on our example was about twenty-seven percent. New money and real structure are what make a modification win.
+
+MAYA: And number five.
+
+DEV: Extend and pretend is ending. One in five twenty twenty-four modifications was back in special servicing within a year, office was worse at twenty-nine percent, and modifications fell from fifty-four percent of resolutions in twenty twenty-four to thirty-seven percent this year, while foreclosures rose to twenty-three percent. The twenty twenty-six workout looks like One New York Plaza and JACX: paydown, leasing reserve, cash sweep, and tests to earn more time.
+
+MAYA: Now the interview line. If someone asks, "How would you think about a defaulted office loan?" what do you say?
+
+DEV: Say this: "I'd start with the documents and a fresh appraisal, because the appraisal reduction tells me what the trust can still advance and who's in control. Then I'd lay out every path, a modification, foreclosure, note sale or discounted payoff, and compare them on a net present value basis for the whole trust. In today's market, I'd only extend if the borrower puts in real new money for a paydown and leasing, with a cash sweep and debt yield tests, because one in five recent modifications has come back within a year."
+
+MAYA: That's a great answer. It shows you know the plumbing, the math and the market.
+
+[MUSIC]
+
+# TEASE
+MAYA: Next week, we go from the loan level to the boardroom. It's Market Watch, and the topic is third quarter REIT earnings season. What the management teams at the big public landlords told investors on their calls, about occupancy, rent growth, the cost of debt and where they're buying and selling, and how to listen to an earnings call like a credit analyst.
+
+DEV: And it ties right back to today. A lot of what we just talked about shows up in those calls, if you know which questions to listen for.
+
+MAYA: Thanks for listening to The CRE Grind. See you next week.

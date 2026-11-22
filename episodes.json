@@ -10,7 +10,7 @@
     "custom_domain": "podcast.houzrealestate.com"
   },
   "ticker": {
-    "as_of": "2026-11-16",
+    "as_of": "2026-11-22",
     "items": [
       {
         "label": "FED FUNDS",
@@ -19,7 +19,7 @@
       },
       {
         "label": "10-YR UST",
-        "value": "4.86%",
+        "value": "5.05%",
         "tone": "bad"
       },
       {
@@ -33,25 +33,18 @@
         "tone": "bad"
       },
       {
-        "label": "RETAIL DQ (OCT)",
-        "value": "7.21% ▲63bp",
+        "label": "SPECIAL SERVICING (OCT)",
+        "value": "11.74% ▲25bp",
         "tone": "bad"
       },
       {
-        "label": "RETAIL AVAIL Q3",
-        "value": "4.8%",
-        "tone": "good"
+        "label": "MULTIFAMILY DQ (OCT)",
+        "value": "8.09% ▲5bp",
+        "tone": "bad"
       }
     ]
   },
   "upcoming": [
-    {
-      "number": 3,
-      "date": "2026-11-22",
-      "type": "Capital Markets",
-      "title": "Special Servicing & Workouts: What Happens When a CMBS Loan Goes Bad",
-      "season": 1
-    },
     {
       "number": 4,
       "date": "2026-11-29",
@@ -64,6 +57,13 @@
       "date": "2026-12-06",
       "type": "Capital Markets",
       "title": "Underwriting a Deal: NOI, Cap Rates, DCF and Sensitivity Tables",
+      "season": 1
+    },
+    {
+      "number": 6,
+      "date": "2026-12-13",
+      "type": "Asset Types",
+      "title": "Data Centers: Power, Hyperscalers, and Financing Digital Infrastructure",
       "season": 1
     }
   ],
@@ -178,6 +178,63 @@
         [
           "96.6%",
           "Kimco leased occupancy, a company record, Q3 2026"
+        ]
+      ],
+      "season": 1
+    },
+    {
+      "number": 3,
+      "slug": "e03-special-servicing",
+      "title": "Special Servicing & Workouts: What Happens When a CMBS Loan Goes Bad",
+      "headline": "Time Is Not Free",
+      "summary": "With a record share of CMBS loans in special servicing and one in five recent modifications coming back, we follow a New Jersey office loan from transfer through the appraisal reduction to the NPV test that decides between a modification, foreclosure, note sale or discounted payoff.",
+      "type": "Capital Markets",
+      "date": "2026-11-22",
+      "audio_file": "cre-grind-e03.mp3",
+      "duration_sec": 2392,
+      "size_bytes": 19132845,
+      "interview_line": "I'd start with the documents and a fresh appraisal, because the appraisal reduction tells me what the trust can still advance and who's in control. Then I'd compare every path, a modification, foreclosure, note sale or discounted payoff, on an NPV basis for the whole trust, and I'd only extend if the borrower puts in real new money for a paydown and leasing, with a cash sweep and debt yield tests, because one in five recent modifications has come back within a year.",
+      "panel": {
+        "title": "Worked example · Parsippany, NJ office loan in special servicing",
+        "rows": [
+          [
+            "2016 loan / value / NOI",
+            "$80M / $125M / $8.0M"
+          ],
+          [
+            "NOI after anchor leaves",
+            "$4.6M (DSCR 0.99x)"
+          ],
+          [
+            "Maturity balance / new appraisal",
+            "$72.5M / $55M"
+          ],
+          [
+            "Appraisal reduction",
+            "≈$24.5M"
+          ],
+          [
+            "NPV: foreclose / note sale",
+            "$43.4M / $46M"
+          ],
+          [
+            "NPV: 3-yr mod with $8M new equity",
+            "$60.3M"
+          ]
+        ]
+      },
+      "stats": [
+        [
+          "11.74%",
+          "Trepp CMBS special servicing rate, October 2026, highest since 2012"
+        ],
+        [
+          "20%",
+          "Share of 2024 CMBS modifications back in special servicing within a year (Trepp)"
+        ],
+        [
+          "37%",
+          "Modifications' share of resolved CMBS balance in 2026, down from 54% in 2024"
         ]
       ],
       "season": 1
