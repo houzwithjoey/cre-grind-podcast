@@ -1,0 +1,286 @@
+# EPISODE 4 — Third Quarter REIT Earnings Season: What Management Teams Told Us
+# COLD OPEN
+MAYA: Here's the number that defined this earnings season. Publicly traded REITs finished the third quarter with their buildings ninety-four point two percent full. That's the highest occupancy Nareit has ever measured. Same-store net operating income was up four point six percent from a year ago.
+
+DEV: And here's the other number. Total funds from operations for the whole industry, the earnings figure REITs are judged on, was down three point two percent. The buildings have never been fuller, and earnings went backwards.
+
+MAYA: So the properties are fine, and something else is eating the profit.
+
+DEV: Something else is eating the profit. And the something else is the cost of money. A ten-year Treasury that's been sitting around five percent, a Fed that raised rates in September, and a mountain of cheap debt from twenty twenty and twenty twenty-one that's coming due and getting replaced at nearly double the coupon. If you want to understand public real estate right now, that gap between the property and the balance sheet is the whole story.
+
+MAYA: That's today. Third quarter REIT earnings season. What the management teams told investors, sector by sector, and how to listen to an earnings call the way a credit analyst does.
+
+[MUSIC]
+
+# INTRO
+MAYA: Welcome to The CRE Grind, one commercial real estate topic per episode, deep enough that you could talk about it in an interview. I'm Maya.
+
+DEV: And I'm Dev. I spent my career on the lending side, originating loans and later working them out. Which means when I listen to a REIT earnings call, I'm not listening the way the stock analysts are. They want to know if earnings per share beat the estimate by a penny. I want to know if this company can pay back its bonds.
+
+MAYA: And that's the lens for today, because if you're interviewing for a credit role, a debt fund, a bank, a special servicer, a rating agency, you'll be expected to have an opinion on public REITs. They're borrowers, they're competitors for deals, and they're the most transparent window into how real estate is doing, because they have to report every ninety days.
+
+DEV: Exactly. Private landlords don't publish anything. REITs publish a press release, a supplemental package that runs fifty pages or more, and then they get on a call and answer questions. It's free market research.
+
+MAYA: Here's the plan. First, the scorecard. What happened across the sectors this quarter, who's winning and who's struggling. Second, the vocabulary. We'll build a fictional REIT and walk through F F O, adjusted F F O, same-store N O I and leasing spreads, including why the headline leasing number can fool you. Third, the credit lens. Leverage, coverage, bond covenants, and what happens when cheap debt gets refinanced. Fourth, public versus private: what the stock price says a building is worth, and why that gap is driving mergers and take-privates. Then the five things to remember.
+
+DEV: And one running example the whole way through. A made-up office REIT, so the math stays clean, but every number in it is anchored to something a real company reported this quarter.
+
+# SEGMENT 1 — THE SCORECARD
+MAYA: Let's start with the scoreboard. Give me the big picture from Nareit's industry tracker.
+
+DEV: The trade group for REITs puts out a quarterly tracker that adds up all the listed equity REITs. The third quarter version came out on November seventeenth. Occupancy, ninety-four point two percent, the highest on record. Net operating income up seven percent year over year. Same-store N O I, which strips out acquisitions and sales, up four point six percent. And funds from operations, twenty point one billion dollars, down three point two percent.
+
+MAYA: Why down, if everything else is up?
+
+DEV: Nareit's explanation is that a few companies had one-off events that dragged the total down, and if you exclude them, funds from operations was up about three percent. More than sixty-five percent of REITs grew it. So it's not a collapse. But even three percent earnings growth on top of seven percent N O I growth tells you the gap is going somewhere. And it's going to interest expense.
+
+MAYA: Let's go sector by sector. Who had the best quarter?
+
+DEV: I'd put retail at the top, which connects to our second episode. Retail REIT occupancy was ninety-seven and a half percent, the highest of any property type. Kimco, the big grocery-anchored shopping center owner, hit ninety-six point six percent occupancy, an all-time high for the company, and its small-shop occupancy, the little tenants in between the anchors, tied its all-time high at ninety-two point nine percent. And it raised guidance again.
+
+MAYA: And net lease?
+
+DEV: Net lease was rock solid. N N N REIT, which owns thousands of single-tenant retail boxes, reported occupancy of ninety-nine point two percent. Realty Income, the biggest net lease company, invested about two point six billion dollars in the quarter at an initial cash yield of about six point eight percent, and it reaffirmed a target of ten billion dollars of investment for the year. Here's a detail I love. Its team looked at about fifty-nine billion dollars of potential deals in the quarter and did about four percent of them.
+
+MAYA: So they can be incredibly picky.
+
+DEV: They can be picky because they have scale and a low cost of capital, and that's a theme we'll come back to. Then industrial. Prologis, the largest warehouse owner in the world, reported on October fifteenth. Occupancy at the end of the quarter, ninety-five point six percent. And rent change on rollover was thirty-eight percent on a net effective basis, twenty-three percent on a cash basis.
+
+MAYA: Thirty-eight percent. Meaning when an old lease ends and a new one starts, the rent jumps thirty-eight percent?
+
+DEV: On average across what rolled that quarter, yes. Those are leases signed five or seven years ago at much lower rents. The market rent went up a lot in twenty twenty-one and twenty twenty-two, and Prologis is still catching up to it. That's called embedded mark to market, and it's one of the most valuable things a landlord can have, because it's growth that's already baked in. The other thing from Prologis is data centers. It now has a pipeline of about five point eight gigawatts of potential data center capacity, and roughly seventeen percent of its new leasing in the United States came from customers tied to the data center supply chain.
+
+MAYA: A warehouse company talking about gigawatts.
+
+DEV: Everybody's talking about gigawatts. Equinix, the data center REIT, booked about five hundred thirty-three million dollars of annualized new business in the quarter, the most it has ever booked, up thirty-five percent from a year earlier, and raised its full-year outlook for the third quarter in a row. Its chief executive said, roughly, there isn't enough capacity to meet the demand they see. But she also gave a warning a credit person should hear: more than a hundred A I cloud providers are chasing business, and some of them will fail. Equinix said its exposure to that group is under two percent of its recurring revenue.
+
+MAYA: Okay, the surprise of the season. Office.
+
+DEV: Office was the surprise, especially in Manhattan. Office REIT occupancy was eighty-seven point nine percent, up two point four points from a year ago. That's a big move for a sector everyone wrote off. S L Green, the largest Manhattan office landlord, reported on October twenty-first. Its same-store Manhattan office occupancy was ninety-five percent, counting leases signed but not yet started, up from about ninety-three percent at the end of last year. It signed about five hundred ninety thousand square feet of Manhattan office leases in the quarter, at an average starting rent of about a hundred and six dollars a square foot, for an average of almost eleven years.
+
+MAYA: And Vornado?
+
+DEV: Vornado reported on November second. Thirty Manhattan office leases, about four hundred eighty-nine thousand square feet, at average starting rents of about a hundred and twenty-three dollars. Management said overall Manhattan leasing is running at the highest level since two thousand. It says the first phase of its Penn District redevelopment around Penn Station is complete after about two and a half billion dollars of spending. And then the big one: the three fifty Park Avenue deal with Citadel, the hedge fund, where Citadel takes about one point oh five million square feet in a new tower. Vornado and Rudin now hold forty percent of that joint venture, and the Citadel side holds sixty percent. Vornado expects to book a gain of about four hundred eighty-five million dollars on it in the fourth quarter.
+
+MAYA: And B X P, the old Boston Properties?
+
+DEV: B X P beat estimates and raised guidance. It leased one point two million square feet in the quarter, and occupancy rose a full point to eighty-nine point four percent. So the top of the office market, the trophy buildings, is genuinely tight. The bottom of the market, the commodity buildings, the ones in our special servicing episode, is a different planet. That's why you can have Manhattan office REITs raising guidance in the same month that office C M B S delinquency is above twelve percent.
+
+MAYA: Who struggled?
+
+DEV: Two groups. Apartments in the Sunbelt, and life science. Let's do apartments. Camden, the big Houston-based apartment REIT, has roughly a quarter of its N O I in Texas. It beat on earnings but cut its full-year outlook for same-property revenue and N O I. The interesting part is what management said about supply. New apartment completions in its Sunbelt markets have fallen to a seven-year low, so the glut is burning off. But concessions are what they called incredibly sticky, from about three weeks free in some Florida markets up to two months free in Austin. And revenue growth in Dallas was under one percent, Houston about half a percent.
+
+MAYA: So the supply is going away, but the free rent hasn't.
+
+DEV: Right. Landlords who are leasing up new buildings still have to fill them, and two months free is how you fill them. The other apartment story is the AvalonBay and Equity Residential merger, announced in May, an all-stock deal valued at about sixty-nine billion dollars including debt, which would create the largest apartment owner among the REITs, with more than a hundred eighty thousand units. Equity Residential pulled its earnings guidance because of the pending deal, so there's less to compare this quarter.
+
+MAYA: And life science.
+
+DEV: Alexandria Real Estate, the biggest lab landlord, had a rough quarter. Occupancy was eighty-seven point one percent. It took about six hundred thirty-eight million dollars of impairment charges, which means writing down buildings it plans to sell. Funds from operations per share was a dollar fifty-four, against two twenty-two a year earlier. That's down about thirty percent. And management told investors to expect occupancy pressure in the first half of twenty twenty-seven, with about one point four million square feet of key leases expiring, and same-property results still negative next year.
+
+MAYA: So if I zoom out, retail, net lease, industrial and data centers are strong. Trophy office is surprisingly strong. Sunbelt apartments are healing slowly. Labs are still in the hole.
+
+DEV: That's the scorecard. And all of them have the same headwind, which is interest rates. The Fed raised its target range in September to three and three quarters to four percent, held it there in October with two members voting to go higher, and meets again December eighth and ninth. The ten-year was around five point one percent in mid-November. S L Green said right in its guidance that higher rates were costing it about twenty-five cents a share.
+
+[MUSIC]
+
+# SEGMENT 2 — THE VOCABULARY, WITH ONE FICTIONAL REIT
+MAYA: Let's build our example. Who are we looking at?
+
+DEV: Let's call it Hudson Meridian Office Trust. Fictional. It owns office buildings in Midtown Manhattan, on the Jersey City waterfront, and a couple of towers in Houston. It reports its third quarter and annualizes to round numbers. Cash net operating income of six hundred million dollars a year. General and administrative expense, the corporate overhead, forty million. Total debt, five billion dollars, at an average interest rate of four point four percent. Cash on hand, three hundred million. A hundred million shares outstanding, trading at forty dollars a share. And it pays a dividend of two dollars a share.
+
+MAYA: Okay. Start with the earnings number everyone quotes. Funds from operations.
+
+DEV: F F O. It exists because regular accounting earnings, net income, are almost useless for real estate. Under the accounting rules, you depreciate a building every year as if it's wearing out, like a truck. But a well-located building in Manhattan doesn't lose value like a truck. So the industry created F F O, which basically takes net income, adds back the real estate depreciation, and removes gains and losses from selling property. For a simple company like ours, you can approximate it as N O I minus overhead minus interest.
+
+MAYA: So for Hudson Meridian, six hundred minus forty minus interest.
+
+DEV: Interest is five billion times four point four percent, which is two hundred twenty million dollars. So F F O is six hundred minus forty minus two twenty, which is three hundred forty million dollars. Divide by a hundred million shares and you get three dollars and forty cents of F F O per share.
+
+MAYA: And the dividend is two dollars. So they're paying out well under what they earn.
+
+DEV: On F F O, yes, about fifty-nine percent. But F F O isn't cash in the bank, and here's where a credit person gets more skeptical than an equity person. F F O ignores two big things. The first is straight-line rent. If a tenant signs a ten-year lease with free rent up front and bumps later, the accounting rules average the rent over the whole term. So in the early years the company books more revenue than it actually collects. The second, and the much bigger one for office, is the money you spend to keep the buildings leased. Tenant improvement allowances, leasing commissions to brokers, and maintenance capital spending, like a new roof or elevator modernization.
+
+MAYA: So that's adjusted F F O.
+
+DEV: Adjusted F F O, or A F F O, sometimes called funds available for distribution. Companies define it a little differently, which is itself something to listen for. For Hudson Meridian, let's say straight-line rent was twenty million more than the cash it actually collected, and recurring capital spending plus leasing costs was ninety million. So A F F O is three forty minus twenty minus ninety, which is two hundred thirty million, or two dollars and thirty cents a share.
+
+MAYA: And against a two dollar dividend, that's a much tighter payout.
+
+DEV: About eighty-seven percent. That's fine, but there's not a lot of cushion. If leasing costs go up, and in office they always go up when you sign a lot of leases, that dividend is suddenly uncovered. This is why the first thing I look at in an office REIT's supplemental isn't F F O. It's the leasing cost table.
+
+MAYA: Next term. Same-store N O I.
+
+DEV: Same-store, sometimes called same-property, is the N O I growth only from buildings the company owned in both periods. It's the cleanest measure of whether the real estate itself is getting better, because it removes the effect of buying and selling. When Nareit says same-store N O I grew four point six percent across the industry, that's organic growth. When S L Green says its Manhattan same-store cash N O I grew five percent excluding termination fees, same idea.
+
+MAYA: Why exclude termination fees?
+
+DEV: Because when a tenant pays to break its lease early, the landlord gets a lump of cash that quarter, and it looks like growth, but it's actually the opposite. You just lost a tenant. Good companies show the number both ways. If a company only shows it with termination income included, that's a yellow flag.
+
+MAYA: Okay, now leasing spreads. This is the one you said can fool you.
+
+DEV: This is the one. When a REIT signs a lease on space that was previously leased, it reports the new rent compared to the old rent. That's the leasing spread, or mark to market. S L Green said its Manhattan office leases this quarter were signed at about thirteen point six percent above the previous fully escalated rents. B X P reported spreads of six and a half percent on a gross basis. Those headlines sound great. But they leave out the free rent and the tenant improvement money it took to get the deal done.
+
+MAYA: Show me with Hudson Meridian.
+
+DEV: Hudson Meridian signs a hundred thousand square feet with a law firm in a Midtown tower. The old tenant was paying eighty-eight dollars a square foot by the end of its lease, after all its annual bumps. The new lease starts at a hundred dollars a square foot. So the press release says the leasing spread was plus thirteen point six percent. A hundred divided by eighty-eight, minus one.
+
+MAYA: Same as S L Green's number, conveniently.
+
+DEV: On purpose. Now the fine print. The lease is ten and a half years, a hundred twenty-six months. The landlord gave nine months of free rent, which is right around the eight point two months S L Green reported on average this quarter. And it gave a tenant improvement allowance of ninety dollars a square foot, also close to what S L Green disclosed. To keep it simple, I'll ignore the annual rent bumps and the broker commissions.
+
+MAYA: So walk me through the net effective rent.
+
+DEV: The tenant pays rent for a hundred twenty-six months minus nine free, so a hundred seventeen months. At a hundred dollars a year, that's about eight dollars and thirty-three cents a month per square foot. Times a hundred seventeen months, the landlord collects nine hundred seventy-five dollars per square foot over the whole lease. Subtract the ninety dollars of improvement money, and the landlord nets eight hundred eighty-five dollars. Spread that over ten and a half years, and the net effective rent is about eighty-four dollars and thirty cents a square foot per year.
+
+MAYA: Which is less than the eighty-eight the old tenant was paying.
+
+DEV: About four percent less. So the headline says rents went up thirteen point six percent, and the economics say the landlord is getting about four percent less than before, and it hasn't even paid the brokers yet. Now, to be fair, the comparison isn't perfect, because the old lease also had free rent and improvements back when it was signed, twelve years ago. But concessions in Manhattan are much bigger than they were then. This is why, when I'm underwriting a loan on that building, I underwrite net effective rent, not face rent.
+
+MAYA: And if I hear an analyst on a call ask about net effective rents, now I know why.
+
+DEV: That's the best question anyone can ask an office REIT. And notice Prologis reports its rent change on a net effective basis as its headline, thirty-eight percent, and the cash number, twenty-three percent, right next to it. Industrial concessions are small, so the two are close enough that the story holds either way. In office, they can tell opposite stories.
+
+MAYA: One more term. Guidance.
+
+DEV: Most REITs give a full-year range for F F O per share, same-store N O I, occupancy and sometimes acquisitions and sales. The third quarter call is when they usually narrow it and sometimes give an early look at next year. What you listen for is which way it moved and why. S L Green raised its F F O guidance from five sixty to five ninety, up to six fifty to six seventy. But almost all of that increase was a one-time gain from selling a stake in its restaurant and hospitality business, and the company itself said higher interest rates took away about a quarter a share. So the raise is real money, but it's not the buildings getting better.
+
+MAYA: So guidance raised for a one-time reason is different from guidance raised because rents are going up.
+
+DEV: Completely different. And a guidance cut for the right reason can be fine. Camden cut its revenue outlook, but it also told you supply is at a seven-year low. If I'm a lender, I'd rather hear a realistic cut than an optimistic raise that gets walked back in February.
+
+[MUSIC]
+
+# SEGMENT 3 — THE CREDIT LENS
+MAYA: Now let's switch to your chair. You're the credit analyst. Hudson Meridian wants to issue bonds, or you're a bank deciding whether to renew its credit line. Where do you start?
+
+DEV: Leverage. And in the public REIT world the main leverage number isn't loan to value, it's net debt to E B I T D A. E B I T D A is earnings before interest, taxes, depreciation and amortization. For a REIT, it's basically N O I minus overhead. Hudson Meridian has six hundred of N O I minus forty of overhead, so five hundred sixty million of E B I T D A. Net debt is five billion of debt minus three hundred million of cash, so four point seven billion. Four point seven billion divided by five hundred sixty million is about eight point four times.
+
+MAYA: Is eight point four times high?
+
+DEV: For a REIT, yes. Most investment grade REITs sit somewhere between five and seven times. Net lease and industrial names tend to be on the lower end. B X P, for comparison, said its share of net debt to E B I T D A improved to about seven and a half times this quarter, from about seven point nine. Office companies run higher because their cash flow is lumpier and they carry big development pipelines. So at eight point four, Hudson Meridian is on the high side and the rating agencies would be watching.
+
+MAYA: What's the second number?
+
+DEV: Coverage. How many times over does E B I T D A pay the interest bill? Five hundred sixty million divided by two hundred twenty million of interest is about two point five five times. That's okay. Not great. Many investment grade REITs are well above three times.
+
+MAYA: And then covenants. This is the part I've never really understood for REITs.
+
+DEV: It's simpler than it sounds. Most REITs borrow unsecured, meaning the bonds aren't backed by any specific building. They're backed by the whole company. Nareit says eighty-three percent of listed REIT debt is unsecured, and ninety-two percent is fixed rate. Because the bondholders don't have a mortgage on anything, they protect themselves with a handful of tests written into the bond documents. There are four you'll see almost everywhere.
+
+MAYA: Go one at a time.
+
+DEV: First, total debt to total assets, usually has to stay under sixty percent. And importantly, assets here are measured at undepreciated book value, what the company paid for them plus what it's spent, not market value. Say Hudson Meridian's undepreciated assets are ten and a half billion. Five billion over ten and a half is about forty-eight percent. Passes. Second, secured debt to total assets, usually under forty percent. Hudson Meridian has one point two billion of mortgage debt on a couple of buildings, so about eleven percent. Passes easily. Third, interest coverage, E B I T D A over interest, usually has to be at least one and a half times. We're at two point five five. Passes. And fourth, the one credit people care most about, unencumbered assets to unsecured debt, usually at least a hundred fifty percent.
+
+MAYA: Unencumbered meaning not pledged to a mortgage.
+
+DEV: Right. It's the pool of buildings the unsecured bondholders would actually be able to reach. Hudson Meridian has about eight billion of unencumbered assets, at book value, and three point eight billion of unsecured debt. That's about two hundred ten percent. Comfortable.
+
+MAYA: So on paper it's fine.
+
+DEV: On paper. And here's the subtlety. Because those tests use book value, a company can fail the market and pass the covenants. Plenty of office buildings are worth far less than book today, and the covenants won't show it. That's why the rating agencies and good bond analysts look past the covenants to leverage on market value and to the quality of the unencumbered pool. If all the unencumbered buildings are the half-empty ones in Houston's Energy Corridor, and the trophy Midtown tower is the one with the mortgage on it, the bondholders' protection is weaker than the ratio suggests.
+
+MAYA: Now the refinancing problem. The cold open.
+
+DEV: Let's make it real. In September, Simon Property Group, the mall REIT, sold eight hundred million dollars of new bonds: half due twenty thirty-two at a five and a quarter percent coupon, and half due twenty thirty-six at about five point six five percent. The proceeds were to pay off seven hundred fifty million dollars of bonds at three and a quarter percent that mature this year. Same company, same credit quality, more than two points higher. And B X P sold seven hundred million of ten-year bonds at a coupon of just over six percent.
+
+MAYA: Run it through Hudson Meridian.
+
+DEV: Hudson Meridian has seven hundred million of bonds at three and a quarter percent maturing next year. It refinances them with ten-year bonds at about six percent, like B X P. The rate goes up by two point eight percentage points. Seven hundred million times two point eight percent is about nineteen point six million dollars a year of extra interest. Divide by a hundred million shares, and that's almost twenty cents a share. Against three forty of F F O, that's about a six percent hit to earnings, from one refinancing. And the buildings didn't change at all.
+
+MAYA: And coverage?
+
+DEV: Interest goes from two hundred twenty million to about two hundred thirty-nine point six. Coverage drops from about two point five five times to about two point three four. Still well above the covenant. But now stress it. Say leasing goes the wrong way and N O I drops ten percent, to five hundred forty million. E B I T D A falls to five hundred, and leverage jumps from about eight point four times to nine point four times. That's the kind of number that gets a rating agency to put a company on negative outlook. And a downgrade makes the next refinancing even more expensive.
+
+MAYA: So this is why every REIT on the call talks about its maturity schedule.
+
+DEV: It's the first thing I'd listen for. What's maturing in the next twenty-four months, at what coupon, and how will they pay it off? Sell buildings, issue new bonds, draw on the credit line, issue stock? The industry's weighted average interest rate is about four point three percent, with about six years of average remaining term, per Nareit. So the industry hasn't absorbed today's rates yet. Every year a slice of that four point three percent debt turns into five and a half or six percent debt. It's a slow leak, not a burst pipe, but it's going to keep pressing on earnings growth for years.
+
+MAYA: Which explains why F F O can fall while N O I rises seven percent.
+
+DEV: That's exactly the cold open. The other way companies handle it is by selling assets and using the cash to pay down debt. S L Green has a contract to sell one ten Greene Street in Soho for about two hundred twenty-six million dollars. Alexandria is selling buildings and taking impairments to do it. Camden sold its California portfolio in July. When a REIT is a net seller, that's often a balance sheet decision more than a real estate decision.
+
+MAYA: And from the lender's seat, those sales are deals for somebody.
+
+DEV: For private buyers, and for the lenders who finance them. A lot of the deal flow in the private debt market this year has been REITs selling non-core assets to private equity, who then go borrow from debt funds and banks. If you work at a place like Rialto, the REIT disposition list is a pipeline.
+
+[MUSIC]
+
+# SEGMENT 4 — PUBLIC VERSUS PRIVATE
+MAYA: Last segment. You said the stock price tells you what a building is worth. Explain.
+
+DEV: The stock market is putting a price on the whole company every second. So you can back out what cap rate the market is implicitly paying for the buildings. Hudson Meridian has a hundred million shares at forty dollars, so the equity is worth four billion. Add the net debt of four point seven billion, and the total enterprise value is eight point seven billion. That's what you'd pay to own all the buildings outright. Its cash N O I is six hundred million. Six hundred divided by eight point seven billion is an implied cap rate of about six point nine percent.
+
+MAYA: And what would the buildings sell for privately?
+
+DEV: Say the private market for that portfolio, the appraisers and the brokers, would put it at a six and a quarter percent cap rate. Six hundred million divided by six and a quarter percent is a gross asset value of nine point six billion. Subtract the four point seven billion of net debt and the net asset value, the N A V, is four point nine billion, or forty-nine dollars a share. The stock trades at forty. That's about an eighteen percent discount to N A V.
+
+MAYA: So the public market says the buildings are worth less than the private market does.
+
+DEV: Right now, for a lot of REITs, yes. And there are only a few ways a gap like that closes. The stock goes up. The private values come down to meet it. Or somebody buys the company. And that's exactly what's been happening this year. Veris Residential, the Jersey City apartment REIT that used to be an office company called Mack Cali, agreed in February to be taken private by a group led by Affinius Capital for about three and a half billion dollars, nineteen dollars a share in cash, and that deal was completed in May. A private buyer looked at the public price, decided the buildings were worth more, and bought the whole thing.
+
+MAYA: And the AvalonBay and Equity Residential merger is the other version.
+
+DEV: That's the public-to-public version. When neither stock gets credit for its real estate, two companies combine to cut overhead, the companies estimated about a hundred twenty-five million dollars of savings, and to get bigger and cheaper access to capital. Bigger issuers usually borrow at tighter spreads.
+
+MAYA: Connect this back to Realty Income being picky.
+
+DEV: This is the cost of capital game, and it's the key to every external growth story. A REIT buys a building only if the yield on the building beats the cost of the money used to buy it. A simple way to think about the cost of equity is the A F F O yield, A F F O per share divided by the stock price. For Hudson Meridian that's two thirty over forty, about five point seven five percent. Say it funds a purchase with sixty percent stock and forty percent new bonds at five and a half percent. Its blended cost of capital is about five point six five percent.
+
+MAYA: And Realty Income was buying at six point eight.
+
+DEV: So if a company with that kind of cost of capital buys at six point eight, the spread is about one point one five percent, a hundred fifteen basis points. That's a healthy spread and it's why the net lease giants keep growing. Now flip it. Hudson Meridian, trading at a discount to N A V with leverage at eight point four times, would be crazy to issue stock at forty when it thinks the stock is worth forty-nine. Every share sold is selling a dollar of real estate for about eighty-two cents. So it doesn't buy, it sells. Strong balance sheets get to be buyers. Weak balance sheets become sellers. That's the sorting that happened this quarter.
+
+MAYA: So let me put it together. If I'm listening to a call this week, what are the questions in my head?
+
+DEV: I'd say five, in order. One, is same-store N O I growing, and is it growing because of occupancy or because of rent? Two, on leasing, what were the concessions, free rent and improvement money, and what's the net effective rent? Three, what's the guidance change, and is it the buildings or one-time items? Four, what's maturing in the next two years, at what coupon, and what's the plan to pay it? And five, is the company a buyer or a seller, and does the stock price let it be the one it wants to be?
+
+MAYA: And that last one tells you whether management is playing offense or defense.
+
+DEV: It tells you everything about the next year. And if you're in a debt fund, it tells you who's going to be calling you. The sellers' buyers need loans.
+
+MAYA: Let me ask about Texas specifically, because Hudson Meridian has Houston towers and Camden is a Houston company.
+
+DEV: Texas is the mirror image of Manhattan right now. Houston office, particularly older buildings in places like the Energy Corridor and parts of downtown, still has some of the highest vacancy in the country. In our special servicing episode, we talked about a big Brookfield office loan in Houston heading into special servicing. For a REIT with Houston office, that's the part of the portfolio you'd ask about on the call: what's the occupancy, what are the concessions, and would they sell. On apartments, the Texas story is supply finally burning off, but the free rent hanging around, two months in Austin, and slow revenue growth in Dallas and Houston. And analysts flagged property taxes in Texas as a risk for Camden, since property tax is the biggest single expense line on a Texas apartment building.
+
+MAYA: And New Jersey?
+
+DEV: The Jersey City waterfront is a good example of the public to private shift. Veris spent years selling its suburban office buildings and turning itself into a waterfront apartment company, and then a private buyer took it out. Across the river, the Manhattan trophy market is tight enough that a few blocks of Midtown is now leasing like a different city from the rest of the office world.
+
+[MUSIC]
+
+# WRAP — FIVE THINGS TO REMEMBER
+MAYA: Let's wrap up. Five things to remember from third quarter earnings season.
+
+DEV: Number one. The buildings are full, and the balance sheets are the story. Listed REITs hit ninety-four point two percent occupancy, the highest on record, with same-store N O I up four point six percent, while industry funds from operations fell three point two percent. Retail, net lease, industrial and data centers led. Trophy Manhattan office surprised to the upside. Sunbelt apartments and life science lagged.
+
+MAYA: Number two.
+
+DEV: Know the earnings vocabulary. F F O adds back depreciation. A F F O subtracts straight-line rent and the money it takes to keep buildings leased, and that's the cash number that covers the dividend. In our Hudson Meridian example, three dollars and forty cents of F F O became two dollars and thirty cents of A F F O, and the dividend payout went from about fifty-nine percent to about eighty-seven percent.
+
+MAYA: Number three.
+
+DEV: Headline leasing spreads can fool you. Our Midtown lease was a hundred dollars against eighty-eight before, plus thirteen point six percent. But after nine months free and ninety dollars of improvement money, the net effective rent was about eighty-four thirty, roughly four percent below the old rent. Always ask for net effective.
+
+MAYA: Number four.
+
+DEV: Look at the balance sheet like a bondholder. Net debt to E B I T D A, coverage, the four unsecured covenants, and the maturity schedule. Hudson Meridian was at about eight point four times leverage and two and a half times coverage. Refinancing seven hundred million of three and a quarter percent bonds at about six percent costs almost twenty cents a share, about six percent of F F O, with nothing changing at the buildings. That's what Simon, B X P and everyone else is living through.
+
+MAYA: And number five.
+
+DEV: Public versus private. Back out the implied cap rate from the stock price. Hudson Meridian traded at about a six point nine percent implied cap rate, against a private value at six and a quarter percent, an eighteen percent discount to N A V. Gaps like that result in take-privates like Veris, mergers like AvalonBay and Equity Residential, and asset sales that become deal flow for private lenders. Companies with a cheap cost of capital, like Realty Income, buy. Companies at a discount sell.
+
+MAYA: Now the interview line. Someone asks, "What did you take away from third quarter REIT earnings?" What do you say?
+
+DEV: Say this: "Operations were the best on record. Occupancy hit about ninety-four percent and same-store N O I grew over four and a half percent, but industry F F O fell because cheap debt is being refinanced at five and a half to six percent. So when I listen to a call, I check leasing on a net effective basis and then go straight to the balance sheet: net debt to E B I T D A, what's maturing and at what coupon, and whether the company is a buyer or a seller. The REITs trading below N A V are selling assets, and that's deal flow for private lenders."
+
+MAYA: That's a great answer. It has the data, the mechanics and a point of view about where the opportunity is.
+
+[MUSIC]
+
+# TEASE
+MAYA: Next week, we slow way down and build the engine underneath all of this. It's the underwriting episode. N O I, cap rates, a full ten-year discounted cash flow, and the sensitivity tables that every analyst puts in front of a credit committee. We'll take one building from rent roll to valuation, step by step.
+
+DEV: And everything we said today about net effective rent and the cost of debt comes right back. Bring a calculator, or just bring your headphones.
+
+MAYA: Thanks for listening to The CRE Grind. See you next week.

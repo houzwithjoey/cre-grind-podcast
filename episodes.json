@@ -10,7 +10,7 @@
     "custom_domain": "podcast.houzrealestate.com"
   },
   "ticker": {
-    "as_of": "2026-11-22",
+    "as_of": "2026-11-29",
     "items": [
       {
         "label": "FED FUNDS",
@@ -19,7 +19,7 @@
       },
       {
         "label": "10-YR UST",
-        "value": "5.05%",
+        "value": "5.13%",
         "tone": "bad"
       },
       {
@@ -33,25 +33,18 @@
         "tone": "bad"
       },
       {
-        "label": "SPECIAL SERVICING (OCT)",
-        "value": "11.74% ▲25bp",
-        "tone": "bad"
+        "label": "REIT OCCUPANCY (Q3)",
+        "value": "94.2% record",
+        "tone": "good"
       },
       {
-        "label": "MULTIFAMILY DQ (OCT)",
-        "value": "8.09% ▲5bp",
-        "tone": "bad"
+        "label": "REIT SAME-STORE NOI (Q3)",
+        "value": "+4.6% YoY",
+        "tone": "good"
       }
     ]
   },
   "upcoming": [
-    {
-      "number": 4,
-      "date": "2026-11-29",
-      "type": "Market Watch",
-      "title": "Q3 REIT Earnings Season: What Management Teams Told Us",
-      "season": 1
-    },
     {
       "number": 5,
       "date": "2026-12-06",
@@ -64,6 +57,13 @@
       "date": "2026-12-13",
       "type": "Asset Types",
       "title": "Data Centers: Power, Hyperscalers, and Financing Digital Infrastructure",
+      "season": 1
+    },
+    {
+      "number": 7,
+      "date": "2026-12-20",
+      "type": "Market Watch",
+      "title": "Office Distress & Conversions: The New York Playbook",
       "season": 1
     }
   ],
@@ -235,6 +235,67 @@
         [
           "37%",
           "Modifications' share of resolved CMBS balance in 2026, down from 54% in 2024"
+        ]
+      ],
+      "season": 1
+    },
+    {
+      "number": 4,
+      "slug": "e04-q3-reit-earnings",
+      "title": "Q3 REIT Earnings Season: What Management Teams Told Us",
+      "headline": "Full Buildings, Expensive Money",
+      "summary": "Listed REITs hit an all-time-high 94.2% occupancy in the third quarter, yet industry FFO fell. We go sector by sector through what SL Green, Vornado, Prologis, Equinix, Realty Income, Camden and Alexandria told investors, then use a fictional New York, New Jersey and Houston office REIT to work through FFO, AFFO, net effective rent, unsecured covenants, refinancing math and the discount to NAV, the way a credit analyst listens to an earnings call.",
+      "type": "Market Watch",
+      "date": "2026-11-29",
+      "audio_file": "cre-grind-e04.mp3",
+      "duration_sec": 2396,
+      "size_bytes": 19167021,
+      "interview_line": "Operations were the best on record. Occupancy hit about 94% and same-store NOI grew over four and a half percent, but industry FFO fell because cheap debt is being refinanced at five and a half to six percent. So when I listen to a call, I check leasing on a net effective basis and then go straight to the balance sheet: net debt to EBITDA, what's maturing and at what coupon, and whether the company is a buyer or a seller. The REITs trading below NAV are selling assets, and that's deal flow for private lenders.",
+      "panel": {
+        "title": "Worked example · Hudson Meridian Office Trust (fictional NY/NJ/Houston office REIT)",
+        "rows": [
+          [
+            "Cash NOI / G&A / interest",
+            "$600M / $40M / $220M"
+          ],
+          [
+            "FFO / AFFO per share",
+            "$3.40 / $2.30 (dividend $2.00)"
+          ],
+          [
+            "Midtown lease: headline spread",
+            "+13.6% ($100 vs. $88)"
+          ],
+          [
+            "Net effective rent (9 mo free, $90 TI)",
+            "≈$84.30/SF, about 4% below old rent"
+          ],
+          [
+            "Net debt/EBITDA / coverage",
+            "8.4x / 2.55x"
+          ],
+          [
+            "Refi $700M from 3.25% to ~6.05%",
+            "−$0.20/share (≈6% of FFO)"
+          ],
+          [
+            "Implied cap rate / NAV discount",
+            "6.9% / 18% ($40 vs. $49)"
+          ]
+        ]
+      },
+      "stats": [
+        [
+          "94.2%",
+          "Listed REIT occupancy in Q3 2026, the highest Nareit has recorded"
+        ],
+        [
+          "−3.2%",
+          "Year-over-year change in industry FFO, even as NOI rose 7% (Nareit)"
+        ],
+        [
+          "38%",
+          "Prologis net effective rent change on rollover in Q3 2026"
         ]
       ],
       "season": 1

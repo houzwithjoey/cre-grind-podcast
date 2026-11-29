@@ -33,6 +33,8 @@ PRON = {
     r"\bMacklowe\b": "Mack-low", r"\bInnovo\b": "In-no-vo", r"\bIntell\b": "In-tell",
  r"\bLNR\b": "L N R", r"\bCREFC\b": "Cref-see", r"\bJACX\b": "Jacks", r"\bSoHo\b": "Soho", r"\bKeyBank\b": "Key Bank",
     r"\bParsippany\b": "Par-sip-uh-nee", r"\bSpeyer\b": "Spy-er", r"\bRudin\b": "Roo-din", r"\bArgentic\b": "Ar-jen-tick", r"\bREO\b": "R E O",
+    r"\bNareit\b": "Nair-eet", r"\bPrologis\b": "Pro-low-jis", r"\bAffinius\b": "Af-fin-ee-us", r"\bVeris\b": "Vair-iss", r"\bMack Cali\b": "Mack Callie",
+    r"\bAvalonBay\b": "Avalon Bay", r"\bEBITDA\b": "E B I T D A", r"\bGAAP\b": "gap", r"\bBXP\b": "B X P", r"\bAI\b": "A I", r"\bEquinix\b": "Eck-win-icks",
     r"\bSF\b": "square feet", r"\bpsf\b": "per square foot", r"\bYoY\b": "year over year",
 }
 
