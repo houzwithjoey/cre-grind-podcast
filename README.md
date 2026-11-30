@@ -41,3 +41,12 @@ On-demand company profiles. Public information only: never use details from Joey
 Audio: `docs/deal-makers/audio/deal-makers-eNN-<company>.mp3` (64 kbps mono). Feed: `/deal-makers/feed.xml`.
 Outline: cold open → origin → what they do and how they make money → defining deals → partners and competitors → where they stand now → if you're interviewing there → five takeaways and a networking line.
 To publish: add the episode to `deal-makers.json` (duration_sec and size_bytes from the MP3), add `notes.md` and `script.txt`, run `python3 tools/build.py`, then commit and push.
+
+## Pronunciation (read before every render)
+
+`tools/pronunciations.json` is the single source of truth for how names and words should sound in all of Joey's audio (CRE Grind, Deal Makers, video lessons, reels). `tools/render.py` loads it automatically, on top of the acronym rules in its `PRON` dict.
+
+- Joey's corrections live there (e.g. **Rialto = ree-AL-toh**). Never remove or change an entry he gave.
+- New name fixes go in this file, not in scripts: `{"say": respelling, "sounds_like": plain description, "ipa": ..., "source": ...}`.
+- Pick the respelling by checking phonemes (`Kokoro(...).tokenizer.phonemize(word, "en-us")`) and a short test clip transcribed with faster-whisper.
+- Acronym rules (spell out vs. say as a word) stay in the `PRON` dict in `tools/render.py`.
