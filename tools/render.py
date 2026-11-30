@@ -38,6 +38,14 @@ PRON = {
     r"\bSF\b": "square feet", r"\bpsf\b": "per square foot", r"\bYoY\b": "year over year",
 }
 
+_LEX = os.path.join(os.path.dirname(os.path.abspath(__file__)), "pronunciations.json")
+if not os.path.exists(_LEX):  # render.py is copied to the TTS folder; fall back to the repo copy
+    _LEX = "/home/claude/cre-grind-podcast/tools/pronunciations.json"
+if os.path.exists(_LEX):
+    import json
+    for _w, _v in json.load(open(_LEX, encoding="utf-8"))["words"].items():
+        PRON[r"\b" + re.escape(_w) + r"\b"] = _v["say"]
+
 def speakable(t):
     for pat, rep in PRON.items():
         t = re.sub(pat, rep, t)
