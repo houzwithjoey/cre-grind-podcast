@@ -1,6 +1,29 @@
 {
-  "_about": "Shared pronunciation list for every Houz voice pipeline (CRE Grind, Deal Makers, video lessons, reels). Keys are matched as whole words, case-sensitive. 'say' is the respelling fed to the TTS; 'sounds_like' is how Joey describes it; 'ipa' is what the respelling produces in espeak (Kokoro). Add new fixes here, not inside render scripts.",
-  "words": {
-    "Rialto": {"say": "Reealto", "sounds_like": "ree-AL-toh", "ipa": "ɹiːˈæltoʊ", "source": "Joey, 2026-11-30"}
+ "_about": "Shared pronunciation list for every Houz voice pipeline (CRE Grind, Deal Makers, video lessons, reels). Keys are matched as whole words, case-sensitive. 'say' is the respelling fed to the TTS; 'sounds_like' is how Joey describes it; 'ipa' is what the respelling produces in espeak (Kokoro). Add new fixes here, not inside render scripts.",
+ "words": {
+  "Rialto": {
+   "say": "Reealto",
+   "sounds_like": "ree-AL-toh",
+   "ipa": "ɹiːˈæltoʊ",
+   "source": "Joey, 2026-11-30"
+  },
+  "AAA": {
+   "say": "triple A",
+   "sounds_like": "Triple A",
+   "ipa": "tɹˈɪpəl ˈeɪ",
+   "source": "Joey, 2026-12-05"
+  },
+  "Fannie Mae": {
+   "say": "Fanny May",
+   "sounds_like": "FAN-ee MAY",
+   "ipa": "fˈani mˈeɪ",
+   "source": "Joey, 2026-12-05"
+  },
+  "Freddie Mac": {
+   "say": "Freddy Mack",
+   "sounds_like": "FRED-ee MACK",
+   "ipa": "fɹˈɛdi mˈak",
+   "source": "Joey, 2026-12-05"
   }
+ }
 }
