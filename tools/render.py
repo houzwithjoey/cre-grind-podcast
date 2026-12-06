@@ -35,7 +35,7 @@ PRON = {
     r"\bParsippany\b": "Par-sip-uh-nee", r"\bSpeyer\b": "Spy-er", r"\bRudin\b": "Roo-din", r"\bArgentic\b": "Ar-jen-tick", r"\bREO\b": "R E O",
     r"\bNareit\b": "Nair-eet", r"\bPrologis\b": "Pro-low-jis", r"\bAffinius\b": "Af-fin-ee-us", r"\bVeris\b": "Vair-iss", r"\bMack Cali\b": "Mack Callie",
     r"\bAvalonBay\b": "Avalon Bay", r"\bEBITDA\b": "E B I T D A", r"\bGAAP\b": "gap", r"\bBXP\b": "B X P", r"\bAI\b": "A I", r"\bEquinix\b": "Eck-win-icks",
-    r"\bSF\b": "square feet", r"\bpsf\b": "per square foot", r"\bYoY\b": "year over year",
+    r"\bDCF\b": "D C F", r"\bOM\b": "O M", r"\bNCF\b": "N C F", r"\bSF\b": "square feet", r"\bpsf\b": "per square foot", r"\bYoY\b": "year over year",
 }
 
 _LEX = os.path.join(os.path.dirname(os.path.abspath(__file__)), "pronunciations.json")

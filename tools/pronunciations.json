@@ -24,6 +24,18 @@
    "sounds_like": "FRED-ee MACK",
    "ipa": "fɹˈɛdi mˈak",
    "source": "Joey, 2026-12-05"
+  },
+  "Secaucus": {
+   "say": "Sih-cawkus",
+   "sounds_like": "sih-KAW-kus",
+   "ipa": "sˈɪkˈɔːkəs",
+   "source": "CRE Grind e05, 2026-12-06 (local pronunciation)"
+  },
+  "CRED iQ": {
+   "say": "Cred I Q",
+   "sounds_like": "CRED eye-Q",
+   "ipa": "kɹˈɛd aɪ kjˈuː",
+   "source": "CRE Grind e05, 2026-12-06"
   }
  }
 }

@@ -1,0 +1,342 @@
+# EPISODE 5 — Underwriting a Deal: NOI, Cap Rates, DCF and Sensitivity Tables
+# COLD OPEN
+MAYA: Here's a fact that sounds like a typo. Right now, a buyer of a good New Jersey warehouse can pay a price that gives them about a five and three quarter percent yield, and then borrow money against it at six and a quarter percent. The debt costs more than the building earns.
+
+DEV: And that's not one strange deal. A data firm called CRED iQ went through this year's C M B S loans in June and found that almost every favored property type, apartments, industrial, self-storage, manufactured housing, is borrowing at a higher rate than its cap rate. The phrase people use is negative leverage. CBRE says the gap between the average cap rate and the ten-year Treasury is around a hundred and sixty basis points, about half its long-run average.
+
+MAYA: So why would anyone buy? And why would a lender ever say yes?
+
+DEV: That question is the whole job. The answer is in a spreadsheet, a rent roll, a ten-year cash flow and a little grid of numbers called a sensitivity table. Today we build all of it, from scratch, for one building.
+
+[MUSIC]
+
+# INTRO
+MAYA: Welcome to The CRE Grind, the show where we take one commercial real estate topic per episode and go deep enough that you could talk about it in an interview. I'm Maya.
+
+DEV: And I'm Dev. I've underwritten deals as a lender, and I've worked out the ones that went wrong as a special servicer. Which means I've seen a lot of underwriting from the wrong end, after the assumptions didn't come true.
+
+MAYA: Today is the underwriting episode. If you're interviewing for an acquisitions role, a debt fund, or a credit seat at a firm like Rialto, this is the thing they test. They'll hand you an offering memorandum, or a case study, and ask, what's this worth, what would you lend, and what could go wrong.
+
+DEV: So here's the plan. Segment one, we go from a rent roll to N O I, and we'll see why the broker's N O I and the lender's N O I are never the same number. Segment two, cap rates, what they are, where they are right now, and how a quarter point moves value. Segment three, the ten-year discounted cash flow, the D C F, including the moment when a lease rolls over. And segment four, debt and sensitivity tables, which is how a credit committee actually decides.
+
+MAYA: And we're carrying one building the whole way.
+
+DEV: One building. Let me describe it.
+
+# SEGMENT 1 — FROM RENT ROLL TO NOI
+DEV: It's a three-hundred-thousand-square-foot warehouse in Secaucus, New Jersey, in the Meadowlands. Near the Lincoln Tunnel, near the Turnpike, the kind of last-mile building that serves the whole New York metro area. It's fictional, but every number is in a realistic range for Northern New Jersey today.
+
+MAYA: Who's in it?
+
+DEV: Two tenants. Tenant A is a third-party logistics company in a hundred and eighty thousand square feet. They pay thirteen dollars a square foot, triple net, and they have three years left on their lease. Tenant B is a food distributor in the other hundred and twenty thousand square feet, paying seventeen dollars, with seven years left. Both leases have three percent annual increases.
+
+MAYA: And the asking price?
+
+DEV: Seventy-five million dollars. That's two hundred and fifty dollars a square foot.
+
+MAYA: Is that crazy for New Jersey?
+
+DEV: It's high but defensible for this location. The brokerage firm Matthews put the average Northern New Jersey industrial sale at about two hundred and fourteen dollars a foot in the third quarter, the highest it's ever tracked. And this summer, JLL sold a roughly two-hundred-and-twenty-four-thousand-foot distribution building down at Exit eight A of the Turnpike for about fifty-seven million, which is about two hundred and fifty-four a foot. An infill Meadowlands building should price at or above that.
+
+MAYA: Okay. So step one, what's the rent?
+
+DEV: Step one is the rent roll. You literally list every tenant, their square feet, their rent, and their lease expiration. Tenant A, a hundred and eighty thousand feet at thirteen dollars, is two point three four million dollars a year. Tenant B, a hundred and twenty thousand feet at seventeen dollars, is two point oh four million. Add them up and you get four point three eight million dollars of base rent. Underwriters call that gross potential rent.
+
+MAYA: And because it's triple net, the tenants also pay the taxes, insurance and maintenance.
+
+DEV: Right. Triple net means the tenant reimburses the landlord for real estate taxes, insurance and common area maintenance. In Secaucus those costs run around four and a half dollars a foot, mostly property taxes, because New Jersey taxes are high. In a fully leased triple net building those reimbursements roughly wash out. The money comes in from the tenant and goes right back out to the town and the insurer.
+
+MAYA: So the landlord keeps all four point three eight million?
+
+DEV: Almost. There are a few costs the landlord can't pass through. Some of the asset management fee, legal costs, a bit of roof and structural work. Call it twenty-five cents a foot, seventy-five thousand dollars a year. Take that off and you get four point three oh five million dollars. That's the net operating income, N O I, that the broker puts on page one.
+
+MAYA: Let's pause on the definition, because I think people get sloppy.
+
+DEV: Good. N O I is all the income the property produces, minus the costs of running it, before two things. Before debt service, meaning no mortgage payments. And before capital items like tenant improvements and leasing commissions. It's the income of the building itself, as if nobody had borrowed a dollar. That's why we can compare N O I across buildings, regardless of how the owners financed them.
+
+MAYA: And the broker's cap rate is the N O I over the price.
+
+DEV: Four point three oh five million divided by seventy-five million is five point seven four percent. Call it a five and three quarter cap.
+
+MAYA: But I bet the offering memorandum doesn't open with five and three quarters.
+
+DEV: You'd win that bet. The broker will say the market rent for this building is seventeen dollars, and Tenant A is paying thirteen. So the building is "under-rented," and on a "mark-to-market" basis the N O I is seventeen dollars times three hundred thousand feet, five point one million, less the seventy-five thousand, which is about five million and twenty-five thousand dollars. Over seventy-five million, that's a six point seven percent cap rate. The memo will say something like "a five point seven cap going in, with a path to a six point seven."
+
+MAYA: Is that dishonest?
+
+DEV: It's not dishonest, it's marketing. The rent upside is real. But Tenant A is paying thirteen dollars for three more years, and on the day their lease ends, they might leave. Then you have a hundred and eighty thousand empty feet, months of downtime, and a bill for new tenant improvements and broker commissions. The "path to a six point seven" goes through all of that.
+
+MAYA: So how does the lender look at the same building?
+
+DEV: The lender builds its own N O I. Lenders call it underwritten net cash flow, and it's always more conservative, for three reasons. First, the lender applies a vacancy and credit loss factor, even when the building is a hundred percent leased. Five percent is common for industrial. Five percent of four point three eight million is two hundred and nineteen thousand dollars.
+
+MAYA: Even though nobody's leaving tomorrow.
+
+DEV: Even though nobody's leaving tomorrow. The loan is going to last ten years. Over ten years, someone will leave, and someone will pay late. The vacancy factor is the average cost of that, spread over every year. Second, the lender takes off the same seventy-five thousand of costs the landlord can't pass through. And third, the lender deducts reserves for replacements, a roof, a parking lot, paid every year whether you spend it or not. Fifteen cents a foot, forty-five thousand dollars.
+
+MAYA: So what's the lender's number?
+
+DEV: Four point three eight million, minus two hundred and nineteen thousand of vacancy, minus seventy-five thousand of costs, minus forty-five thousand of reserves. Four million and forty-one thousand dollars. Call it four point oh four million.
+
+MAYA: So the broker says four point three. The broker's upside case says five. And the lender says four point oh four.
+
+DEV: Same building, three numbers. And here's an interview tip. If someone asks you "what's the N O I of this deal," the strong answer is, "whose N O I? In place, mark-to-market, or underwritten?" That one question shows you know how the game works.
+
+MAYA: What about the tenants themselves? Does the lender care who they are?
+
+DEV: Enormously. In a two-tenant building, the tenants are the credit. A lender will ask, is the logistics company a public company or a small private operator? How big is their business in this building, and is it essential to them? Have they put their own money into the space, racking, refrigeration, automation? A food distributor that installed millions of dollars of cold storage equipment is much less likely to walk than a company storing overflow boxes. We call that stickiness, and you can't see it on the rent roll. You find it in site visits and conversations.
+
+MAYA: And concentration risk, I'm guessing, is the big one.
+
+DEV: It's the big one. Sixty percent of the square footage is one tenant, and that tenant's lease ends in year three. Everything else in this deal is downstream of what happens on that day. Keep that in mind, because it's going to show up in every segment.
+
+[MUSIC]
+
+# SEGMENT 2 — CAP RATES AND VALUE
+MAYA: Let's do cap rates properly. What is a cap rate, really?
+
+DEV: It's the first-year yield on an all-cash purchase. N O I divided by price. If you paid all cash for our warehouse at seventy-five million, you'd earn five point seven four percent on your money in year one. You can flip it around, too. Value equals N O I divided by the cap rate. That's called direct capitalization, and it's the fastest valuation method in real estate.
+
+MAYA: But a cap rate isn't just a yield. It's also a market opinion.
+
+DEV: Right. A cap rate packs three things into one number. The return investors require, minus the growth they expect, plus a cushion for risk. That's why a building with rents below market trades at a lower cap rate. Buyers accept a low yield today because they expect the income to rise. And it's why a dying shopping mall trades at nine or ten percent. Nobody expects that income to grow.
+
+MAYA: Where are cap rates right now?
+
+DEV: CBRE's third quarter capital markets report put the average commercial cap rate at about six percent. Its survey from the first half of the year found the overall average roughly flat, with about sixty percent of respondents expecting no change in the next six months, but more of them expecting cap rates to rise than in the prior survey, especially for older, lower-quality buildings. For Northern New Jersey industrial specifically, Matthews has the average cap rate at about six point three six percent in the third quarter.
+
+MAYA: And the ten-year Treasury?
+
+DEV: Right around five percent this week. A touch over, five point oh six on the first of December. That's the key fact for this whole episode. When the risk-free rate is five, a five and three quarter cap rate is a very thin premium for owning a building with a roof that leaks and tenants who can leave.
+
+MAYA: So let's value our warehouse a few ways.
+
+DEV: At the asking cap rate of five and three quarters, four point three oh five million of N O I is worth about seventy-four point nine million. That's basically the asking price. At six and a quarter percent, it's sixty-eight point nine million. At Matthews' market average of six point three six percent, it's sixty-seven point seven million. And at six and a half, it's sixty-six point two million.
+
+MAYA: So moving the cap rate from five and three quarters to six and a half wipes out almost nine million dollars.
+
+DEV: About eight point six million, or roughly eleven and a half percent of the value. And notice, no tenant left. No rent changed. Just the market's required yield moved. That's why a quarter point matters so much. At these levels, every quarter point is roughly three million dollars of value on this building.
+
+MAYA: So if the right market cap rate is six and a third, why would anyone pay seventy-five million?
+
+DEV: Because of Tenant A. The average cap rate is for an average building. This building has a lease paying thirteen dollars in a seventeen-dollar market. A buyer paying five and three quarters is betting that the step-up to market, three years from now, makes the deal work. Direct capitalization can't really show you that bet. A single-year cap rate treats every year like year one. When the income is about to change, you need to look at every year separately.
+
+MAYA: Which is the D C F.
+
+DEV: Which is the D C F. But one more word on the market first, because rent growth is the other half of the bet. Matthews has Northern New Jersey asking rents at about sixteen dollars and sixty cents, up only about one percent from a year ago, and vacancy at six point two percent, up half a point. Cushman and Wakefield's statewide number has asking rents actually down about four percent over the year. The days of ten and fifteen percent annual rent growth in New Jersey warehouses, the twenty twenty-one and twenty twenty-two days, are over.
+
+MAYA: So the market rent of seventeen dollars, the one the broker uses, isn't growing fast anymore.
+
+DEV: Right. In our base case we'll grow market rent at two percent a year, which is honestly on the hopeful side of what the data says today. And then we'll test zero and four percent. Hold that thought for the sensitivity table.
+
+[MUSIC]
+
+# SEGMENT 3 — THE TEN-YEAR DCF
+MAYA: Okay. Discounted cash flow. Explain it like I'm smart but in a hurry.
+
+DEV: You forecast the cash flow of the building for every year you plan to own it. Usually ten years. Then you assume you sell it at the end. Then you ask, what annual return does that stream of money give me for the price I'm paying? That return is the internal rate of return, the I R R. Or you flip it around. You pick the return you need, say seven and a half percent, and you ask what the stream is worth today at that rate. That's your price.
+
+MAYA: Let's build it. Years one through three.
+
+DEV: Years one through three are simple, because both leases are in place. Tenant A goes from thirteen dollars to about thirteen thirty-nine, then thirteen seventy-nine, with the three percent increases. Tenant B goes from seventeen to seventeen fifty-one to eighteen oh four. N O I goes four point three oh five million, then about four point four three million, then about four point five seven million. After reserves, cash flow is about four point two six million in year one, rising to about four point five two million in year three.
+
+MAYA: And then year four. The cliff.
+
+DEV: Then year four. Tenant A's lease ends. In the base case, we assume they leave, or we assume we have to market the space either way. Underwriters usually blend a renewal probability, say a sixty or seventy percent chance the tenant stays, but let's keep it simple and assume the space sits empty for six months and then leases to a new tenant at market.
+
+MAYA: And what's market by then?
+
+DEV: Seventeen dollars, grown at two percent for three years, is about eighteen dollars and four cents. Compare that with the thirteen seventy-nine Tenant A was paying in its final year. That's a mark-to-market of about thirty-one percent. That's the upside the broker was selling.
+
+MAYA: But there's a cost.
+
+DEV: Three costs. First, six months of no rent on a hundred and eighty thousand feet. Second, while that space is empty, nobody reimburses the taxes and insurance on it, so the landlord eats about four hundred and forty thousand dollars of operating costs for those six months. And third, to sign the new tenant you pay tenant improvements and leasing commissions. We'll use twelve dollars a foot combined. That's two point one six million dollars.
+
+MAYA: So what does year four look like?
+
+DEV: N O I drops to about three point three three million. Then subtract reserves and the two point one six million of leasing costs, and the cash flow in year four is about one point one two million dollars. Compare that with four and a half million the year before.
+
+MAYA: So in the year the upside arrives, cash flow falls by about seventy-five percent.
+
+DEV: That's exactly the pattern. Leasing is expensive and it's lumpy. Then year five, the new tenant is paying full market rent for the whole year, and N O I jumps to about five point five six million. The building is now earning well over its old income.
+
+MAYA: And Tenant B?
+
+DEV: Tenant B's lease ends after year seven. And here's a little surprise. Tenant B started at seventeen dollars with three percent increases. Market rent started at seventeen and grows at only two percent. By year seven, Tenant B is paying about twenty dollars and thirty cents, while market is about nineteen fifty.
+
+MAYA: So Tenant B is above market by then.
+
+DEV: About four percent above. Which is why a rent roll needs to be compared with market at expiration, not today. The tenant you think is fine can turn into a rent cut. In year eight we assume another six months of downtime, a smaller leasing cost of about one point six million dollars, and the new lease at market. Cash flow in year eight dips to about two point seven million, then recovers.
+
+MAYA: And then you sell.
+
+DEV: Then you sell at the end of year ten. The convention is to capitalize the next year's N O I, year eleven, because that's what the buyer will be buying. Year eleven N O I in our base case is about six point four five million dollars. Now, what cap rate do we sell at?
+
+MAYA: I'm guessing not five and three quarters.
+
+DEV: Never assume you sell at the same cap rate you bought at, especially when you're buying at a thin one. The standard is to add something, maybe a quarter point to three quarters of a point, for the building being ten years older and for the uncertainty. We'll use six and a half percent. Six point four five million over six and a half percent is about ninety-nine point three million. Take off two percent for sale costs and you net about ninety-seven point three million.
+
+MAYA: So we put in seventy-five, we collect cash flow for ten years, and we get ninety-seven back at the end.
+
+DEV: And the I R R on that, unlevered, meaning all cash with no loan, is about eight point oh five percent. Total cash back is about a hundred and forty-four million on seventy-five, a multiple of about one point nine times.
+
+MAYA: Is eight percent good?
+
+DEV: For a core-plus industrial deal, unlevered, with the ten-year at five, it's acceptable, not exciting. Here's another way to see it. If your target unlevered return is seven and a half percent, you could pay up to about seventy-eight point two million. At seventy-five, you're a little under your maximum. So the price works, as long as the assumptions do.
+
+MAYA: Let me push on that. Which assumptions?
+
+DEV: Three of them carry this deal. The market rent when Tenant A rolls. How long the space sits empty. And the exit cap rate. Notice that the entry cap rate, the five point seven four that everyone argues about, is just an output. It's the D C F that tells you whether five point seven four is a smart price or a dumb one.
+
+MAYA: And there's something I want listeners to notice. Of the total value we got back, how much came from the sale?
+
+DEV: A lot. The ten years of cash flow add up to about forty-six million. The sale brings in about ninety-seven million. So roughly two thirds of the money you get back comes from one assumption, the exit cap rate, ten years from now. That's normal for real estate, and it's why the sensitivity table exists.
+
+MAYA: Before we go there, what software do people use? Is this Excel?
+
+DEV: For a case study interview, it's Excel, built from a blank sheet, and they'll watch you do it. In the real world, a lot of firms use Argus for the lease-by-lease cash flow, especially for office and retail with many tenants. But every analyst should be able to build this two-tenant model by hand in under an hour. If you can, you'll understand any Argus printout someone gives you.
+
+[MUSIC]
+
+# SEGMENT 4 — DEBT, NEGATIVE LEVERAGE AND THE SENSITIVITY TABLE
+MAYA: Now the lender's view. We've got a buyer at seventy-five million. How much will you lend?
+
+DEV: Remember the three tests from our capital stack episode. Loan to value, debt service coverage ratio, and debt yield. The loan is the smallest amount that passes all three. Let's use today's market. CBRE's third quarter lending survey had the average commercial debt yield at nine and a half percent, the average debt service coverage at about one point three two times, and commercial loan to value at about sixty-four percent. And about eighty-two percent of loans had full or partial interest-only periods.
+
+MAYA: Run our building through it.
+
+DEV: Start with debt yield, the simplest. Underwritten net cash flow divided by the loan. Our lender's net cash flow is four point oh four million. At a nine and a half percent debt yield, the maximum loan is four point oh four divided by nine and a half percent, about forty-two and a half million dollars.
+
+MAYA: And the others?
+
+DEV: The lender would go to sixty percent loan to value, which is forty-five million. And on coverage, if the loan is a ten-year, fixed-rate, interest-only loan at six and a quarter percent, with a one point three five times minimum, the building could support almost forty-eight million. So debt yield is the binding test. Forty-two and a half million. That's about fifty-seven percent loan to value.
+
+MAYA: Why does debt yield bind so often right now?
+
+DEV: Because debt yield doesn't care about the interest rate or the cap rate. It just asks, if I had to take this building back, what cash return would I earn on my loan amount? When cap rates are low, appraised values are high, so the loan to value test looks generous. Debt yield cuts through that. It's the lender's way of saying, I don't believe your cap rate, show me the cash.
+
+MAYA: So the loan is forty-two and a half million at six and a quarter percent, interest only.
+
+DEV: That's two point six six million dollars of interest a year. On underwritten cash flow, coverage is about one point five two times. On actual year one cash flow, about one point six times. Comfortable.
+
+MAYA: And the equity check?
+
+DEV: Seventy-five million minus forty-two and a half, thirty-two and a half million dollars, ignoring closing costs to keep it clean.
+
+MAYA: Now show me the negative leverage.
+
+DEV: Year one cash flow after reserves is four point two six million. Subtract two point six six million of interest and the equity gets about one point six million. On thirty-two and a half million of equity, that's a cash-on-cash return of about four point nine percent. Without the loan, the all-cash yield was about five point seven percent.
+
+MAYA: So borrowing made the first-year return worse.
+
+DEV: Worse. That's negative leverage. When the cost of debt is above the yield on the building, every dollar you borrow drags your current return down. In the low-rate years, you borrowed at three and a half against a five cap, and leverage pumped up your cash yield. Today it does the opposite.
+
+MAYA: So why borrow at all?
+
+DEV: Look at the I R R. With the loan, the levered I R R over ten years is about nine point nine percent, versus eight point oh five unlevered. The multiple goes from about one point nine times to about two point three times. Leverage still helps the total return, because the property's income and value are expected to grow, and the debt is fixed. Whatever growth there is goes entirely to the equity.
+
+MAYA: So the buyer accepts a worse first year for a better ten-year result.
+
+DEV: Exactly, and that's the honest answer to the cold open question. Negative leverage is a bet on growth. If rents go up and the step-up from Tenant A happens, leverage works. If rents stay flat, leverage just makes you poorer every year. And that's why the next part, the sensitivity table, matters more right now than it has in a decade.
+
+MAYA: Okay. Build me the table.
+
+DEV: Picture a three-by-three grid. Down the side, the exit cap rate: six percent, six and a half, and seven. Across the top, annual market rent growth: zero, two percent, and four percent. In each box, the I R R. Let me give you the unlevered first, then the levered.
+
+MAYA: Start with the middle box.
+
+DEV: The middle box is our base case. Six and a half percent exit, two percent growth. Eight point oh five percent unlevered, nine point nine levered. Now go to the best corner, six percent exit and four percent growth. Unlevered is about nine point six five percent. Levered is about twelve point eight.
+
+MAYA: And the worst corner?
+
+DEV: Seven percent exit, zero rent growth. Unlevered drops to about six and a half percent. And levered is only about six point nine percent.
+
+MAYA: So in the bad case, leverage adds almost nothing.
+
+DEV: Almost nothing. You took on all the risk of a loan and earned about a third of a point for it. That's what negative leverage looks like in a sensitivity table. In the good corner, leverage adds over three points. In the bad corner, it adds a third of a point. The spread between the corners is the risk you're taking.
+
+MAYA: What about the in-between boxes? Which variable matters more?
+
+DEV: Let's see. Holding growth at two percent, moving the exit cap from six to seven swings the unlevered I R R from about eight point seven to about seven and a half. That's about a point and a quarter. Holding the exit cap at six and a half, moving growth from zero to four percent swings it from about seven point one to about nine. That's almost two points. So in this deal, rent growth matters more than the exit cap, because so much of the building gets re-leased during the hold. In a building with long leases and no rollover, it would be the other way around.
+
+MAYA: That's a great interview insight. You study the table to find what actually drives the deal.
+
+DEV: And that's why credit committees ask for it. A single I R R is a guess. A table shows you what you have to believe. If the deal only works in the top-right corner, it's not a deal. It's a hope.
+
+MAYA: Now, Dev, you're the lender. You don't get the I R R. What table do you care about?
+
+DEV: Great question. The lender's upside is capped. I get six and a quarter percent and my money back, nothing more. So I don't care about the best corner. I care about the downside, and I ask two questions. First, how far can cash flow fall before the building can't pay my interest? Second, when my loan comes due, can someone refinance it?
+
+MAYA: Answer the first.
+
+DEV: Interest is two point six six million. Underwritten cash flow is four point oh four million. So cash flow can fall about thirty-four percent before coverage hits one times, meaning the building only just pays the interest. That's a healthy cushion. But now let me run the real stress test. What happens if Tenant A leaves in year four, and nobody signs for that space at all?
+
+MAYA: The building's sixty percent empty.
+
+DEV: Sixty percent empty. Tenant B still pays about two point two three million. But the landlord now pays the taxes and insurance on a hundred and eighty thousand empty feet, about eight hundred and eighty thousand dollars a year, plus the other costs. N O I falls to about one point two six million. After reserves, about one point two one million, against two point six six million of interest. Coverage is about point four six times.
+
+MAYA: So the borrower has to write a check every month to keep the loan current.
+
+DEV: About one point four million a year out of their own pocket. Some sponsors will do that for a year while they lease up. Many won't, and that's the moment a loan goes to special servicing. That's why a smart lender on this deal asks for structure. A leasing reserve funded at closing, or a cash flow sweep that starts when Tenant A gives notice. Maybe a requirement that the sponsor guarantee the leasing costs. The structure is how the lender protects itself from the bad box in the table.
+
+MAYA: And the refinancing question?
+
+DEV: At maturity in year ten, our base case has the building earning about six point four five million. On a forty-two and a half million loan, that's a debt yield of about fifteen percent. Even at a seven percent cap rate, the building is worth about ninety-two million, so the loan is about forty-six percent loan to value. That's an easy refinance. The risk in this loan isn't year ten. It's year four.
+
+MAYA: Let's connect this to what's happening in the real C M B S market.
+
+DEV: Trepp's November numbers came out this week. The overall C M B S delinquency rate fell fourteen basis points to seven point seven three percent, the second straight monthly decline after hitting eight point oh two in September. Office fell almost half a point to eleven point eight seven percent. Multifamily went the other way, up to about eight and a quarter. And industrial, the asset we've been talking about all day, is about one percent.
+
+MAYA: So industrial loans are performing.
+
+DEV: Industrial is performing beautifully, for now. But notice why. Most industrial loans made in the last few years were underwritten when rents were climbing ten percent a year. A lot of those deals were bought at four cap rates with the assumption that every lease would roll up big. As rent growth slows to one or two percent, the step-ups get smaller, and those deals start to look like the zero-growth column of our table. That won't show up as delinquency right away, because the tenants are still paying. It shows up at refinancing, when the debt yield doesn't work.
+
+MAYA: Which is the same story we saw in apartments.
+
+DEV: It's the multifamily story from twenty twenty-one and twenty twenty-two. Buyers underwrote big rent growth, took floating-rate loans, and the rent growth didn't come while rates did. Multifamily delinquency at around eight percent is the result. The lesson for anyone in credit is, the assumption that hurts you is the one everybody agreed on.
+
+MAYA: Let me ask one more lending question. Who would actually make this loan?
+
+DEV: For a stabilized New Jersey warehouse at fifty-seven percent leverage, you'd have a lot of bidders. A life insurance company would love it, ten-year fixed rate, low leverage, good location. A bank might do it as a relationship loan. A C M B S conduit could do it. And alternative lenders, mostly debt funds and mortgage REITs, which CBRE says made almost half of non-agency loans in the third quarter, would compete if the borrower wanted a higher loan amount or a floating rate. The question is less who will lend and more how much structure the lender gets around that year-four rollover.
+
+MAYA: And Texas? You said New York, New Jersey and Texas are our focus.
+
+DEV: The same model works anywhere, you just change the inputs. Swap Secaucus for a big-box distribution building in Dallas-Fort Worth, and you'd see a higher going-in cap rate, much lower rents, maybe eight dollars a foot instead of seventeen, and lower land and replacement costs. In Texas the risk in the table is supply. It's easy and fast to build a new warehouse down the road, so your rent growth column needs more weight on zero. In Secaucus, there's almost no land left, which is why buyers accept a lower yield. You're paying for the fact that nobody can build next to you.
+
+[MUSIC]
+
+# WRAP — FIVE THINGS TO REMEMBER
+MAYA: Let's wrap up. Five things to remember about underwriting a deal.
+
+DEV: Number one. There are always three N O Is. The broker's in-place number, the broker's mark-to-market number, and the lender's underwritten net cash flow. On our Secaucus warehouse, that was about four point three million, five million, and four point oh four million. The lender's number takes off a vacancy factor, costs the landlord can't pass through, and reserves, even when the building is full. When someone asks for the N O I, ask whose.
+
+MAYA: Number two.
+
+DEV: A cap rate is a yield, but it's also a market opinion about growth and risk. Value equals N O I over cap rate, and at today's levels, every quarter point of cap rate is roughly three million dollars of value on a seventy-five-million-dollar building. The average commercial cap rate is about six percent according to CBRE, the ten-year Treasury is right around five, and the cushion between them is about as thin as it's ever been.
+
+MAYA: Number three.
+
+DEV: The D C F shows you what a cap rate hides. Our building bought at a five point seven four cap gets a thirty-one percent rent step-up in year four, but cash flow falls by three quarters that year because of downtime and leasing costs. The unlevered I R R is about eight percent, and about two thirds of the money comes back from the sale. Never sell at the cap rate you bought at.
+
+MAYA: Number four.
+
+DEV: Negative leverage is a bet on growth. Borrowing at six and a quarter against a five point seven four yield cut the first-year cash-on-cash return from about five point seven to about four point nine percent. But it raised the ten-year I R R from about eight to about ten, because the debt is fixed and the growth goes to the equity. In the zero-growth, seven-percent-exit corner, leverage added only about a third of a point. That's the risk.
+
+MAYA: And number five.
+
+DEV: Lenders look at the table differently. Debt yield bound our loan at forty-two and a half million, about fifty-seven percent loan to value. Cash flow can fall about a third before coverage hits one times, but if Tenant A walks and the space stays dark, coverage drops below half. So the lender's job is to find the bad box and build structure around it, a leasing reserve, a cash sweep, a guarantee.
+
+MAYA: Now the interview line. Someone hands you a deal and says, "Walk me through how you'd underwrite it." What do you say?
+
+DEV: Say this: "I start with the rent roll and build my own N O I, with a vacancy factor, the costs the landlord can't pass through and reserves, because the broker's number is always the best case. Then I run a ten-year cash flow lease by lease, with downtime and leasing costs at every rollover and an exit cap rate above the entry. Then I run a sensitivity table on rent growth and exit cap to see what I have to believe. Right now, with negative leverage on most stabilized deals, I want to see that the returns hold up in the flat-growth case, and from the lender's side, that the debt yield works without relying on the rent step-up."
+
+MAYA: That's a great answer. It's a process, it has numbers in it, and it shows you understand today's market.
+
+[MUSIC]
+
+# TEASE
+MAYA: Next week, we go from a building full of boxes to a building full of servers. Data centers. Why power has become the scarcest input in real estate, how hyperscalers like Microsoft, Amazon and Google sign leases, and how lenders finance a building that can cost more than a billion dollars before a single tenant moves in.
+
+DEV: And we'll use everything we did today. The same N O I, the same debt yield and the same sensitivity table, except the biggest variable is whether the utility can deliver the power on time.
+
+MAYA: Thanks for listening to The CRE Grind. See you next week.

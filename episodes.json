@@ -10,7 +10,7 @@
     "custom_domain": "podcast.houzrealestate.com"
   },
   "ticker": {
-    "as_of": "2026-11-29",
+    "as_of": "2026-12-06",
     "items": [
       {
         "label": "FED FUNDS",
@@ -19,39 +19,32 @@
       },
       {
         "label": "10-YR UST",
-        "value": "5.13%",
+        "value": "5.06%",
         "tone": "bad"
       },
       {
-        "label": "CMBS DQ (OCT)",
-        "value": "7.87% ▼15bp",
+        "label": "CMBS DQ (NOV)",
+        "value": "7.73% ▼14bp",
         "tone": "good"
       },
       {
-        "label": "OFFICE DQ (OCT)",
-        "value": "12.33% ▲17bp",
+        "label": "OFFICE DQ (NOV)",
+        "value": "11.87% ▼46bp",
+        "tone": "good"
+      },
+      {
+        "label": "MULTIFAMILY DQ (NOV)",
+        "value": "8.25% ▲16bp",
         "tone": "bad"
       },
       {
-        "label": "REIT OCCUPANCY (Q3)",
-        "value": "94.2% record",
-        "tone": "good"
-      },
-      {
-        "label": "REIT SAME-STORE NOI (Q3)",
-        "value": "+4.6% YoY",
-        "tone": "good"
+        "label": "CRE LOAN DEBT YIELD (Q3)",
+        "value": "9.5% · DSCR 1.32x",
+        "tone": "neutral"
       }
     ]
   },
   "upcoming": [
-    {
-      "number": 5,
-      "date": "2026-12-06",
-      "type": "Capital Markets",
-      "title": "Underwriting a Deal: NOI, Cap Rates, DCF and Sensitivity Tables",
-      "season": 1
-    },
     {
       "number": 6,
       "date": "2026-12-13",
@@ -64,6 +57,13 @@
       "date": "2026-12-20",
       "type": "Market Watch",
       "title": "Office Distress & Conversions: The New York Playbook",
+      "season": 1
+    },
+    {
+      "number": 8,
+      "date": "2026-12-27",
+      "type": "Capital Markets",
+      "title": "JV Waterfalls, Promotes and GP/LP Economics",
       "season": 1
     }
   ],
@@ -296,6 +296,71 @@
         [
           "38%",
           "Prologis net effective rent change on rollover in Q3 2026"
+        ]
+      ],
+      "season": 1
+    },
+    {
+      "number": 5,
+      "slug": "e05-underwriting",
+      "title": "Underwriting a Deal: NOI, Cap Rates, DCF and Sensitivity Tables",
+      "headline": "Borrowing Through the Cap Rate",
+      "summary": "Buyers are paying five-and-three-quarter cap rates and borrowing at six and a quarter, so how does anyone make the numbers work? We take one fictional 300,000-square-foot Secaucus warehouse from rent roll to valuation: three versions of NOI, direct capitalization, a ten-year DCF with two lease rollovers, loan sizing on debt yield, negative leverage, and the sensitivity table a credit committee actually reads, with current figures from CBRE, Trepp, CRED iQ and Matthews.",
+      "type": "Capital Markets",
+      "date": "2026-12-06",
+      "audio_file": "cre-grind-e05.mp3",
+      "duration_sec": 0,
+      "size_bytes": 0,
+      "interview_line": "I start with the rent roll and build my own NOI, with a vacancy factor, the costs the landlord can't pass through and reserves, because the broker's number is always the best case. Then I run a ten-year cash flow lease by lease, with downtime and leasing costs at every rollover and an exit cap rate above the entry. Then I run a sensitivity table on rent growth and exit cap to see what I have to believe. Right now, with negative leverage on most stabilized deals, I want to see that the returns hold up in the flat-growth case, and from the lender's side, that the debt yield works without relying on the rent step-up.",
+      "panel": {
+        "title": "Worked example · 300,000 SF Secaucus, NJ warehouse (fictional), asking $75M",
+        "rows": [
+          [
+            "NOI: in place / mark-to-market / lender NCF",
+            "$4.31M / $5.03M / $4.04M"
+          ],
+          [
+            "Going-in cap rate",
+            "5.74% ($250/SF)"
+          ],
+          [
+            "Year 4: Tenant A rolls $13.79 → $18.04",
+            "+31% rent, but cash flow falls to $1.12M"
+          ],
+          [
+            "Exit: year-11 NOI $6.45M at 6.50% cap",
+            "$99.3M gross / $97.3M net"
+          ],
+          [
+            "Loan: 9.5% debt yield (binding)",
+            "$42.5M, 57% LTV, 6.25% IO, 1.52x DSCR"
+          ],
+          [
+            "Year-1 cash-on-cash: unlevered / levered",
+            "5.7% / 4.9% (negative leverage)"
+          ],
+          [
+            "IRR: unlevered / levered (base case)",
+            "8.05% / 9.9%"
+          ],
+          [
+            "Flat rents, 7% exit / Tenant A goes dark",
+            "6.5% / 6.9% IRR · DSCR 0.46x"
+          ]
+        ]
+      },
+      "stats": [
+        [
+          "9.5%",
+          "Average debt yield on commercial loans closed in Q3 2026 (CBRE Lending Momentum Index)"
+        ],
+        [
+          "~160 bp",
+          "Spread between the average cap rate and the 10-year Treasury, about half its long-run average (CBRE)"
+        ],
+        [
+          "7.73%",
+          "Trepp CMBS delinquency rate in November 2026, down 14 bp; office 11.87%, industrial 1.07%"
         ]
       ],
       "season": 1

@@ -13,8 +13,8 @@ Joey can request topics anytime; requested topics jump the queue.
 | 2 | Asset | Retail: Grocery anchors, NNN leases, and why retail is quietly winning | Released 2026-11-16 |
 | 3 | Concept | Special Servicing & Workouts: what happens when a CMBS loan goes bad | Released 2026-11-22 |
 | 4 | Market | Q3 REIT Earnings Season: what management teams told us | Released 2026-11-29 |
-| 5 | Concept | Underwriting a Deal: NOI, cap rates, DCF and sensitivity tables | Next |
-| 6 | Asset | Data Centers: power, hyperscalers, and financing digital infrastructure | |
+| 5 | Concept | Underwriting a Deal: NOI, cap rates, DCF and sensitivity tables | Released 2026-12-06 |
+| 6 | Asset | Data Centers: power, hyperscalers, and financing digital infrastructure | Next |
 | 7 | Market | Office Distress & Conversions: the New York playbook | |
 | 8 | Concept | JV Waterfalls, Promotes and GP/LP Economics | |
 | 9 | Asset | Multifamily: agency lending, rent regulation in NY/NJ, Texas supply | |
