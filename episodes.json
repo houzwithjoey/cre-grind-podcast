@@ -309,8 +309,8 @@
       "type": "Capital Markets",
       "date": "2026-12-06",
       "audio_file": "cre-grind-e05.mp3",
-      "duration_sec": 0,
-      "size_bytes": 0,
+      "duration_sec": 2272,
+      "size_bytes": 18176109,
       "interview_line": "I start with the rent roll and build my own NOI, with a vacancy factor, the costs the landlord can't pass through and reserves, because the broker's number is always the best case. Then I run a ten-year cash flow lease by lease, with downtime and leasing costs at every rollover and an exit cap rate above the entry. Then I run a sensitivity table on rent growth and exit cap to see what I have to believe. Right now, with negative leverage on most stabilized deals, I want to see that the returns hold up in the flat-growth case, and from the lender's side, that the debt yield works without relying on the rent step-up.",
       "panel": {
         "title": "Worked example · 300,000 SF Secaucus, NJ warehouse (fictional), asking $75M",
