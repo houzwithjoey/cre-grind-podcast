@@ -329,6 +329,130 @@
      "Senior, mezzanine and equity layers, the stack behind every Extell tower and the Worldwide Plaza fight"
     ]
    ]
+  },
+  {
+   "number": 4,
+   "slug": "dm04-basis",
+   "company": "Basis Investment Group",
+   "title": "Basis Investment Group: Tammy Jones and the Art of Choosing Your Seat",
+   "headline": "Senior Loan, Mezz, Pref or LP Equity: How Basis Picks the Best Risk-Adjusted Seat",
+   "summary": "How Tammy Jones built Basis Investment Group from a 2009 crisis-era startup into a $9B+ platform that lends and invests anywhere in the capital stack, which she calls 'dequity.' One apartment deal is worked four ways (senior, mezz, pref, LP equity), followed by her role as Veris Residential's chair through its $3.5B take-private, defining deals from CMBS B-pieces to the Philadelphia Navy Yard, workforce housing for the 80–120% AMI 'missing middle,' the sale of Basis's agency platform to Zions, and how to interview for loan originations and underwriting.",
+   "practices": [
+    "Debt & structured equity",
+    "CMBS conduit loans & B-pieces",
+    "Bridge, mezz & pref",
+    "LP/JV equity",
+    "Workforce housing"
+   ],
+   "date": "2026-12-10",
+   "audio_file": "deal-makers-e04-basis.mp3",
+   "duration_sec": 2938,
+   "size_bytes": 23505645,
+   "interview_line": "Basis Investment Group is Tammy Jones's minority- and woman-owned platform that lends and invests anywhere in the capital stack, from CMBS and bridge loans to mezz, pref and LP equity, choosing the best risk-adjusted seat for each deal, with a strong focus on workforce and affordable housing.",
+   "glance": [
+    [
+     "Founded",
+     "2009, by Tammy K. Jones (CEO), in partnership with JEMB Realty"
+    ],
+    [
+     "Headquarters",
+     "180 Maiden Lane, New York"
+    ],
+    [
+     "Track record",
+     "$9.2B+ closed debt and equity transactions in 47 states"
+    ],
+    [
+     "Funds",
+     "Fund I $410M (2019); Fund II (2021, $550M target); Fund III raising toward $1.1B"
+    ],
+    [
+     "Products",
+     "CMBS loans, bridge, mezz, pref/structured equity, LP/GP equity, CMBS B-pieces"
+    ],
+    [
+     "2026",
+     "Agency (Fannie/Freddie) platform sold to Zions; Jones chaired Veris through its take-private"
+    ],
+    [
+     "Ownership",
+     "Certified minority- and woman-owned business; SEC-registered adviser"
+    ]
+   ],
+   "deals": [
+    [
+     "933 Penn St, Philadelphia",
+     "2026",
+     "$43M senior bridge loan for lease-up of a new 195-unit Class A building"
+    ],
+    [
+     "Extra Space self-storage (6 facilities)",
+     "2026",
+     "$60M senior bridge refinancing of newly built facilities"
+    ],
+    [
+     "Agency platform sale to Zions",
+     "2026",
+     "Fannie DUS and Freddie Optigo/SBL team and servicing sold; closed July 31"
+    ],
+    [
+     "Veris Residential take-private (Jones as chair)",
+     "2020–26",
+     "Bow Street board, Mack-Cali to Veris, $19/share sale to Affinius-led group, about $3.5B"
+    ],
+    [
+     "Montium workforce portfolio",
+     "2024",
+     "$72.5M pref behind KeyBank's $447.5M Fannie facility; 19 properties, about 3,500 units"
+    ],
+    [
+     "AVE Navy Yard, Philadelphia",
+     "2023",
+     "$100M+ LP and pref equity in a $285M, 614-unit project; 100% MWBE LP equity"
+    ],
+    [
+     "BANK5 2023-5YR1 and BANK 2023-5YR2",
+     "2023",
+     "CMBS B-piece and controlling class in $1.025B and $675M conduit deals"
+    ],
+    [
+     "Santa Monica Collection (Tishman Speyer)",
+     "2023",
+     "$30M JV equity in a 617-unit mixed-use project"
+    ]
+   ],
+   "partners": [
+    [
+     "Investors",
+     "NY State Common, Connecticut pension, GCM Grosvenor (Fund I seed), public and private pensions, sovereigns, family offices"
+    ],
+    [
+     "Lending and capital partners",
+     "Zions Bancorporation, KeyBank, Goldman Sachs UIG, Barings, Wells Fargo, JEMB Realty, Lafayette Square"
+    ],
+    [
+     "Developers",
+     "Tishman Speyer, Related Beal, Ensemble/Mosaic, Korman Communities, Montium, SK Development and Berger Organization"
+    ],
+    [
+     "Competitors",
+     "Middle-market debt funds and mREITs (Ready Capital, Arbor, Ladder, Madison Realty), conduit lenders, B-piece buyers (Rialto, KKR, LNR, Argentic), workforce funds (Bridge, Turner Impact, TruAmerica)"
+    ]
+   ],
+   "grind_links": [
+    [
+     "e01-capital-stack",
+     "Senior, mezz, pref and equity, the four seats Basis moves between"
+    ],
+    [
+     "e03-special-servicing",
+     "What the B-piece buyer and special servicer do when a CMBS loan goes bad"
+    ],
+    [
+     "e05-underwriting",
+     "NOI, cap rates and sensitivity, the toolkit for the underwriting seat"
+    ]
+   ]
   }
  ]
 }

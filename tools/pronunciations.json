@@ -36,6 +36,36 @@
    "sounds_like": "CRED eye-Q",
    "ipa": "kɹˈɛd aɪ kjˈuː",
    "source": "CRE Grind e05, 2026-12-06"
+  },
+  "Kunle": {
+   "say": "Koonlay",
+   "sounds_like": "KOON-lay",
+   "ipa": "kˈuːnleɪ",
+   "source": "Claude, 2026-12-10 (best guess for Deal Makers E04; Joey can correct)"
+  },
+  "Shoyombo": {
+   "say": "Shoh-yombo",
+   "sounds_like": "shoh-YOM-boh",
+   "ipa": "ʃˈoʊjˈɑːmboʊ",
+   "source": "Claude, 2026-12-10 (best guess for Deal Makers E04; Joey can correct)"
+  },
+  "JEMB": {
+   "say": "J E M B",
+   "sounds_like": "J-E-M-B (spelled out)",
+   "ipa": "dʒˈeɪ ˈiː ˈɛm bˈiː",
+   "source": "Claude, 2026-12-10 (best guess for Deal Makers E04; Joey can correct)"
+  },
+  "Erez": {
+   "say": "Ehrez",
+   "sounds_like": "EH-rez",
+   "ipa": "ˈeɪɹɛz",
+   "source": "Claude, 2026-12-10 (best guess for Deal Makers E04; Joey can correct)"
+  },
+  "Burnett": {
+   "say": "Bur-net",
+   "sounds_like": "bur-NET",
+   "ipa": "bˈɜːnˈɛt",
+   "source": "Claude, 2026-12-10 (best guess for Deal Makers E04; Joey can correct)"
   }
  }
 }

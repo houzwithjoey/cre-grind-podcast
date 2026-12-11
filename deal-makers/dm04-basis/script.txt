@@ -1,0 +1,434 @@
+# CRE DEAL MAKERS — EPISODE 4 — BASIS INVESTMENT GROUP
+# COLD OPEN
+NORA: Picture a two-hundred-unit apartment complex worth forty million dollars. Now picture four different investors who all want a piece of it. One wants to be the senior lender, first in line and safest. One wants to be the mezzanine lender, right behind. One wants preferred equity, behind the debt but ahead of the owners. And one wants to be a limited partner in the common equity, last in line but with all the upside.
+
+THEO: Most firms pick one of those seats and sit in it forever. They're a bridge lender. Or a mezz fund. Or an equity investor.
+
+NORA: Basis Investment Group asks a different question. For this deal, at this moment, which of those four seats pays the best return for the risk? And then it sits there. A senior loan on one deal, preferred equity on the next, a limited partner stake in a third, and the bottom bonds of a CMBS deal on a fourth.
+
+THEO: Tammy Jones, Basis's founder, has a word for that. She calls it "dequity." Debt-like protection, with equity-like returns.
+
+NORA: She started the firm in 2009, in the middle of the financial crisis. Seventeen years later, Basis reports more than nine billion dollars of closed transactions across forty-seven states. Along the way, Jones became one of the very few Black women leading a diversified commercial real estate investment and lending platform in America. And this year, as chair of the board of Veris Residential, she presided over the three-and-a-half-billion-dollar sale that took that New Jersey apartment REIT private.
+
+[MUSIC]
+
+# INTRO
+THEO: Welcome to CRE Deal Makers, one commercial real estate company per episode. I'm Theo.
+
+NORA: And I'm Nora. As always, Theo and I are AI-generated voices, and this episode was researched and written from public sources, which are linked in the show notes. Nothing here is investment advice.
+
+THEO: This is a longer one, because there's a lot to cover. Here's the plan. First, who Tammy Jones is and how Basis started. Second, the core idea: investing anywhere in the capital stack. We'll take one apartment deal and run it four ways, as a senior loan, mezzanine debt, preferred equity, and limited partner equity, with real math. Third, Veris Residential: from the old Mack Cali, through a proxy fight, to a take-private. Fourth, Basis's defining deals, from CMBS B-pieces to the Philadelphia Navy Yard. Fifth, workforce housing and the missing middle. Sixth, the lending business, including the sale of Basis's Fannie Mae and Freddie Mac platform to Zions Bancorporation this year. And finally, what to know if you're interviewing there, especially for a loan originations and underwriting seat.
+
+# SEGMENT 1 — ORIGIN STORY
+NORA: Tammy K. Jones studied economics at Cornell, and later earned an MBA at Georgia State's Robinson College of Business. Then she spent roughly three decades in commercial real estate finance before and after founding Basis.
+
+THEO: Walk me through the career.
+
+NORA: Public records show four stops. In the nineteen-nineties, she spent about seven years at Equitable Real Estate Investment Management. Then, from 1997 to 2004, she was a senior vice president at Commercial Capital Initiatives, a subsidiary of GMAC Commercial Mortgage, which later became part of Berkadia. From 2004 to 2009, she was a senior managing director at CW Capital, running its fixed and floating rate capital markets lending division. Public bios say her division closed about six billion dollars of loans and investments.
+
+THEO: So by 2009, she has fifteen-plus years of lending, CMBS and capital markets experience.
+
+NORA: Exactly. She knows how loans get made, how they get packaged into securities, and how they get worked out when things go wrong. And 2009 is when everything was going wrong. Lenders were pulling back, CMBS issuance had basically stopped, and good properties couldn't get financed.
+
+THEO: Which is a great time to be a capital provider, if you have capital.
+
+NORA: And a hard time to raise it. Basis was co-founded in early 2009 in partnership with JEMB Realty, a New York real estate company that owns and manages millions of square feet. The original thesis, as Jones has described it, was to provide debt and structured equity to institutional-quality, middle-market commercial real estate across the United States.
+
+THEO: Middle market meaning what?
+
+NORA: Deals that are too big for a local bank and too small for the giant debt funds. Think loans and investments from a few million dollars up to about a hundred and fifty million. That's a big, under-served part of the market.
+
+THEO: How did Basis grow?
+
+NORA: In phases. A presentation Basis gave to a Connecticut city pension fund in 2021, which is public, lays it out. Phase one was building a track record through joint ventures and separate accounts: a joint venture with a large private equity fund, a joint venture with a global investment manager, money from New York State's emerging manager program, and partnerships with Wells Fargo and with JEMB. A Chicago teachers' pension memo from 2017 said that by then, Basis had closed about two point seven billion dollars across two hundred seventy-five transactions in forty-three states.
+
+THEO: And phase two?
+
+NORA: Commingled funds. Basis launched BIG Real Estate Fund One in November 2017. The seed investor was GCM Grosvenor, and New York State's pension fund committed through its emerging manager program. Fund One closed in May 2019 at four hundred ten million dollars, ten million above target, with about eight hundred million of fund-level leverage available. The pension memo listed a gross return target of twenty-one percent and a one point eight times multiple.
+
+THEO: That's an equity-like return target for what's mostly a debt fund.
+
+NORA: That's the dequity idea in a number. Fund One focused on bridge loans, mezzanine debt, preferred equity, structured equity and CMBS B-pieces. Fund Two followed in 2021, targeting five hundred fifty million dollars with a seven hundred fifty million dollar hard cap. Connecticut's state pension committed one hundred twenty-five million, and New York State Common committed one hundred million.
+
+THEO: And Fund Three is raising now.
+
+NORA: Right. BIG Real Estate Fund Three is targeting one point one billion dollars. New York State Common committed one hundred fifty million to it, plus fifty million to a side vehicle, BIG Venture Three, which co-invests alongside the fund in affordable housing deals. Reports this year put the raise at well over two-thirds of the target, with one report saying eighty-seven percent. Fund Three can do bridge loans, mezzanine, preferred equity, structured equity, B-pieces and distressed debt, across multifamily, industrial, hospitality, office and retail.
+
+THEO: So from a crisis-era startup to a billion-dollar fund in about seventeen years.
+
+NORA: And Jones has been clear about the goal from the start. In an interview with PERE's Real Estate Capital, she described a single vision: to build the largest African American and female-owned diversified commercial real estate platform in the country. Basis is a certified minority- and woman-owned business, and that matters for how it wins deals, which we'll come back to.
+
+THEO: Who else should listeners know at the firm?
+
+NORA: Two names come up often in public deal announcements. Kunle Shoyombo is the chief investment officer. And Dale Burnett co-founded and runs Basis's equity arm, called BIG Equity, which has made the firm's limited partner and joint venture investments with developers like Tishman Speyer and Ensemble Mosaic.
+# SEGMENT 2 — ANYWHERE IN THE CAPITAL STACK
+THEO: Okay. The big idea. Basis invests anywhere in the capital stack. Let's make that concrete.
+
+NORA: Let's build one deal and walk up the stack, seat by seat. This is a made-up example with realistic numbers, not a real Basis deal.
+
+THEO: Set it up.
+
+NORA: A two-hundred-unit garden apartment complex, built in the nineteen-nineties, in a suburban market. It's workforce housing: rents are affordable to people like teachers, nurses and police officers. It's worth forty million dollars, which is two hundred thousand dollars a unit. Net operating income is two point three million dollars a year, so the cap rate is five point seven five percent.
+
+THEO: And the sponsor wants to buy it and renovate.
+
+NORA: Right. Modest upgrades, new kitchens, better management, keeping rents affordable but closing the gap to market. Now let's finance the forty million dollars in four layers.
+
+THEO: Layer one. The senior loan.
+
+NORA: Twenty-four million dollars. That's sixty percent loan to value. Say it's fixed at five point seven five percent, interest only, so the annual interest is about one point three eight million dollars. Divide the net operating income, two point three million, by one point three eight million, and the debt service coverage ratio is about one point six seven times. The debt yield, net operating income divided by the loan, is about nine point six percent.
+
+THEO: So the senior lender is very safe.
+
+NORA: Very. The property could lose forty percent of its value before the senior lender loses a dollar. But the return is the lowest in the stack: five point seven five percent.
+
+THEO: Layer two. Mezzanine.
+
+NORA: Six million dollars, sitting from sixty to seventy-five percent of value. Mezzanine debt is a loan secured by the ownership interests in the company that owns the property, not by the property itself. If the borrower defaults, the mezz lender can foreclose on those interests through a UCC sale, which is much faster than a mortgage foreclosure. Say it pays ten percent. That's six hundred thousand dollars a year.
+
+THEO: And coverage?
+
+NORA: Now total debt is thirty million dollars, and total interest is about one point nine eight million. Coverage drops to about one point one six times, and the combined debt yield is about seven point seven percent. The mezz lender has a twenty-five percent cushion below it. Value can fall a quarter before the mezz loses money.
+
+THEO: Layer three. Preferred equity.
+
+NORA: Four million dollars, from seventy-five to eighty-five percent of value. Preferred equity isn't a loan. It's an equity investment in the property-owning company that gets paid before the common equity. Its protections come from the partnership agreement: a preferred return, and usually rights to take control if things go wrong. Say it targets twelve percent: six percent paid currently in cash, and six percent accrued and paid at the end.
+
+THEO: Why split it?
+
+NORA: Look at the cash. Senior interest is one point three eight million, mezz is six hundred thousand, and the current pref payment is two hundred forty thousand. That totals about two point two two million dollars, against net operating income of two point three million. Coverage is only about one point zero four times. There just isn't room to pay twelve percent in cash on day one. So part of the return accrues, and gets paid when the property is sold or refinanced.
+
+THEO: And that's typical for pref in a value-add deal.
+
+NORA: It is. The business plan is supposed to grow the income. Preferred equity has a fifteen percent cushion below it.
+
+THEO: Layer four. The common equity.
+
+NORA: The last six million dollars, fifteen percent of the value. In a typical deal, a limited partner like Basis's equity arm might put in ninety percent, five point four million, and the sponsor, the general partner, puts in ten percent, six hundred thousand. Common equity gets paid only after everyone above it. No cushion. First loss.
+
+THEO: But all the upside.
+
+NORA: All of it. Let's run the upside. Say the renovations work, and in three years net operating income grows from two point three to two point eight million. At the same five point seven five cap rate, the property is worth about forty-eight point seven million dollars. Take off two percent for selling costs. Pay back the twenty-four million senior loan and six million mezz. Pay back the preferred equity, which with six percent accrual compounding for three years has grown to about four point seven six million. What's left for the common equity is about thirteen million dollars.
+
+THEO: On six million invested.
+
+NORA: About two point one six times the money, which works out to an annualized return in the high twenties, before fees and before counting any cash distributions along the way. That's the equity seat at its best.
+
+THEO: And at its worst?
+
+NORA: Let's run the downside. Say the business plan stalls. Income stays at two point three million, and cap rates rise to six and a half percent. The property is now worth about thirty-five point four million dollars, a loss of about four point six million from forty. Who eats that?
+
+THEO: The equity, first.
+
+NORA: The equity loses about four point six of its six million, roughly three quarters, before selling costs. The pref is still whole. The mezz and senior are untouched. Now make it worse. A twenty percent drop in value, to thirty-two million. The common equity is wiped out completely, and the preferred equity loses half. A thirty percent drop: equity and pref are both gone, and the mezz loses a third. Only at a forty-five percent drop does the senior lender lose anything, and even then only about eight percent.
+
+THEO: So that's the whole menu, in one deal.
+
+NORA: Here it is in one breath. Senior loan: about five point seven five percent, survives a forty percent drop. Mezz: about ten percent, survives a twenty-five percent drop. Pref: about twelve percent, survives a fifteen percent drop. Common equity: a double-your-money upside, and wiped out at twenty percent down.
+
+THEO: Now, here's what Basis does with that menu.
+
+NORA: Basis can sit in any of those seats. Its website lists them all. Fixed-rate CMBS loans of roughly three to seventy-five million dollars at up to seventy-five percent loan to value. Bridge loans of fifteen to a hundred and fifty million. Mezzanine, preferred and structured equity of five to a hundred and fifty million, up to eighty-five percent of value, including preferred equity behind Fannie Mae and Freddie Mac loans. And limited partner or general partner equity checks of about seven to twenty million dollars. Plus, it buys the bottom bonds, the B-pieces, of CMBS deals.
+
+THEO: So how does it choose?
+
+NORA: The question is always risk-adjusted return. Which seat gives the best return for the risk you're taking? And that changes with the market. When property values are high and lenders are aggressive, a mezz loan at seventy-five percent might be thin protection for ten percent. You might prefer a senior bridge loan at sixty-five percent for eight or nine percent. When values have already fallen, and new buyers are coming in at a lower basis, the equity seat might be the best bet. And when banks pull back, the gap between senior debt and equity widens, and pref and mezz can earn equity-like returns with a real cushion below them.
+
+THEO: That's dequity again.
+
+NORA: It's the whole idea. Jones has said she targets opportunities underwritten to provide equity-like returns, while sitting in a protected position. Her line, roughly, is that she wants less risk and a basis that is more protected.
+
+THEO: Which, by the way, is probably where the firm's name comes from. Your basis is what you paid. A protected basis is the whole game.
+
+NORA: One more advantage. Because Basis can say yes to almost any structure, a broker or sponsor can bring it a deal and let Basis propose the right piece. That's a big edge in origination. One relationship can produce a senior loan this year and a pref investment next year.
+# SEGMENT 3 — VERIS RESIDENTIAL
+THEO: Let's do Veris. Because this one is a little different from what people might expect.
+
+NORA: It is. Let's be precise. The Veris take-private wasn't a Basis investment, as far as public sources show. Tammy Jones's role was as chair of Veris's board of directors. Basis the firm wasn't the buyer. But it's a big part of her story, and it says a lot about how she operates.
+
+THEO: Start at the beginning. What was Veris?
+
+NORA: Veris Residential used to be Mack Cali Realty, for decades New Jersey's biggest office landlord. Lots of suburban office parks, plus a growing set of apartments on the Hudson River waterfront in Jersey City. By the late twenty-tens, the stock was struggling, the office portfolio was a drag, and shareholders wanted change.
+
+THEO: Enter the activist.
+
+NORA: A New York hedge fund called Bow Street. At Mack Cali's 2019 annual meeting, shareholders elected Bow Street's full slate of four independent directors. In 2020, Bow Street went further. It called for the CEO's removal and nominated four more directors. One of those nominees was Tammy Jones.
+
+THEO: And it got ugly.
+
+NORA: It did. Mack Cali questioned her independence, pointing to her work with the company's director-search firm on a diversity initiative. Bow Street publicly called those allegations false and defended her record. In June 2020, the two sides reached a settlement. The board was reconstituted: seven of eleven directors stepped down, and the new board included Jones, along with people like MaryAnne Gilmartin, the former Forest City Ratner CEO, who became chair. Mahbod Nia, another Bow Street nominee, later became CEO.
+
+THEO: And Jones became chair later.
+
+NORA: She was lead independent director from June 2020, and she has chaired the board since 2021. That's the same year Mack Cali renamed itself Veris Residential and committed to becoming a pure-play multifamily REIT.
+
+THEO: So the board's job for the next five years was the transformation.
+
+NORA: Exactly. Sell the office buildings, sell non-core land and assets, pay down debt, and build a focused apartment portfolio, mostly across the Hudson from Manhattan, in places like Jersey City, Port Imperial in Weehawken, and Short Hills, plus two communities near Boston. In 2025 alone, Veris sold about five hundred forty-two million dollars of non-strategic assets, ahead of its targets. One of them was The James, a two-hundred-forty-unit community in Park Ridge, New Jersey, which went to Berkshire Residential for a hundred seventeen million.
+
+THEO: Didn't someone try to buy Veris along the way?
+
+NORA: Yes. In late 2022, Kushner Companies, which owned about five percent of the stock, offered sixteen dollars a share, valuing Veris at about four point three billion dollars including debt. The board unanimously rejected it as grossly undervaluing the company. It turned into a very public fight, and the talks ended in early 2023. Keep that sixteen dollars in mind. And then in late 2025, another activist, Erez Asset Management, which owned about five percent, sent a letter on December first pushing the company to sell itself or review strategic alternatives. Erez argued the REIT could fetch twenty-two to twenty-five dollars a share.
+
+THEO: And the board ran a process.
+
+NORA: With J.P. Morgan and Morgan Stanley as advisors. Veris said it reached out broadly: financial sponsors, sovereign wealth funds, pension funds and multifamily platforms. On February twenty-third, 2026, Veris announced a definitive agreement. An investor group led by Affinius Capital, in partnership with Vista Hill Partners, would buy the company for nineteen dollars a share in cash. That's an enterprise value of about three point four billion dollars, and a twenty-seven and a half percent premium to the thirty-day average price before early February.
+
+THEO: Who's Vista Hill?
+
+NORA: Vista Hill is led by Bradford Klatt, a co-founder of Roseland Property, and Jonathan Kushner of Kushner Real Estate Group, which is a different firm from Kushner Companies. Affinius is the real estate investment firm formerly known as USAA Real Estate. UBS was the lead buy-side advisor, with Goldman Sachs also advising.
+
+THEO: And the board approved it.
+
+NORA: Unanimously. In the announcement, Jones said that since the board was reconstituted in 2020, Veris had undergone a remarkable transformation into a sector-leading, pure-play multifamily REIT, and that the board had stayed focused on enhancing value for shareholders. The deal closed in late May 2026, at about three and a half billion dollars including debt, and Veris stock stopped trading on the New York Stock Exchange.
+
+THEO: Nineteen dollars was below what Erez wanted, though.
+
+NORA: It was, though it was well above Kushner's sixteen dollars from 2022. The stock still jumped more than twelve percent on the news. A board's job in a sale is to get the best certain value, and the board concluded this was it. Reasonable people can debate the price. But the arc is clear: from a struggling office landlord in 2020 to a clean apartment company sold at a premium in 2026.
+
+THEO: Why does this matter for someone interviewing at Basis?
+
+NORA: Three reasons. First, it shows Jones's reputation at the highest level of public-company governance. She's also been on the board of Crown Castle, the cell-tower REIT, since 2020. Second, it's a great case study in multifamily valuation: a REIT trading below the private-market value of its apartments, and private capital stepping in to close the gap. And third, it's a Jersey City and Hudson waterfront story. If you know that market, you can talk about it with real detail.
+
+THEO: But be careful in the interview.
+
+NORA: Be careful. Talk about it as public information and as her board role. Don't imply Basis invested in it, and don't ask for inside details about the board's deliberations. That's confidential, and asking would put her in an awkward spot.
+# SEGMENT 4 — DEFINING DEALS
+THEO: Let's do the deals. And let's organize them by seat in the capital stack, since that's the theme.
+
+NORA: Good idea. Start at the very bottom of a CMBS deal. The B-piece.
+
+THEO: Explain the B-piece first.
+
+NORA: When banks pool dozens of commercial mortgages into a CMBS deal, the bonds are sliced into classes. The top bonds are rated triple A and get paid first. The bottom few classes, unrated or rated below investment grade, absorb the first losses. Those are the B-pieces. The buyer of the B-piece is usually also the controlling class, which means it gets to appoint the special servicer and has a big say in how bad loans get worked out.
+
+THEO: And it's a small club.
+
+NORA: Very small. B-pieces are usually placed privately, by invitation from the loan sellers. Jones has said that for many years, these coveted, high-barrier opportunities were routinely awarded only to majority-owned firms. Basis was, in its words, the first ever African American and female-owned investment firm to acquire a new-issue B-piece.
+
+THEO: Give me an example.
+
+NORA: In May 2023, Basis bought the B-piece and controlling class of BANK five, twenty twenty-three, five Y R one, a one-point-zero-two-five-billion-dollar conduit deal backed by twenty-four five-year loans from Wells Fargo, Citi, Morgan Stanley and Bank of America, secured by a hundred thirty-four properties. That was its fifth B-piece. Later that year it bought into BANK five, twenty twenty-three, five Y R two, a six-hundred-seventy-five-million-dollar deal. It has also bought a Freddie Mac B-piece.
+
+THEO: Why is that a fit for Basis?
+
+NORA: Because Basis has been on both sides. Its team has originated loans that went into CMBS deals, and it buys the riskiest bonds of those deals. If you know exactly how a conduit loan was underwritten, you're better at judging the risk of the bonds backed by it. Jones also said at the time that the risk-adjusted yields made it an attractive moment to buy.
+
+THEO: Next seat up. Senior and bridge loans.
+
+NORA: Two recent ones from Basis's own announcements this year. In May 2026, a forty-three million dollar senior bridge loan to refinance and lease up a new Class A apartment building on the Philadelphia waterfront: a one-hundred-ninety-five-unit property at 933 Penn Street, owned by GY Properties. And a sixty million dollar senior bridge loan to refinance six newly built self-storage facilities operated under the Extra Space brand.
+
+THEO: Both are lease-up stories.
+
+NORA: That's the bridge sweet spot. A new building isn't stabilized yet, so a permanent lender won't lend at full value. The bridge lender carries it through lease-up, at a floating rate, for about three years plus extensions, and then the borrower refinances into permanent debt, maybe a CMBS or agency loan.
+
+THEO: Next seat. Preferred equity.
+
+NORA: Here's a great one, and it's workforce housing. In early 2024, Montium, a New Jersey owner, refinanced a portfolio of nineteen workforce housing properties, about thirty-five hundred units, mostly garden-style, in Pennsylvania, Delaware and New Jersey. The total package was five hundred twenty million dollars. KeyBank provided a four hundred forty-seven and a half million dollar Fannie Mae credit facility. And Basis provided seventy-two and a half million dollars of preferred equity.
+
+THEO: That's exactly the "pref behind an agency loan" product from Basis's website.
+
+NORA: Exactly. Do the math. Seventy-two and a half million on top of four hundred forty-seven and a half million is about fourteen percent of the package. Fannie Mae caps the senior loan, the owner needs to take out expensive floating-rate bridge debt, and the pref fills the gap without the owner having to sell part of the properties.
+
+THEO: Another pref deal?
+
+NORA: 22 Fulton Street in Newark. It's a twenty-one-story, three-hundred-ninety-six-unit mixed-income tower being built near Military Park, by SK Development and the Berger Organization. Twenty percent of the units, eighty of them, are set aside for households at sixty percent of area median income. The financing, about two hundred thirty-nine million dollars arranged by Walker and Dunlop in late 2025, included a construction loan and tax credit money from Goldman Sachs's Urban Investment Group, a forward permanent loan commitment from Barings, and a twenty million dollar preferred equity investment. Public deal records list Basis alongside Goldman and Barings as a capital provider on the project.
+
+THEO: And the equity seat?
+
+NORA: Two big ones. First, the Philadelphia Navy Yard. AVE Navy Yard is a two-hundred-eighty-five-million-dollar, six-hundred-fourteen-unit project in two buildings: the first private residential development at the Navy Yard since the base closed in 1996. It includes affordable as well as market-rate apartments. The developers are Ensemble and Mosaic Development Partners, with Korman Communities. In October 2023, Basis led the equity: about one hundred million dollars of limited partner equity and preferred equity.
+
+THEO: And there was a diversity angle.
+
+NORA: A big one. The Navy Yard's master plan included a commitment to use minority- or women-owned firms for twenty percent of the equity. With Basis's investment, one hundred percent of the project's limited partner equity met that standard. About forty-five percent of the construction spend, roughly ninety million dollars, was committed to minority- and women-owned contractors.
+
+THEO: And the second equity deal?
+
+NORA: Tishman Speyer's Santa Monica Collection: Tishman's first residential development in the Los Angeles region, a six-hundred-seventeen-unit mixed-use project on about three acres in downtown Santa Monica. In January 2023, Basis invested thirty million dollars as an equity partner. Rob Speyer, Tishman's CEO, framed it as part of the firm's commitment to building diversity into its projects, and Jones said inclusive capital matters.
+
+THEO: There's also a Boston one.
+
+NORA: Related Beal's 22 Drydock, phase three of a life sciences campus in Boston's Seaport. In a four-hundred-sixteen-million-dollar development, Basis's equity arm, partnering with the Boston Real Estate Inclusion Fund, took a minority equity stake and served as the project's minority- and women-owned business partner.
+
+THEO: Notice a pattern?
+
+NORA: Big developers, Tishman, Related, Ensemble, want diverse capital partners, sometimes because of public requirements, sometimes because of their own commitments. Basis is one of the few firms with the size, the track record and the platform to fill that role at scale. That's a real competitive advantage. But it's only an advantage if the deals also work as investments. In every one of these, Basis is picking a seat it likes on a project it believes in.
+# SEGMENT 5 — WORKFORCE HOUSING AND THE MISSING MIDDLE
+THEO: Let's talk about workforce housing. Because it keeps coming up.
+
+NORA: It does, and it's personal for Jones. She told Multifamily Executive that she grew up in affordable and workforce housing. In an interview with J.P. Morgan, she said she's super bullish on workforce housing. And Basis's own description says it invests across all middle-market sectors, including affordable and workforce housing.
+
+THEO: First, definitions. What's the missing middle?
+
+NORA: There are two meanings, and it's worth being careful. Urban planners use "missing middle housing" to mean a building type: duplexes, townhouses, small apartment buildings, the middle density between single-family houses and towers. In finance, people use "missing middle" to mean an income band. That's the one we mean today.
+
+THEO: And the income band is?
+
+NORA: Renters who earn too much to qualify for subsidized affordable housing, but not enough to comfortably afford new luxury apartments. The Brookings Institution's most common definition of workforce housing is households earning about eighty to one hundred twenty percent of area median income, often called A M I. Some programs stretch it from sixty percent up.
+
+THEO: Let's make that real with numbers.
+
+NORA: Take a metro where the area median income is one hundred thousand dollars a year. Eighty percent of that is eighty thousand. One hundred twenty percent is one hundred twenty thousand. The usual affordability rule is that rent shouldn't be more than thirty percent of income. Thirty percent of eighty thousand, divided by twelve months, is two thousand dollars a month. At one hundred percent of the median, it's two thousand five hundred. At one hundred twenty percent, it's three thousand.
+
+THEO: So a household at eighty to one hundred twenty percent can afford roughly two to three thousand dollars a month.
+
+NORA: In that metro. And here's the squeeze. Brand-new luxury apartments often rent above that. And the subsidized programs, like the Low-Income Housing Tax Credit, mostly serve households at sixty percent of median and below. So the eighty-to-one-twenty group is in between. Teachers, nurses, firefighters, police officers, a young analyst at a bank.
+
+THEO: How big is the gap?
+
+NORA: Bisnow cited Fannie Mae research showing that high-cost coastal markets like metro New York and Los Angeles were short about nine hundred eleven thousand units affordable to low-income households, but about one point two five million units for households between eighty and one hundred twenty percent of median. The middle band had the bigger shortage.
+
+THEO: Why does it exist?
+
+NORA: Because new construction is expensive. If it costs four hundred thousand dollars a unit to build, you need high rents to make the numbers work. So most new supply comes in at the top. Meanwhile, the existing middle-income stock, older buildings from the nineteen-seventies, eighties and nineties, keeps getting bought, renovated and pushed up in price. Nobody builds new workforce housing without help, and the existing workforce housing slowly disappears.
+
+THEO: So where does a capital provider like Basis fit in?
+
+NORA: Mostly in the existing stock. Look at Basis's own equity criteria. For multifamily, it looks for properties of one hundred to four hundred units, built from the nineteen-eighties to the early two-thousands, garden-style, podium or wrap, and it specifically mentions class B and C workforce and affordable apartments. That's the classic naturally occurring affordable housing, often called NOAH: buildings that are affordable because of their age and location, not because of a subsidy.
+
+THEO: Which is exactly the kind of deal in our worked example.
+
+NORA: Exactly. And it's the Montium portfolio: nineteen garden-style workforce properties with Basis's preferred equity. Basis also originated Freddie Mac loans on affordable properties through its agency platform. For example, three Freddie Mac loans totaling about twenty-eight million dollars on four hundred fifty-two affordable units in east Texas. Jones said then that Basis is committed to serving people in need of workforce housing.
+
+THEO: Now, a fair question. How much of Basis's multifamily book is actually workforce housing?
+
+NORA: That's a great question to ask in an interview, because Basis doesn't publish a breakdown that we could find. What's public is the commitment: the equity criteria, the Fund Three side vehicle that co-invests in affordable housing, the Montium deal, and Jones's statements. If you hear a number in an interview, that's from them, and worth remembering. But don't state one as fact unless they tell you.
+
+THEO: Why is workforce housing a good investment, not just a good cause?
+
+NORA: There's a strong investment case, and it's worth being able to make it. One: deep demand. There are far more middle-income renters than units they can afford, so occupancy tends to be steady. Two: lower turnover. Residents have fewer places to move up to, so they tend to stay longer, which cuts costs. Three: resilience. In a downturn, renters trade down from luxury to workforce product, not the other way around. Four: little new competition, since builders mostly target the top of the market. And five: financing support. Fannie Mae and Freddie Mac have workforce and affordable programs. Freddie's guideline, for example, treats rents affordable to households at eighty percent of median as workforce housing in standard markets, and goes up to one hundred twenty percent in very cost-burdened markets.
+
+THEO: And the risks?
+
+NORA: Three main ones. First, older buildings have big capital needs: roofs, boilers, plumbing. If you underwrite too little for repairs, the deal suffers. Second, the renovation trap. If you raise rents too fast, you're no longer workforce housing, and you may lose residents and goodwill. Third, regulation. Rent control and rent stabilization rules, and changing tax incentives, can cap your upside. A lender or investor needs to underwrite all three.
+
+THEO: And for Basis, there's one more angle.
+
+NORA: The capital-stack angle. Workforce housing often has a gap. Agency loans size conservatively, owners don't want to give up ownership, and rents can't jump overnight. That's exactly where preferred equity and mezzanine debt fit: filling the gap between what the senior lender will lend and what the owner can put in. Basis can choose the seat that fits the deal, while keeping the housing affordable.
+
+THEO: And that's where the two big themes of this episode meet.
+
+NORA: That's the point. Anywhere in the capital stack, for the middle of the market, including the middle of the income spectrum.
+# SEGMENT 6 — THE LENDING BUSINESS AND THE ZIONS DEAL
+THEO: Let's talk about the lending platform, because that's where many entry-level jobs are.
+
+NORA: Basis has run several lending businesses over the years. Bridge loans from its funds. Fixed-rate CMBS loans made to be sold into securitizations. And, until this year, an agency lending business called Basis Multifamily Finance, which made Fannie Mae and Freddie Mac loans.
+
+THEO: And that's the business Zions bought.
+
+NORA: Right. On March twenty-third, 2026, Zions Bancorporation, a Salt Lake City bank with about eighty-nine billion dollars of assets, agreed to buy the agency lending business of Basis Multifamily Finance. That included the team, its access to Fannie Mae's DUS program and Freddie Mac's Optigo programs, including the small balance loan program, and all the related mortgage servicing rights. Fannie and Freddie had to approve it. The deal closed July thirty-first, and was announced August third. The price wasn't disclosed.
+
+THEO: Why would Basis sell?
+
+NORA: Agency licenses are valuable and hard to get. There are only a limited number of lenders approved to make Fannie Mae DUS and Freddie Optigo loans, and banks that want in usually have to buy their way in. That made Basis's platform a scarce asset. Jones called it a true win-win. She said Basis found the right long-term home for the agency platform, where it can keep growing, and set up a strategic partnership with Zions that improves financing and investment opportunities for Basis's funds, particularly in affordable and workforce housing.
+
+THEO: So Basis gets capital back and stays focused on its funds.
+
+NORA: That's how it reads publicly. An agency lending business is a high-volume, thin-margin, servicing-heavy business. Selling it lets Basis concentrate on the funds platform, where the dequity strategy lives, while keeping a relationship with a bank that can provide agency loans on deals where Basis takes the pref or the equity. We don't know the partnership's specific terms, so don't overstate it.
+
+THEO: Now, the job. The role is in loan originations and underwriting, on loans of about two and a half to seventy-five million dollars, with securitization. What does that mean day to day?
+
+NORA: It lines up with the fixed-rate CMBS lending product on Basis's website: loans of a few million to seventy-five million dollars, up to seventy-five percent loan to value, five-to-ten-year terms, thirty-year amortization or interest only, non-recourse, and made to be sold into a CMBS or CLO securitization. The website lists a debt yield range of about seven to eleven percent and a debt service coverage requirement of about one point three times on an amortizing loan.
+
+THEO: So walk me through how a loan like that gets sized.
+
+NORA: Let's do it, because this is a likely interview question. A conduit lender sizes the loan three ways and takes the lowest. Say a property is worth twenty million dollars, and its underwritten net cash flow is one point six million dollars a year.
+
+THEO: Test one. Loan to value.
+
+NORA: Seventy-five percent of twenty million is fifteen million dollars.
+
+THEO: Test two. Debt service coverage.
+
+NORA: Say the rate is six and a half percent with a thirty-year amortization. The annual payment on that loan is about seven point five eight percent of the loan amount. That's called the loan constant. At a minimum coverage of one point three times, the maximum annual debt service is one point six million divided by one point three, about one point two three million. Divide that by the seven point five eight percent constant, and the maximum loan is about sixteen point two million dollars.
+
+THEO: Test three. Debt yield.
+
+NORA: Say the minimum debt yield is nine percent. One point six million divided by nine percent is about seventeen point eight million dollars.
+
+THEO: So the answer is?
+
+NORA: The lowest of the three: fifteen million dollars. Loan to value is the binding constraint here. If cap rates were higher and the value lower, coverage or debt yield might bind instead. In an interview, being able to say "I'd size on the lesser of loan to value, coverage and debt yield, and here's which one binds and why," is exactly what they want to hear.
+
+THEO: What else happens in that seat?
+
+NORA: Based on how roles like this usually work: reviewing loan packages from brokers and borrowers, meaning rent rolls, operating statements, appraisals, property condition and environmental reports. Building the sizing model and writing a deal summary, often called the credit memo or screening memo. Tracking the pipeline. Ordering third-party reports. And helping a senior underwriter take a loan from term sheet to closing, then supporting the securitization, where the loan's data and documents have to hold up to rating agencies and B-piece buyers.
+
+THEO: And here's the neat part. Basis buys B-pieces.
+
+NORA: That's a real edge to mention. Basis sits on both sides of a CMBS deal. It originates loans that go into pools, and it has bought the riskiest bonds of pools. So an underwriter at Basis learns to think like the B-piece buyer who'll eventually scrutinize every loan. That's a great sentence to use: "I'd want to underwrite every loan as if I were going to buy the B-piece."
+
+THEO: That's a good line.
+
+NORA: And it connects to the rest of the platform. A loan that doesn't fit the conduit, say a property still in lease-up, might be right for a bridge loan. A borrower who needs more leverage might need pref on top. An originator who understands the whole menu can find the right product for each deal, which is the dequity mindset applied to originations.
+# SEGMENT 7 — PARTNERS, COMPETITORS AND WHERE THEY STAND NOW
+THEO: Who does Basis work with, and who does it compete with?
+
+NORA: On the capital side: public pensions like the New York State Common Retirement Fund and Connecticut's state pension, plus other public and private pension plans, sovereign wealth funds, family offices and investment managers. GCM Grosvenor seeded Fund One. Wells Fargo and JEMB were early partners. And there's now the strategic partnership with Zions.
+
+THEO: On the deal side?
+
+NORA: Banks like KeyBank, Goldman Sachs's Urban Investment Group and Barings as co-lenders. Developers like Tishman Speyer, Related Beal, Ensemble and Mosaic, Korman Communities, Montium, SK Development and the Berger Organization. Brokers like Walker and Dunlop, CBRE and Crossmark Capital that bring deals to the table. Basis has also announced origination partnerships with other investment platforms, including Lafayette Square.
+
+THEO: And the competition?
+
+NORA: It depends on the seat. In bridge and mezz lending, the middle-market debt funds and mortgage REITs: firms like Ready Capital, Arbor, Ladder, Madison Realty Capital, and many private credit managers. In CMBS conduit lending, the bank and non-bank conduit lenders. In B-pieces, the small club of B-piece buyers, like Rialto, KKR, LNR and Argentic. In workforce housing equity, firms like Bridge Investment Group, Turner Impact Capital and TruAmerica, which have raised dedicated workforce housing funds.
+
+THEO: That's a lot of competitors.
+
+NORA: It is, and that's the point of the multi-strategy model. A single-product shop competes head to head in one lane. Basis can move to whichever lane is least crowded and best priced at the moment.
+
+THEO: So where does Basis stand at the end of 2026?
+
+NORA: Five things. First, scale: more than nine point two billion dollars of closed debt and equity transactions across forty-seven states, according to the firm. Second, the funds: Fund Three, targeting one point one billion dollars, with reports this year showing most of it raised. Third, the Zions sale: the agency business is gone, the funds platform is the focus, and there's a new bank partner. Fourth, active lending: the forty-three million dollar Philadelphia bridge loan and the sixty million dollar self-storage bridge loan this spring. And fifth, Jones's profile: chair of Veris through its sale, a Crown Castle director, and widely recognized for building one of the few large Black- and woman-owned platforms in commercial real estate. GlobeSt has recognized her among its Women of Influence.
+
+THEO: And beyond the investing?
+
+NORA: Basis runs Empower by BIG, a program focused on giving people, communities and partners the resources to thrive. That includes the BIG Foundation, which works to develop the next generation of commercial real estate leaders, especially women and people from diverse backgrounds, and BIG Community, for local giving. For a student, that's a natural connection point.
+
+# SEGMENT 8 — IF YOU'RE INTERVIEWING THERE
+THEO: Okay. Someone listening has an interview next week, for the loan originations and underwriting role. What should they know?
+
+NORA: Let's start with the firm in one sentence. Basis is a New York-based, minority- and woman-owned commercial real estate investment manager, founded in 2009 by Tammy Jones, that lends and invests anywhere in the capital stack across the U.S. middle market, from CMBS loans and bridge loans to mezzanine, preferred equity, limited partner equity and B-pieces, with a real commitment to workforce and affordable housing.
+
+THEO: And the culture?
+
+NORA: From the outside, it's an entrepreneurial, mid-sized firm where a small team covers many products. That usually means junior people get exposure to a lot: a CMBS loan one week, a pref deal the next. It also means you need to be fast, organized and willing to do the details.
+
+THEO: What technical topics should they be ready for?
+
+NORA: Five. One: loan sizing, using loan to value, debt service coverage and debt yield, like we just walked through. Two: reading a rent roll and a trailing twelve-month operating statement, and turning them into underwritten net cash flow, with vacancy, reserves and management fees. Three: the capital stack, being able to explain senior, mezz, pref and common equity, and why each earns what it earns. Four: CMBS basics: how a conduit pool works, what the B-piece buyer does, what defeasance is, and why securitized loans have more rigid terms. And five: the market today: interest rates, where multifamily and self-storage stand, and the trends in CMBS delinquencies.
+
+THEO: What stories from their own background might connect?
+
+NORA: Anything that shows you've looked at real properties and real numbers. Broker experience, where you've seen rent rolls and talked with owners. Any modeling work. And if you know the New Jersey and New York multifamily market, Veris's Jersey City story and the Newark 22 Fulton deal are both great ways to show it.
+
+THEO: Good questions to ask?
+
+NORA: A few. How does the team decide which part of the capital stack to offer on a given deal? Since the agency business moved to Zions, how has the lending platform evolved, and how do originators work with the fund team? What share of the multifamily book is workforce or affordable, and how does Basis underwrite rent growth on those deals? What makes a great first-year analyst on the team? And how often does the team see a deal that starts as one product and ends up as another?
+
+THEO: And things to avoid?
+
+NORA: Don't ask about confidential Veris board matters. Don't treat diversity as the whole story. Basis wins because it's a capable investor that also brings diverse capital, not instead of it. And don't overstate numbers. If you're not sure, say "my understanding from public sources is," and let them correct you.
+
+THEO: Any good closing line?
+
+NORA: Something like: "What draws me to Basis is the idea of choosing the right seat in the capital stack for each deal, rather than forcing every deal into one product. I want to learn to underwrite loans the way a B-piece buyer would, and to help finance housing for the people who keep a city running."
+
+# WRAP
+[MUSIC]
+THEO: Five things to remember about Basis Investment Group. One: Tammy Jones founded it in 2009, during the financial crisis, after careers at Equitable, GMAC's commercial lending group and CW Capital. It's now one of the largest Black- and woman-owned commercial real estate investment platforms in the country, with more than nine billion dollars of closed transactions in forty-seven states.
+
+NORA: Two: dequity. Basis invests anywhere in the capital stack, senior loans, bridge loans, mezz, pref, limited partner equity and CMBS B-pieces, and picks the seat with the best risk-adjusted return for each deal. In our worked example, the senior lender earned five point seven five percent and survived a forty percent drop, while the common equity could double its money or be wiped out at twenty percent down.
+
+THEO: Three: Veris. As board chair since 2021, Jones oversaw Mack Cali's transformation into Veris Residential and its three-and-a-half-billion-dollar take-private by an Affinius-led group at nineteen dollars a share, which closed in May 2026. That was a board role, not a Basis investment.
+
+NORA: Four: workforce housing. The missing middle, renters at roughly eighty to one hundred twenty percent of area median income, is under-served, with the biggest shortages in high-cost metros. Basis's equity criteria target older class B and C workforce apartments, and it has used preferred equity, like the seventy-two and a half million dollars in the Montium portfolio, to fill the gaps.
+
+THEO: And five: the platform is changing. Basis sold its Fannie and Freddie lending business to Zions this year, is raising a one point one billion dollar third fund, and keeps lending through bridge and CMBS loans, where the originations and underwriting team works.
+
+NORA: And the networking line: "Basis Investment Group is Tammy Jones's minority- and woman-owned platform that lends and invests anywhere in the capital stack, from CMBS and bridge loans to mezz, pref and LP equity, choosing the best risk-adjusted seat for each deal, with a strong focus on workforce and affordable housing."
+
+THEO: That's CRE Deal Makers. Sources are in the show notes. Good luck to everyone interviewing this season.
+
+NORA: See you next time.
