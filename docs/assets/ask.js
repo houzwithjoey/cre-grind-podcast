@@ -80,7 +80,7 @@
     if (!q) { box.focus(); return; }
     var lines = ['I\'m reading/listening to "' + title + '" from ' + show + ', a CRE podcast: ' + location.href];
     if (audio && check && check.checked && audio.currentTime > 1) lines.push('I\'m at ' + mmss(audio.currentTime) + ' in the episode.');
-    lines.push('The page has the show notes and sources. Please answer with numbers where it helps, and say if anything in the episode looks out of date.');
+    lines.push('The page has the show notes and sources. Keep the answer brief and concise: a few short sentences or bullets, with numbers where they help. Flag anything in the episode that looks out of date.');
     lines.push('', 'My question: ' + q);
     window.open('https://claude.ai/new?q=' + encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
     var r = recent().filter(function (x) { return x !== q; }); r.unshift(q); store.set(recentKey, JSON.stringify(r.slice(0, 5)));
