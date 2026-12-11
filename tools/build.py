@@ -65,6 +65,7 @@ def page(site, data, title, body, depth, desc=None, feed="feed.xml"):
 {body}
 <footer><span>{E(site['title'])} · by {E(site['author'])}</span><span>AI-voiced hosts · Sources in every episode's notes · <a href="{up}{feed}">RSS</a></span></footer>
 </div>
+<script src="{up}assets/ask.js" defer></script>
 </body>
 </html>
 """
@@ -312,7 +313,7 @@ def main():
     data["upcoming"] = [u for u in data.get("upcoming", []) if u["number"] not in released]
 
     assets = os.path.join(OUT, "assets"); os.makedirs(assets, exist_ok=True)
-    for f in ("style.css", "player.js"):
+    for f in ("style.css", "player.js", "ask.js"):
         shutil.copy(os.path.join(ROOT, "tools", f), os.path.join(assets, f))
     make_cover(os.path.join(assets, "cover.png"))
 
