@@ -66,6 +66,30 @@
    "sounds_like": "bur-NET",
    "ipa": "bˈɜːnˈɛt",
    "source": "Claude, 2026-12-10 (best guess for Deal Makers E04; Joey can correct)"
+  },
+  "Abilene": {
+   "say": "Abbuh-leen",
+   "sounds_like": "AB-uh-leen",
+   "ipa": "ˈæbʌlˈiːn",
+   "source": "CRE Grind e06, 2026-12-13"
+  },
+  "Totowa": {
+   "say": "Toe-tuh-wuh",
+   "sounds_like": "TOE-tuh-wuh (local)",
+   "ipa": "tˈoʊtˈʌwˈʌ",
+   "source": "CRE Grind e06, 2026-12-13"
+  },
+  "Nebius": {
+   "say": "Nebbius",
+   "sounds_like": "NEB-ee-us",
+   "ipa": "nˈɛbɪəs",
+   "source": "CRE Grind e06, 2026-12-13"
+  },
+  "Piscataway": {
+   "say": "Pis-cat-a-way",
+   "sounds_like": "pis-KAT-uh-way",
+   "ipa": "pˈɪskˈæɾɐwˈeɪ",
+   "source": "CRE Grind e06, 2026-12-13"
   }
  }
 }

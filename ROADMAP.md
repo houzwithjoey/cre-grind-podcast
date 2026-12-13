@@ -14,8 +14,8 @@ Joey can request topics anytime; requested topics jump the queue.
 | 3 | Concept | Special Servicing & Workouts: what happens when a CMBS loan goes bad | Released 2026-11-22 |
 | 4 | Market | Q3 REIT Earnings Season: what management teams told us | Released 2026-11-29 |
 | 5 | Concept | Underwriting a Deal: NOI, cap rates, DCF and sensitivity tables | Released 2026-12-06 |
-| 6 | Asset | Data Centers: power, hyperscalers, and financing digital infrastructure | Next |
-| 7 | Market | Office Distress & Conversions: the New York playbook | |
+| 6 | Asset | Data Centers: power, hyperscalers, and financing digital infrastructure | Released 2026-12-13 |
+| 7 | Market | Office Distress & Conversions: the New York playbook | Next |
 | 8 | Concept | JV Waterfalls, Promotes and GP/LP Economics | |
 | 9 | Asset | Multifamily: agency lending, rent regulation in NY/NJ, Texas supply | |
 | 10 | Concept | Ground Leases, 1031 Exchanges and Tax Structuring | |

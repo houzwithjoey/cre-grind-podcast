@@ -1,0 +1,312 @@
+# EPISODE 6 — Data Centers: Power, Hyperscalers, and Financing Digital Infrastructure
+# COLD OPEN
+MAYA: Here's a vacancy rate that sounds made up. In Northern Virginia, the biggest data center market in the world, CBRE says the share of colocation space that's available to lease is about a quarter of one percent. Not a quarter. A quarter of one percent. Across all of North America's primary markets it's about one point four percent, the lowest CBRE has ever tracked.
+
+DEV: And here's the part that should get a lender's attention. Builders have about seven and a half thousand megawatts under construction in those markets, the most ever, and more than eighty percent of it is already leased before anyone has poured the concrete. So the risk in this asset class is not finding a tenant. The tenant is often the first thing you have.
+
+MAYA: Then what is the risk?
+
+DEV: Getting the electricity, finishing on time, and figuring out what the building is worth on the day the tenant leaves. Those three questions are the whole credit memo. Today we answer all of them for one building.
+
+[MUSIC]
+
+# INTRO
+MAYA: Welcome to The CRE Grind, the show where we take one commercial real estate topic per episode and go deep enough that you could talk about it in an interview. I'm Maya.
+
+DEV: And I'm Dev. I've lent on buildings and I've worked out the ones that went wrong as a special servicer. And I'll admit, data centers are the asset where my old instincts get tested the most, because you are not underwriting square feet. You are underwriting power.
+
+MAYA: Last week we built an underwriting model for a warehouse in Secaucus. This week we use the same tools, N O I, cap rate, debt yield, a stress test, on a building that costs more than ten times as much. If you're interviewing at a debt fund, a C M B S shop, or a firm like Rialto, data centers are now a real slice of the market. Trepp says they were about seven and a half percent of all C M B S issued this year, and nearly ten percent of single-asset deals.
+
+DEV: Here's the plan. Segment one, what a data center actually is as real estate, how rent works when the unit is the kilowatt, and who the tenants are. Segment two, power, the gating item, with a stop in Texas and one in New Jersey. Segment three, the construction loan, which is where most of the money gets made and most of the risk sits. And segment four, the takeout, the securitization market, and the stress test, meaning what happens to the lender when the lease ends.
+
+MAYA: And we carry one building all the way through.
+
+DEV: One building. In Texas this time.
+
+# SEGMENT 1 — WHAT YOU'RE ACTUALLY BUYING
+MAYA: Start with basics. When someone in real estate says data center, what's the building?
+
+DEV: Physically, it's a very strong, very boring box. Concrete or tilt-wall, no windows to speak of, a big electrical yard outside with transformers and switchgear, rows of backup generators, and cooling equipment on the roof or along the sides. Inside are the data halls, the rooms where the servers sit in racks. Everything about the design is about two things. Getting huge amounts of electricity in, and getting the heat back out.
+
+MAYA: And the unit of measure is not the square foot.
+
+DEV: Right. The unit is the megawatt of critical I T load. That means the amount of power available to run the servers themselves, not counting the cooling and the lights. When a developer says this is a sixty megawatt building, they mean sixty megawatts can go to the computers. The building as a whole will draw more, because cooling takes power too. The ratio between the whole building and the servers is called P U E, power usage effectiveness. A modern building runs around one point three, which means for every megawatt the servers use, the building pulls one point three from the grid.
+
+MAYA: So how does rent work?
+
+DEV: Rent is quoted per kilowatt per month. One megawatt is a thousand kilowatts. CBRE says that in Northern Virginia, large deals of ten megawatts or more are asking between a hundred and sixty and a hundred and eighty-five dollars per kilowatt per month right now. Avison Young, using data from a firm called datacenterHawk, puts wholesale pricing nationally at about a hundred and fifty to two hundred and ten dollars. Those are the highest numbers since the market bottomed around twenty twenty-one.
+
+MAYA: Translate that into something I can picture.
+
+DEV: Take a sixty megawatt building. Sixty thousand kilowatts, times a hundred and sixty dollars, times twelve months, is about a hundred and fifteen million dollars of rent a year. At a hundred and eighty-five dollars, it's about a hundred and thirty-three million. For one building. A big warehouse in Secaucus throws off maybe four or five million.
+
+MAYA: Who are the tenants?
+
+DEV: There are basically three kinds. The first and biggest is the hyperscalers. That's the industry word for Amazon Web Services, Microsoft, Google, Meta and Oracle, the companies that run giant cloud and A I platforms. They take entire buildings or entire campuses, sign leases of ten to fifteen years or more, and they're almost all investment-grade credits. The second is the A I specialists, sometimes called neoclouds, companies like CoreWeave or Nebius that rent out G P U capacity. They sign big leases too, but their credit is much weaker. And the third is the traditional enterprise customer, a bank or a hospital system or a media company, taking a few racks or a small suite in a colocation building.
+
+MAYA: And the landlords?
+
+DEV: Two public reets dominate the colocation side, Digital Realty and Equinix. Then there's a long list of private developers backed by big money. QTS, which Blackstone owns. Vantage, Aligned, Stack, EdgeCore, DataBank, Rowan. And now there's a new public vehicle, Blackstone's digital infrastructure trust, which in November agreed to buy most of a portfolio of thirteen Amazon buildings. We'll come back to that one, because it gives us a cap rate.
+
+MAYA: What did Digital Realty say on its last earnings call?
+
+DEV: For the third quarter, Digital Realty reported its biggest quarter of new leasing ever, about eight hundred and fifty-five million dollars of annual rent signed across all of its ventures. Its backlog, meaning leases signed but not yet paying rent, was about two and a half billion dollars of annual rent. And here's a detail I love. The average gap between signing a lease and the tenant starting to pay was seventeen months.
+
+MAYA: Seventeen months between signing and rent. Why so long?
+
+DEV: Because the building, or at least the power and the fit-out, doesn't exist yet when the lease is signed. That's the core of this business. The hyperscaler commits to rent before the building is finished, and the developer then has to deliver on a date. Renewal rents were up almost twelve percent on a cash basis, which tells you existing tenants have nowhere else to go.
+
+MAYA: There's another distinction I keep hearing. Powered shell versus turnkey.
+
+DEV: Good, this matters for valuation. A powered shell is the building and the power connection, and that's it. The tenant installs all the expensive electrical and mechanical equipment inside, the uninterruptible power supplies, the generators, the cooling. Amazon likes this model. A turnkey building is fully fitted out by the landlord, and the tenant moves in its servers. Turnkey costs much more to build, so the rent is much higher, and the landlord owns equipment that can become obsolete.
+
+MAYA: Okay. Give me our building.
+
+DEV: Our fictional building is a sixty megawatt turnkey data center in Ellis County, Texas, just south of Dallas. That corridor south of the city along Interstate forty-five, around Red Oak and Waxahachie, has become a real data center cluster. It's fictional, but every number is in a realistic range for today.
+
+MAYA: What does it cost?
+
+DEV: Thirteen million dollars per megawatt, all in, so seven hundred and eighty million dollars. Let me break it down, because the breakdown is the lesson. Land is about twenty-five million. The power infrastructure, the on-site substation and the connection to the utility, about fifty-five million. The building itself, the shell, about a hundred and ten million. Then the electrical and mechanical fit-out, the switchgear, the backup generators, the batteries, the cooling, is about five hundred and twenty million. And soft costs, including design, fees and the interest during construction, about seventy million.
+
+MAYA: So two thirds of the cost is equipment, not building.
+
+DEV: Exactly. The shell is about fourteen percent of the total. That's the first thing that should make a real estate lender nervous. Most of what you're lending against is closer to machinery than to real estate. Machinery wears out and goes out of date.
+
+MAYA: And the tenant?
+
+DEV: One hyperscaler, investment-grade, taking all sixty megawatts on a fifteen-year triple net lease. The rent is a hundred and thirty-five dollars per kilowatt per month, a little below Northern Virginia because Dallas has more supply, with three percent annual increases. Triple net here means the tenant pays the power bill, the property taxes and the insurance. The landlord keeps some operating costs, mainly the staff and the maintenance of the critical systems, which in this kind of lease can stay with the landlord.
+
+MAYA: Run the N O I.
+
+DEV: Sixty thousand kilowatts, times a hundred and thirty-five dollars, times twelve, is ninety-seven point two million dollars of rent in the first year. The landlord's own operating costs are about eighteen million. So N O I is seventy-nine point two million dollars.
+
+MAYA: And on a cost of seven hundred and eighty million, that's a yield on cost of?
+
+DEV: Just over ten percent. Ten point one five, to be precise. Remember that number. It's the developer's whole business model, and we'll see why shortly when we put a cap rate on it.
+
+[MUSIC]
+
+# SEGMENT 2 — POWER IS THE GATING ITEM
+MAYA: You said power is the risk. In a warehouse, nobody talks about power. Why is it different here?
+
+DEV: Because our building, when it's running full, pulls about seventy-eight megawatts from the grid. Sixty for the servers, times that one point three P U E. Seventy-eight megawatts is roughly what a small city uses. You can't just call the utility and ask for that. You join a queue, the utility studies whether the transmission lines can handle it, and you might pay for new substations and lines. In some markets that takes three, five, even seven years.
+
+MAYA: How big is the power bill?
+
+DEV: Let's do it. Seventy-eight megawatts, running at about seventy-five percent of capacity on average, over the eight thousand seven hundred and sixty hours in a year, is a little over half a million megawatt hours. At about sixty dollars a megawatt hour, that's roughly thirty-one million dollars a year. In our lease, the tenant pays it directly. But think about what that means. The tenant's power bill is about a third the size of its rent. Power cost and power availability are now as important to the tenant as location.
+
+MAYA: Which is why Texas.
+
+DEV: Which is why Texas. Texas runs its own grid, operated by ERCOT, and historically it was faster and cheaper to connect a big load there than in the rest of the country. That brought a flood of requests. ERCOT's large load queue, the list of big users asking to connect, went past two hundred gigawatts last year, with data centers the majority, and some recent reports put it near five hundred. For scale, the whole Texas grid peaks at around eighty-five gigawatts.
+
+MAYA: So most of that is never getting built.
+
+DEV: Most of it is speculative, and the state knows it. In twenty twenty-five Texas passed a law called Senate Bill six. It applies to any new load of seventy-five megawatts or more, which includes our building. The developer has to pay a study fee of at least a hundred thousand dollars, disclose whether it's filed for the same load somewhere else in Texas, help pay for the interconnection, and accept that in a grid emergency ERCOT can cut the data center off before it cuts homes. The utility commission put out draft rules to implement it this year.
+
+MAYA: How does that show up in our deal?
+
+DEV: In three places. First, in the diligence. The lender wants a signed interconnection agreement with a firm energization date, not a letter that says the utility is studying it. Second, in the lease. The hyperscaler will have a delivery date, and if the power isn't there, they get rent credits and eventually the right to walk away. Third, in the backup systems. If ERCOT can curtail you, your generators have to be able to carry the load, and the tenant will want proof.
+
+MAYA: Give me the flagship Texas example.
+
+DEV: Abilene, out in West Texas. That's the Stargate campus that Crusoe is building, originally for OpenAI and Oracle. Crusoe added a nine-hundred-megawatt building for Microsoft this year, which takes the campus plan to about two point one gigawatts. That's thirty-five of our buildings on one site. And closer to our fictional one, DataBank closed a two billion dollar construction loan in April for three pre-leased buildings in Red Oak, right in Ellis County.
+
+MAYA: What about here in the Northeast? New Jersey has data centers too.
+
+DEV: It does, and it's a completely different story. New Jersey has about a hundred data centers, mostly older enterprise and financial buildings in places like Secaucus, Piscataway and Totowa, the ones that sit near the trading firms and the exchanges. But it's part of PJM, the grid that runs from New Jersey out to Illinois, and PJM is in a power crunch. Its last capacity auctions cleared at the price cap. The most recent one cost about sixteen point four billion dollars and still fell about sixty-six hundred megawatts short of its reliability target. The independent market monitor estimates data centers drove about thirty-eight percent of that cost.
+
+MAYA: And residents see that on their electric bill.
+
+DEV: They do, which makes power for data centers a political issue in New Jersey. That's why the biggest New Jersey development right now, a three-hundred-and-twenty-eight-megawatt campus in Vineland, down in South Jersey, built by a developer called DataOne for Nebius, with Microsoft as the end user, is planning to make most of its own power on site with Bloom Energy fuel cells. Only about five megawatts would come from the local utility. When a data center has to build its own power plant, you know the grid is the constraint.
+
+MAYA: And New York?
+
+DEV: New York City has some important carrier hotels, buildings like sixty Hudson Street and thirty-two Avenue of the Americas, where the fiber networks meet. They're valuable, but they're old, small in megawatts, and very hard to expand. The big growth is happening where land and power are cheap. So for a New York or New Jersey lender, data center exposure today mostly means lending on assets in Virginia, Texas, Georgia, Ohio or Arizona.
+
+MAYA: Before we leave power. How does a lender actually check it?
+
+DEV: I'd ask for four documents. The signed interconnection agreement with the utility. The utility's schedule for building the substation and lines, with any penalty clauses. An independent engineer's report on the electrical design and the backup generation. And the lease section on delivery dates and remedies. If any of those is missing, I'm not lending on a data center. I'm lending on a hope.
+
+[MUSIC]
+
+# SEGMENT 3 — THE CONSTRUCTION LOAN
+MAYA: Let's finance it. The building costs seven hundred and eighty million. Who lends?
+
+DEV: For a pre-leased hyperscale building, mostly banks, often in a club of several lenders, and more and more private credit funds. These are the biggest construction loans in real estate. DataBank's was two billion for three buildings. EdgeCore got one and a half billion for two buildings in Virginia this year. And the developers are also borrowing at the company level. In November, Rowan, which Blackstone backs, added about one and a half billion of company financing, and Core Scientific signed a one point one billion dollar bridge loan priced at sofer plus three hundred and fifty basis points.
+
+MAYA: Size our loan.
+
+DEV: Construction loans are sized on cost, so loan to cost. For a building pre-leased to an investment-grade tenant, sixty to eighty percent loan to cost is the range people quote. We'll be moderate and say sixty-five percent. Sixty-five percent of seven hundred and eighty million is five hundred and seven million dollars of loan. The developer and its equity partners put in the other two hundred and seventy-three million.
+
+MAYA: And the interest rate?
+
+DEV: Floating. Sofer plus a spread. The Fed raised rates again this past week, a quarter point, to a range of four to four and a quarter percent, so sofer is about four percent. Add a spread of two and three quarter points and the loan costs about six and three quarters percent.
+
+MAYA: Wait, the Fed raised rates?
+
+DEV: It did, its second increase this year, and it signaled more next year because inflation has been sticky. For a construction loan that's floating, that matters. Every quarter point on five hundred million dollars is about one and a quarter million dollars a year of extra interest. That's why lenders require the borrower to buy an interest rate cap, and why the budget has an interest reserve.
+
+MAYA: Explain the interest reserve.
+
+DEV: During construction, the building has no income, so there's nothing to pay interest from. So the budget sets aside money to pay it. The loan funds in draws as the work gets done, so the average amount outstanding over a two-year build is a bit more than half the loan. If you assume about fifty-five percent drawn on average, at six and three quarters percent, over two years, the interest is about thirty-eight million dollars. That sits inside our seventy million of soft costs.
+
+MAYA: The lender has five hundred million dollars out and no building yet. What protects them?
+
+DEV: Four things. First, the equity goes in first. The lender doesn't fund a dollar until the two hundred and seventy-three million of equity is spent. Second, the lease. An investment-grade hyperscaler is committed to pay ninety-seven million dollars a year once the building is delivered. Third, the completion guarantee. The sponsor guarantees the building gets finished and covers cost overruns. And fourth, the draw process. An independent construction consultant checks each request before money goes out.
+
+MAYA: What's the risk that keeps you up at night on this loan?
+
+DEV: Delay. Let me put a number on it. Say the utility is six months late energizing the substation. That's not unusual right now. Six months of interest on the full five hundred and seven million at six and three quarters percent is about seventeen million dollars. And six months of lost rent is about forty-eight and a half million dollars. So a six-month delay costs the deal about sixty-five million dollars, before any penalties in the lease.
+
+MAYA: That's almost a quarter of the equity.
+
+DEV: About a quarter of the equity, from a delay that might not even be the developer's fault. And that's the moderate version. The worse version is the lease's outside date. Hyperscale leases often say that if the building isn't delivered by a certain date, the tenant can terminate. Now the lender has a half-finished, very specialized building and no tenant. That's the scenario credit committees spend time on.
+
+MAYA: And the equipment itself? I hear about transformers taking years.
+
+DEV: Equipment with long delivery times is its own risk. Large transformers, switchgear and generators can have delivery times of a year or two. Good developers order them early, sometimes before they've even signed the lease, and that equipment shows up in the budget as a deposit. The lender wants to see purchase orders and delivery dates, and the construction consultant tracks them every month.
+
+MAYA: Now the fun part. The building's done, the tenant moves in, rent starts. What's it worth?
+
+DEV: We need a cap rate, and we have two good data points from the last few months. In June, Digital Realty bought interests in three fully leased Northern Virginia buildings from Blackstone at a cap rate above six and a half percent. Those buildings are leased to investment-grade hyperscalers on fifteen-year leases with three point six percent annual increases. And in November, Blackstone's new data center reet agreed to buy seventy-five percent of thirteen Amazon powered shells, six hundred and forty-seven megawatts in Indiana and Mississippi, for about five billion dollars, at a seven percent cap rate. Amazon leases them back on twelve-year triple net leases.
+
+MAYA: So our turnkey Dallas building with a fifteen-year lease falls in between.
+
+DEV: I'd put it at six and three quarters. Seventy-nine point two million of N O I divided by six point seven five percent is about one point one seven billion dollars. That's about nineteen and a half million dollars per megawatt.
+
+MAYA: And it cost seven hundred and eighty million.
+
+DEV: So the developer created about three hundred and ninety-three million dollars of value on two hundred and seventy-three million of equity. That's the spread between a ten percent yield on cost and a six and three quarters percent cap rate, about three hundred and forty basis points. That's why every private equity firm in the country wants to develop data centers.
+
+MAYA: How sensitive is that to the cap rate?
+
+DEV: At six and a half percent, the value is about one point two two billion. At seven percent, about one point one three billion. So each quarter point is worth roughly forty to forty-five million dollars. And here's a check on the market. The ten-year Treasury finished Friday at about four point eight eight percent. A six and three quarters cap rate is about a hundred and eighty-seven basis points above it. That's positive leverage territory, unlike the warehouse last week, because data centers are priced at higher yields.
+
+MAYA: Why higher? These are the hottest assets in real estate.
+
+DEV: Because the buyer pool is thinner than you'd think, and the residual risk is real. CBRE has found that only a small share of investors target stabilized data centers, maybe seven percent. Most capital wants to develop, not own. And everyone is asking the same question we'll ask in segment four. What is this building worth in fifteen years?
+
+[MUSIC]
+
+# SEGMENT 4 — THE TAKEOUT AND THE STRESS TEST
+MAYA: The construction loan is floating and short. What happens now that the building is leased and paying?
+
+DEV: The developer refinances. It pays off the construction loan with long-term debt, and the deepest market for that right now is securitization. There are two flavors. Data center C M B S, which is usually a single-asset deal, one big loan on one building or campus. And data center A B S, which is a master trust, a pool of buildings and leases from one operator that issues bonds again and again. Barclays estimates there's about sixty-one billion dollars of data center A B S and C M B S outstanding, up from about four billion in twenty twenty. J P Morgan thinks issuance could run thirty to forty billion a year.
+
+MAYA: Give me a real recent deal.
+
+DEV: There's a good one from the first of December. K B R A rated a four-hundred-million-dollar C M B S loan on a fifty-four megawatt data center in Gainesville, Virginia, in the Northern Virginia market. It's leased entirely to one hyperscale tenant for fourteen and a half more years, until twenty forty-one. Floating rate, a two-year loan with three one-year extensions. And two numbers jumped out. K B R A's own net cash flow was about fourteen point six percent lower than the issuer's. And its value was about seventeen percent below the appraisal, giving a loan to value of sixty-one percent.
+
+MAYA: Why would the rating agency cut the cash flow that much on a building that's fully leased?
+
+DEV: Because a rating agency is underwriting the bond for the life of the deal and beyond the lease, not for the happy case. They'll mark rent toward what they think a new tenant would pay, add a vacancy factor even though it's full, and take reserves for the equipment. It's the same idea as the three N O Is from last week. The broker's number, the owner's number, and the lender's number.
+
+MAYA: Let's do it for our building.
+
+DEV: Start with the ninety-seven point two million of rent. Take a five percent vacancy and credit loss factor, even though it's leased, which leaves about ninety-two point three million. Subtract the eighteen million of operating costs and a one and a half million dollar reserve for replacing equipment. The lender's net cash flow is about seventy-two point eight million. That's about eight percent below the owner's seventy-nine point two.
+
+MAYA: And the loan size?
+
+DEV: For a big single-asset loan, the lender wants about a ten percent debt yield. Seventy-two point eight million divided by ten percent gives us about seven hundred and twenty-five million dollars of loan. On a value of one point one seven billion, that's about a sixty-two percent loan to value, right where that Gainesville deal priced. Fixed at six and a half percent, interest only, the interest is about forty-seven point one million a year, and the debt service coverage ratio is about one point five five times.
+
+MAYA: And the developer gets paid.
+
+DEV: Here's the magic trick. The new seven-hundred-and-twenty-five-million-dollar loan pays off the five-hundred-and-seven-million-dollar construction loan. After about two percent in financing costs, roughly two hundred and three and a half million dollars comes back to the equity. They put in two hundred and seventy-three million. So they've already got about three quarters of their money back, they still own a building with about four hundred and forty-eight million dollars of equity value in it, and the building pays them about thirty-two million a year after interest.
+
+MAYA: That's an incredible deal. Now tell me what can go wrong, because that's what you do.
+
+DEV: Let's look at the calendar. The lease is fifteen years. The loan is ten years. At the loan's maturity, the tenant has five years left. A lender refinancing that loan in year ten is lending on a building with a short lease, and the question becomes, what happens when the hyperscaler leaves.
+
+MAYA: Would they leave? They spent a fortune putting servers in there.
+
+DEV: That's the bull case, and it's real. K B R A's analysts say the questions they focus on are how likely the tenant is to renew, how critical the building is inside the tenant's network, and how much the tenant has invested in the building itself. A hyperscaler with a billion dollars of servers and fiber in a building rarely walks away. But three things can change that. Technology, terms and tenant.
+
+MAYA: Take them one by one.
+
+DEV: Technology first. A few years ago, a rack of servers drew maybe ten kilowatts. Racks built for A I chips can draw a hundred kilowatts or more and need liquid cooling, pipes of coolant running to the chips. A building designed in twenty twenty-six for today's chips might not suit the chips of twenty-forty without an expensive refit. That's the obsolescence risk. Remember, two thirds of our cost was equipment.
+
+MAYA: Terms.
+
+DEV: K B R A wrote earlier this year that some hyperscale leases are getting more flexible for the tenant, with expanded rights to terminate, shrink their space or assign the lease. The most famous example is Meta's Hyperion campus in Louisiana. Meta set up a joint venture with funds managed by Blue Owl, which owns eighty percent, to build a campus costing about twenty-seven billion dollars. Meta's leases there have an initial term of just four years, with options to extend. In exchange, Meta gave the venture a residual value guarantee for the first sixteen years. If Meta leaves, it pays a capped amount tied to the value of the campus at that point.
+
+MAYA: So the bondholders are really relying on Meta's guarantee, not on the lease.
+
+DEV: Exactly. The lease is short, the guarantee is long. A credit analyst has to study the guarantee as carefully as the lease. When it pays, how much, and what conditions have to be met.
+
+MAYA: And tenant.
+
+DEV: Tenant concentration. Our building has one tenant. If that tenant is Microsoft or Amazon, the credit risk during the lease is tiny. But if it's one of the A I neoclouds, a younger company with a lot of debt and customers of its own that could disappear, then you're really underwriting that company's business. That's why ratings agencies separate investment-grade hyperscalers from everyone else so sharply.
+
+MAYA: Okay. Run the stress test. The tenant leaves at the end of the lease.
+
+DEV: Fifteen years from now, the hyperscaler doesn't renew. The building sits empty for about eighteen months while we find new tenants. We spend three million dollars a megawatt, a hundred and eighty million total, to modernize the electrical and cooling for the next generation of tenants. We re-lease at a hundred and fifteen dollars a kilowatt, below today's rent, because it's a second-generation building. By then the operating costs have grown with inflation to about twenty-eight million a year. So the new N O I is about fifty-four point eight million.
+
+MAYA: And the value?
+
+DEV: A second-generation building with multiple newer tenants deserves a higher cap rate. Say eight percent. Fifty-four point eight million divided by eight percent is about six hundred and eighty-four million. Then subtract the hundred and eighty million refit, and about forty-two million of operating costs while it sat empty. The building is worth about four hundred and sixty-two million dollars in the dark scenario.
+
+MAYA: And the loan was seven hundred and twenty-five million.
+
+DEV: If the loan were still seven hundred and twenty-five million, interest only, the lender would lose about two hundred and sixty million dollars, more than a third of the loan. And here's a cross-check I like. Four hundred and sixty-two million is about seven point seven million dollars a megawatt. That's almost exactly what Blackstone paid per megawatt for those Amazon powered shells. So the dark scenario value is roughly a building that has lost its equipment value and kept its shell, its land and its power.
+
+MAYA: That's the point, isn't it. The power connection is the thing that survives.
+
+DEV: That's the point. When this building goes dark, the most valuable thing left is the right to pull seventy-eight megawatts from the grid in a place where the queue is years long. Lenders are increasingly underwriting the dark value as land plus power, not as a building.
+
+MAYA: So how does the lender protect itself?
+
+DEV: Structure. There are two classic answers. The first is amortization. If the seven-hundred-and-twenty-five-million-dollar loan amortizes on a twenty-five-year schedule at six and a half percent, the annual debt service goes up from about forty-seven million to about fifty-eight point seven million. Coverage drops to about one point two four times. But by year ten the balance is down to about five hundred and sixty-two million, and if that schedule kept running to the end of the lease, it would be about four hundred and thirty-one million, below our dark value.
+
+MAYA: And the second answer?
+
+DEV: The one the data center A B S market uses, an anticipated repayment date. The bonds are expected to be refinanced at, say, year ten. If they aren't, every dollar of cash flow after interest gets swept to pay down principal. In our building that means from year eleven to year fifteen, as the rent keeps growing, about fifty-nine million in the first year of the sweep, rising to about ninety-one million in the last, all goes to the bondholders. By the end of the lease, the balance falls from seven hundred and twenty-five million to about three hundred and fifty-two million. That's more than a hundred million below the dark value.
+
+MAYA: So the lender is using the last five years of the lease to get out.
+
+DEV: Exactly. The tenant's rent pays off the risk before the tenant can leave. When you study a data center securitization, look for three things. The lease term against the loan term. Any termination or contraction rights. And what happens to the cash as the lease end gets near.
+
+MAYA: Before we wrap, there's a question I think an interviewer would ask. Is this a bubble?
+
+DEV: The honest answer is that the real estate risk and the technology risk are different. The hyperscalers are expected to spend hundreds of billions a year on A I infrastructure, and Morgan Stanley has a forecast of nearly three trillion dollars of global data center spending through twenty twenty-eight. Hyperscaler bond issuance has gone up many times over in two years. Some of that demand may turn out to be too optimistic. But a lender that's underwritten an investment-grade lease, a real power connection, and a structure that pays down the loan before the lease ends can survive a lot of disappointment. The lender that's lent on a speculative building, to a weak tenant, with a lease shorter than the loan, cannot.
+
+MAYA: That's the special servicer talking.
+
+DEV: Always. I've seen what happens when the assumption is that tenants never leave.
+
+[MUSIC]
+
+# WRAP — FIVE THINGS TO REMEMBER
+MAYA: Let's wrap up. Five things to remember about data centers.
+
+DEV: Number one. The unit is the megawatt, not the square foot. Rent is quoted per kilowatt per month, about a hundred and sixty to a hundred and eighty-five dollars for big deals in Northern Virginia. Our sixty megawatt Dallas building at a hundred and thirty-five dollars earns ninety-seven million dollars of rent a year, and the tenant's power bill is another thirty-one million on top.
+
+MAYA: Number two.
+
+DEV: Power is the gating item. Vacancy is about one point four percent nationally and a quarter of one percent in Northern Virginia, and more than eighty percent of what's under construction is pre-leased. The constraint is the grid. In Texas, Senate Bill six makes big loads pay their way and accept curtailment. In New Jersey, PJM's capacity auctions are clearing at the cap, and new campuses like Vineland are planning to make their own power.
+
+MAYA: Number three.
+
+DEV: The money is made in development. Our building costs thirteen million dollars a megawatt and yields just over ten percent on cost, then is worth about one point one seven billion at a six and three quarters cap rate. That's about three hundred and ninety million dollars of value created. The biggest risk during construction is delay. Six months late costs about sixty-five million dollars in interest and lost rent.
+
+MAYA: Number four.
+
+DEV: Lenders haircut even a fully leased building. K B R A cut the issuer's cash flow by almost fifteen percent on a December deal in Virginia. On ours, a ten percent debt yield sized the takeout loan at seven hundred and twenty-five million, about sixty-two percent loan to value and one point five five times coverage, which handed the developer back about three quarters of its equity.
+
+MAYA: And number five.
+
+DEV: Underwrite the day the tenant leaves. On our building the dark value was about four hundred and sixty-two million, roughly seven point seven million dollars a megawatt, about what the market pays for a powered shell. An interest-only loan of seven hundred and twenty-five million would lose more than a third. Amortization or a cash sweep before the lease ends brings the loan below that number. Compare the lease term against the loan term, the termination rights, and any residual value guarantee.
+
+MAYA: Now the interview line. Someone asks, how would you think about lending on a data center?
+
+DEV: Say this: "I start with power, because the interconnection agreement and the delivery date are what make the lease real. Then I underwrite the tenant, since an investment-grade hyperscaler on a fifteen-year lease is a very different credit from a neocloud. I size the loan on a debt yield using haircut cash flow, not the contract rent, and then I run a dark scenario where the tenant leaves at lease expiry and the building is worth roughly its land, shell and power. I want the structure, through amortization or a cash sweep, to bring the loan below that value before the lease runs out."
+
+MAYA: That's the answer. Power, tenant, debt yield, dark value, structure.
+
+[MUSIC]
+
+# TEASE
+MAYA: Next week, we come home to New York. Office distress and conversions. Manhattan office delinquency in C M B S is still above eleven percent, and the city is betting on turning empty office towers into apartments, with a new tax break to help.
+
+DEV: We'll take one Midtown office building through a foreclosure, a special servicer's decision to sell, and a conversion to housing, and we'll find out who loses money at each step, and who finally makes it back.
+
+MAYA: Thanks for listening to The CRE Grind. See you next week.
