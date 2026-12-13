@@ -374,8 +374,8 @@
       "type": "Asset Types",
       "date": "2026-12-13",
       "audio_file": "cre-grind-e06.mp3",
-      "duration_sec": 0,
-      "size_bytes": 0,
+      "duration_sec": 2365,
+      "size_bytes": 18921453,
       "interview_line": "I start with power, because the interconnection agreement and the delivery date are what make the lease real. Then I underwrite the tenant, since an investment-grade hyperscaler on a fifteen-year lease is a very different credit from a neocloud. I size the loan on a debt yield using haircut cash flow, not the contract rent, and then I run a dark scenario where the tenant leaves at lease expiry and the building is worth roughly its land, shell and power. I want the structure, through amortization or a cash sweep, to bring the loan below that value before the lease runs out.",
       "panel": {
         "title": "Worked example · 60 MW turnkey data center, Ellis County, TX (fictional), one hyperscale tenant",
