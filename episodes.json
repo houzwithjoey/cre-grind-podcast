@@ -10,7 +10,7 @@
     "custom_domain": "podcast.houzrealestate.com"
   },
   "ticker": {
-    "as_of": "2026-12-13",
+    "as_of": "2026-12-20",
     "items": [
       {
         "label": "FED FUNDS",
@@ -19,8 +19,8 @@
       },
       {
         "label": "10-YR UST",
-        "value": "4.88%",
-        "tone": "neutral"
+        "value": "4.98%",
+        "tone": "bad"
       },
       {
         "label": "CMBS DQ (NOV)",
@@ -33,25 +33,18 @@
         "tone": "good"
       },
       {
-        "label": "DATA CENTER VACANCY (H1)",
-        "value": "1.4% · NoVA 0.24%",
+        "label": "OFFICE SPECIAL SERVICING (NOV)",
+        "value": "16.47% ▼13bp",
         "tone": "neutral"
       },
       {
-        "label": "NOVA DC RENT (10MW+)",
-        "value": "$160–185/kW/mo",
-        "tone": "neutral"
+        "label": "MANHATTAN OFFICE AVAILABILITY (NOV)",
+        "value": "13.7% ▼270bp YoY",
+        "tone": "good"
       }
     ]
   },
   "upcoming": [
-    {
-      "number": 7,
-      "date": "2026-12-20",
-      "type": "Market Watch",
-      "title": "Office Distress & Conversions: The New York Playbook",
-      "season": 1
-    },
     {
       "number": 8,
       "date": "2026-12-27",
@@ -64,6 +57,13 @@
       "date": "2027-01-03",
       "type": "Asset Types",
       "title": "Multifamily: Agency Lending, Rent Regulation in NY/NJ, Texas Supply",
+      "season": 1
+    },
+    {
+      "number": 10,
+      "date": "2027-01-10",
+      "type": "Capital Markets",
+      "title": "Ground Leases, 1031 Exchanges and Tax Structuring",
       "season": 1
     }
   ],
@@ -426,6 +426,71 @@
         [
           "7.0%",
           "Initial cap rate on Blackstone's ~$5B deal for 13 Amazon powered shells (647 MW), about $7.7M per MW (Nov 2026)"
+        ]
+      ],
+      "season": 1
+    },
+    {
+      "number": 7,
+      "slug": "e07-office-distress-conversions",
+      "title": "Office Distress & Conversions: The New York Playbook",
+      "headline": "From Default to Apartments",
+      "summary": "Manhattan availability is falling, yet office CMBS delinquency is still near 12%. We take one fictional 1964 Garment District tower from a 2019 SASB loan through maturity default, an appraisal reduction that shifts control, the special servicer's hold-or-sell decision and a 64% loss that reaches the AAA class, then into an office-to-residential conversion where the 467-m tax break sets the price. With current figures from Trepp, CBRE, 521 Fifth Avenue, 750 Lexington and 222 Broadway.",
+      "type": "Market Watch",
+      "date": "2026-12-20",
+      "audio_file": "cre-grind-e07.mp3",
+      "duration_sec": 2558,
+      "size_bytes": 20460333,
+      "interview_line": "I'd start with what the building is worth to its best buyer today, which for an older Midtown building with good windows is often a conversion developer, not an office investor. I'd compare that cash price with the present value of holding and re-leasing, including the leasing capital and the downside case, because the trust has to fund every dollar of that. Then I'd run the waterfall, advances first, and look at the appraisal reduction to see which bondholders really control the decision. In New York the conversion bid is set by the four sixty-seven M tax break, so I'd underwrite the developer's residual land value to know where the floor is.",
+      "panel": {
+        "title": "Worked example · The Hadley Building (fictional), 450,000 SF 1964 office tower, Garment District, Manhattan",
+        "rows": [
+          [
+            "2019: bought at $900/SF, SASB loan 60% LTV",
+            "$405M · $243M loan · $20.1M NOI"
+          ],
+          [
+            "2026: 60% leased, floating at ~6.75%",
+            "$6.5M NOI · 2.7% DY · 0.40x DSCR"
+          ],
+          [
+            "Appraisal $150M → appraisal reduction",
+            "~$130.4M (all classes below AAA on paper)"
+          ],
+          [
+            "Hold and re-lease: ~$70M capital, PV at 11%",
+            "~$110M up · ~$64M down · ~$87M expected"
+          ],
+          [
+            "Sell to converter at $233/SF",
+            "$105M → ~$87.9M to bonds"
+          ],
+          [
+            "Loss severity / AAA loss",
+            "64% · AAA −27%"
+          ],
+          [
+            "Conversion: 500 units (25% affordable), $315M all-in",
+            "$19.1M NOI · 6.06% YoC · ~$382M at 5%"
+          ],
+          [
+            "Residual land value at 6%: with vs. without 467-m",
+            "~$108M vs. ~$46M"
+          ]
+        ]
+      },
+      "stats": [
+        [
+          "11.87%",
+          "Office CMBS delinquency rate in November 2026, down 46 bp from October; office special servicing rate 16.47% (Trepp)"
+        ],
+        [
+          "13.7%",
+          "Manhattan office availability in November 2026, down 270 bp year over year (CBRE)"
+        ],
+        [
+          "$1,000",
+          "Winning credit bid by the lender at the January 2026 foreclosure auction of 750 Lexington Avenue, a 31-story Midtown tower"
         ]
       ],
       "season": 1

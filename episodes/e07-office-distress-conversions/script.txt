@@ -1,0 +1,324 @@
+# EPISODE 7 — Office Distress & Conversions: The New York Playbook
+# COLD OPEN
+MAYA: Here's a price that sounds like a typo. Earlier this year, a bank took ownership of a thirty-one story office tower on Lexington Avenue in Midtown Manhattan at a foreclosure auction. The winning bid was one thousand dollars. Not one thousand dollars a square foot. One thousand dollars, total.
+
+DEV: That was the lender bidding its own debt, which is a technical move we'll explain. But the real number underneath it is just as striking. The average price of a Manhattan office sale, per square foot, fell from about a thousand and thirty-seven dollars in twenty nineteen to about five hundred and sixty-seven dollars last year, according to Cushman and Wakefield. And for the older, plainer buildings, the ones nobody wants to lease, the prices people are actually paying are closer to two hundred dollars a foot.
+
+MAYA: And the buyers paying two hundred dollars a foot mostly don't want offices at all.
+
+DEV: They want apartments. That's the New York playbook today. A building fails as an office, the lender takes the loss, and someone buys it cheap and turns it into housing. Today we follow one building through every step, and we count who loses money and who finally makes it back.
+
+[MUSIC]
+
+# INTRO
+MAYA: Welcome to The CRE Grind, the show where we take one commercial real estate topic per episode and go deep enough that you could talk about it in an interview. I'm Maya.
+
+DEV: And I'm Dev. I've made commercial real estate loans, and I've spent years as a special servicer working out the ones that went bad. Office has been most of that second job for the last three years, so this one is personal.
+
+MAYA: If you've been with us since episode three, you already know the basics of special servicing. Today we take those tools and point them at the hardest problem in New York real estate. Here's the plan. Segment one, the state of the Manhattan office market, which is really two markets. Segment two, how one fictional Midtown building went from a healthy loan to a default. Segment three, the special servicer's decision, hold it or sell it, and who takes the loss. And segment four, the conversion to apartments, the tax break that makes it work, and the new owner's math.
+
+DEV: One building, start to finish. I'll give you the numbers as we go, and every one of them is in a realistic range for today.
+
+# SEGMENT 1 — TWO OFFICE MARKETS
+MAYA: Let's start with the headline numbers, because I think they confuse people. Is Manhattan office getting better or worse?
+
+DEV: Both, and that's the whole point. Start with the good news. CBRE says Manhattan's office availability rate was thirteen point seven percent in November. That's down two point seven percentage points from a year ago. Midtown on its own got down to about twelve percent in September, the lowest since early twenty twenty. Avison Young counts about thirty million square feet of leasing through the third quarter, right in line with last year, which was a strong year. And trophy towers, the new buildings around Grand Central and Hudson Yards and along Park Avenue, are nearly full, with rents well above a hundred and fifty dollars a foot.
+
+MAYA: So that's the recovery story. Where's the distress?
+
+DEV: In the debt. Trepp tracks the share of office loans in C M B S that are at least thirty days late. In November it was eleven point eight seven percent nationally. That's down almost half a point from October, mostly because a few big loans got cured, but it's been sitting around twelve percent for most of this year. For context, the worst office number after the financial crisis was a bit over ten. And the share of office loans with a special servicer is even higher, sixteen and a half percent. In November, about sixty percent of the dollars newly sent to special servicing were office loans.
+
+MAYA: How can availability be falling while delinquency stays near an all-time high?
+
+DEV: Because tenants are moving up, not out. A law firm leaving a nineteen sixties building on a side street isn't leaving New York. It's moving into a new tower with better light, better air, a gym, a terrace. The leasing numbers count that law firm signing a new lease. The building it left behind gets emptier. So you have a two-tier market. The top tier is tight and getting tighter. The bottom tier, the older Class B and Class C buildings, is where the vacancy piles up, and that's where the loans go bad.
+
+MAYA: And the bottom tier is big.
+
+DEV: Very big. Manhattan has hundreds of millions of square feet of office space, and a large share of it was built before nineteen ninety. Much of that stock is fine. But a lot of it has small floor plates, low ceilings, old elevators and old mechanical systems. To compete for tenants today, an owner has to spend heavily on upgrades, and the rents those buildings can get don't justify the spending. That's the trap.
+
+MAYA: Give me a real example of a loan in that trap.
+
+DEV: Five twenty-one Fifth Avenue, a thirty-nine story tower near Bryant Park. The owner bought it in twenty nineteen for three hundred and eighty-one million dollars, with a two hundred and forty-two million dollar floating-rate loan that went into a single-borrower C M B S deal. Occupancy went from about ninety percent in twenty twenty to sixty-seven percent at the end of last year. The borrower defaulted in twenty twenty-four. An appraisal this June valued the building at two hundred and seventy million, about five hundred and forty-five dollars a foot. It went on the market at two hundred and sixty-five million, a buyer dropped out during due diligence, and in October the lender asked for a fourth extension of the foreclosure sale.
+
+MAYA: So the appraised value is barely above the loan, and they still can't sell it.
+
+DEV: That's the market telling you the appraisal is optimistic. Which brings me back to the cold open. The Lexington Avenue tower, seven fifty Lexington, had a loan in special servicing since twenty twenty-three. At the foreclosure auction in January, U S Bank, as trustee for the bondholders, won with a bid of one thousand dollars.
+
+MAYA: Explain the thousand dollars. Why would anyone bid that low?
+
+DEV: It's called a credit bid. The lender is owed hundreds of millions. At a foreclosure auction, the lender can bid using the debt it's owed instead of cash. If no outside bidder shows up willing to pay more, the lender can open with a nominal number and take the building. A thousand dollars doesn't mean the building is worth a thousand dollars. It means no third party was willing to bid more than the lender, so the lender ends up owning it, and now it has to figure out what to do with it.
+
+MAYA: Which is where the special servicer earns its fee.
+
+DEV: Exactly. So let's build our building.
+
+MAYA: Okay. Give me the building.
+
+DEV: Our fictional building is the Hadley Building, a thirty-story office tower on West Thirty-Eighth Street, between Seventh and Eighth Avenues, in the Garment District. It was built in nineteen sixty-four. Four hundred and fifty thousand square feet. Floor plates of about fifteen thousand feet, with windows on three sides. Nothing fancy. For decades it was full of apparel companies, small tech firms, nonprofits, and a few law and accounting firms.
+
+MAYA: And it's in Midtown South, which matters for later.
+
+DEV: It matters a lot for later. Hold that thought.
+
+[MUSIC]
+
+# SEGMENT 2 — HOW A GOOD LOAN GOES BAD
+MAYA: Take me back to the beginning. When did the Hadley Building get its loan?
+
+DEV: Twenty nineteen, the top of the market. A private owner bought the building for four hundred and five million dollars. That's nine hundred dollars a square foot, which for an older Midtown building was a full price but not a crazy one at the time. The building was ninety-two percent leased, at an average gross rent of about seventy-eight dollars a foot.
+
+MAYA: Gross rent meaning the tenant's rent includes the building's operating costs.
+
+DEV: Right. In Manhattan, office rents are usually quoted on a gross basis, and the landlord pays the operating expenses and the real estate taxes, with the tenant paying increases above a base year. So let's do the income. Four hundred and fifty thousand feet, times ninety-two percent leased, times seventy-eight dollars, is about thirty-two point three million dollars of rent. Operating costs, including real estate taxes, ran about twenty-seven dollars a foot across the whole building, so about twelve point one five million. That leaves an N O I of about twenty point one million dollars.
+
+MAYA: And twenty point one million on a price of four hundred and five million is just under a five percent cap rate.
+
+DEV: Just under five. That was normal for Manhattan office in twenty nineteen. Now the loan. The buyer got a two hundred and forty-three million dollar first mortgage. That's sixty percent loan to value. The debt yield, N O I over the loan, was about eight point three percent. The loan was floating rate, about two and a quarter points over the benchmark, with an initial two-year term and three one-year extension options. So if everything went to plan, the last possible maturity date was twenty twenty-four.
+
+MAYA: And the equity?
+
+DEV: One hundred and sixty-two million dollars. The buyer and its investors.
+
+MAYA: Where did the loan go after it closed?
+
+DEV: Into a single-asset, single-borrower C M B S deal. The industry calls those sass-bee deals. One loan, one building, sliced into bonds. Let me give you the slices, because we'll need them later. The senior class, rated triple A, was a hundred and twenty million dollars. Then a double A class of thirty million, a single A class of twenty-five million, a triple B class of twenty-eight million, a double B class of twenty-five million, and at the bottom, fifteen million dollars of unrated risk retention bonds.
+
+MAYA: Risk retention meaning the issuer has to keep some skin in the game.
+
+DEV: Right. Since Dodd-Frank, someone has to keep about five percent of the risk of a C M B S deal. In a deal like this, that bottom slice is often held by a firm that specializes in buying the riskiest bonds, and that holder usually controls the decisions on the loan if it goes bad. It's the controlling class.
+
+MAYA: The triple A class is a hundred and twenty million against a building worth four hundred and five. What does that mean in loan to value terms?
+
+DEV: The triple A bonds were only exposed to the first thirty percent or so of the building's value. The building would have to lose about seventy percent of its twenty nineteen value before the triple A bondholders lost a dollar. In twenty nineteen, nobody thought that was possible.
+
+MAYA: I can see where this is going.
+
+DEV: Let's go there. Twenty twenty, the pandemic. Tenants stop coming in. Leases keep paying for a while, because leases are long. But as they come up for renewal, tenants shrink or leave. Our apparel tenants consolidate. A tech tenant goes fully remote. A law firm moves to a new tower on Park Avenue. By twenty twenty-two, the building is in the low seventies, percent leased. And then rates go up.
+
+MAYA: And the loan floats.
+
+DEV: The loan floats. The benchmark went from near zero to over five percent. The borrower had an interest rate cap, which lenders require on floating loans, but caps are usually bought for a short term, and every time the loan extends, the borrower has to buy a new one. By twenty twenty-three a new cap costs millions of dollars. And the last extension had conditions, typically a minimum debt yield. The building didn't meet it.
+
+MAYA: So in twenty twenty-four, the loan comes due.
+
+DEV: It comes due, and nobody will refinance it. Not a bank, not a debt fund, not another C M B S deal. The borrower doesn't pay it off. That's a maturity default. The loan transfers to the special servicer.
+
+MAYA: Let's jump to today. Where is the building now?
+
+DEV: Sixty percent leased. The average rent on the remaining leases is about seventy dollars a foot gross, because new deals got signed at lower rents with more free rent. So four hundred and fifty thousand times sixty percent times seventy is eighteen point nine million dollars of rent. Expenses have gone up a bit, to about twenty-seven fifty a foot, so twelve point three eight million. N O I is about six and a half million dollars.
+
+MAYA: From twenty point one to six and a half. That's down about two thirds.
+
+DEV: About two thirds. And here's the part that gets lost. The expenses didn't go down when the tenants left. Real estate taxes, insurance, security, cleaning the lobby, running the elevators, those costs are mostly fixed. So a building that loses a third of its rent can lose two thirds of its N O I. That's operating leverage, and it's why half-empty office buildings fail so fast.
+
+MAYA: What does the loan look like against six and a half million?
+
+DEV: The debt yield is now about two point seven percent. At today's rates, sofer around four percent plus about two and three quarters, call it six and three quarters, the interest on two hundred and forty-three million is about sixteen point four million dollars a year. Debt service coverage is point four times. The building covers forty cents of every dollar of interest. The borrower stopped paying a while ago.
+
+MAYA: Who's been paying the bondholders?
+
+DEV: For a while, the master servicer. When a C M B S borrower misses a payment, the master servicer usually advances the missed principal and interest to the bondholders, and it also pays the property taxes and insurance to protect the collateral. Those are called advances, and the servicer gets them back, with interest, before the bondholders get anything when the loan is finally resolved. That matters for our loss math later.
+
+MAYA: But the advances don't go on forever.
+
+DEV: No. That's where the appraisal comes in. Once a loan is in trouble, the special servicer orders a new appraisal. This June, the Hadley Building appraised at a hundred and fifty million dollars, about three hundred and thirty-three dollars a foot. And that triggers an appraisal reduction.
+
+MAYA: Walk me through the formula.
+
+DEV: The standard formula takes everything owed on the loan, the principal, the unpaid interest, and any advances, and subtracts ninety percent of the appraised value. Here, two hundred and forty-three million of principal, plus about sixteen point four million of unpaid interest, plus about six million of advances for taxes and insurance, is about two hundred and sixty-five point four million. Ninety percent of a hundred and fifty million is a hundred and thirty-five million. The difference, about a hundred and thirty point four million, is the appraisal reduction amount.
+
+MAYA: And what does that number actually do?
+
+DEV: Two things. First, it cuts the interest advances. The servicer now only advances interest on the part of the loan that the appraisal supports, which means the bottom bond classes stop getting paid. Second, and this is the part interviewers love, it changes who's in control. The appraisal reduction is applied to the bond classes from the bottom up, on paper. A hundred and thirty point four million wipes out the risk retention class, the double B, the triple B, the single A, and the double A, which together add up to a hundred and twenty-three million, and it eats into the triple A by another seven point four million.
+
+MAYA: So the controlling class is now out of the money, on paper.
+
+DEV: On paper. And in most deals, when the controlling class is written down below about a quarter of its original balance, it loses its control rights, and control moves up the stack to the next class that still has real value. The people who make the decision are now the people who will actually bear the loss. That's the design.
+
+MAYA: Before we get to the decision, is the appraisal even right?
+
+DEV: That's the honest question. The appraiser valued the building as an office building, assuming it gets leased back up over a few years. As we saw with Five twenty-one Fifth, appraisals in this part of the market have been running ahead of what buyers will pay. Keep a hundred and fifty million in your head, and we'll see what the market says.
+
+[MUSIC]
+
+# SEGMENT 3 — THE SPECIAL SERVICER'S DECISION
+MAYA: Okay. You're the special servicer. You've got a sixty percent leased, nineteen sixty-four office building in the Garment District, a loan of two hundred and forty-three million, and an appraisal of a hundred and fifty. What are your choices?
+
+DEV: Three real ones. One, modify the loan and keep the borrower in place. Two, foreclose, take the building, and run it, which means trying to lease it back up and selling later. Three, sell it now, either by foreclosing and selling the building, or by selling the defaulted loan itself to a buyer who will foreclose.
+
+MAYA: Start with option one. Can you modify it?
+
+DEV: A modification only works if the borrower has the money and the will to keep going. Let's test it. If we sized a new loan today, on a ten percent debt yield, which is roughly where a lender would want to be on a building like this, six and a half million of N O I supports a loan of about sixty-five million dollars. The existing loan is two hundred and forty-three. For an extension to make sense, the borrower would need to put in a large amount of new money, to pay down the loan and to fund the leasing. Our borrower has already lost a hundred and sixty-two million dollars of equity. It's not writing another check. And by now the borrower has largely stopped cooperating.
+
+MAYA: So option one is off the table.
+
+DEV: Off the table. Sometimes a servicer will split the loan into an A note that the building can support and a B note that's a hope note, but that only works when the sponsor puts in real capital. Not here.
+
+MAYA: Option two. Take it back and lease it up.
+
+DEV: This is where it gets interesting, because on paper it can look attractive. Let me build it. The servicer forecloses, which costs about three million dollars in legal fees and time. Then, over the next year, more leases roll and occupancy dips to about fifty-two percent. Over the following three years, the goal is to get the building back to ninety percent leased. That means leasing about two hundred thousand square feet, counting the space that rolls.
+
+MAYA: And leasing space in an older building costs money.
+
+DEV: A lot of money. To sign a ten-year lease in a building like this today, you're giving tenant improvements of maybe a hundred and forty dollars a foot, so the tenant can build out the space, plus leasing commissions of about thirty dollars a foot to the brokers, plus about a year of free rent. And you have to fix the building itself so tenants will even tour it, a new lobby, upgraded elevators, a pre-built suite program. Call that twenty million. All in, the trust would have to find about seventy million dollars over three or four years.
+
+MAYA: And if it works?
+
+DEV: If it works, the building ends up ninety percent leased at seventy dollars, for an N O I of about sixteen million dollars. Sell that at a seven and a quarter percent cap rate in year four, and after selling costs you get about two hundred and sixteen million dollars. Discount all the cash flows back at eleven percent, which is the kind of return a buyer of risky office would demand, and the present value of the upside case is about a hundred and ten million.
+
+MAYA: And if it doesn't work?
+
+DEV: Then the building gets to seventy-five percent leased, not ninety, which honestly is what's happened to a lot of buildings like this one. N O I is about eleven and a quarter million, buyers want an eight percent cap rate, and the present value of that path is about sixty-four million. If you think the two outcomes are equally likely, the expected value of holding is about eighty-seven million dollars.
+
+MAYA: And option three. What does the market pay today?
+
+DEV: The servicer hires a broker and runs a sale. Office buyers mostly pass. But conversion developers show up, because of where the building is and what it looks like, which we'll get to in segment four. The best bid is from a conversion developer, at a hundred and five million dollars. That's about two hundred and thirty-three dollars a foot.
+
+MAYA: Which is a hundred and five today, versus an expected eighty-seven if you hold. So the sale wins.
+
+DEV: The sale wins, and not by a little, once you think about risk. Holding requires seventy million dollars of new money that a C M B S trust doesn't really have. The servicer would have to advance it, and every dollar advanced comes back before the bondholders get anything. Holding also takes four years, and the downside is ugly. The servicer's legal standard is to act in the interest of all the bondholders as a group, and to maximize recovery on a net present value basis. A hundred and five million of cash today, from a buyer who has done this before, is the higher recovery.
+
+MAYA: But I bet someone in the stack wanted to hold.
+
+DEV: Of course. Think about the bottom bondholders. They're wiped out at a hundred and five million. They're also wiped out at eighty-seven million. The only way they get anything back is the upside case, or something even better. So the junior holders always want to hold and hope, because they're playing with someone else's money. That's exactly why control moved up the stack after the appraisal reduction. The senior bondholders, who are the ones actually exposed now, would rather take the cash.
+
+MAYA: Okay. Let's count the losses. The building sells for a hundred and five million. Who gets what?
+
+DEV: Start at the top of the waterfall. Selling costs, the broker and the transfer taxes and legal, about two percent, so two point one million. The special servicer takes a liquidation fee, typically about one percent of the proceeds, so about a million. Then the servicers get back everything they advanced, plus interest on those advances, plus the special servicing fees and the legal costs over two years in default. On this loan, call that fourteen million dollars. That leaves about eighty-seven point eight five million dollars for the bondholders.
+
+MAYA: Against a loan of two hundred and forty-three million.
+
+DEV: So the loss is about a hundred and fifty-five million dollars. The loss severity, the loss as a share of the loan, is about sixty-four percent. Now run it down the stack. The original equity, a hundred and sixty-two million, was gone long ago. The risk retention class, fifteen million, gone. The double B, gone. The triple B, gone. The single A, gone. The double A, thirty million, gone.
+
+MAYA: And the triple A?
+
+DEV: The triple A class was a hundred and twenty million. It gets all eighty-seven point eight five million that's left, and loses about thirty-two million. A loss of about twenty-seven percent, on a bond that was rated triple A.
+
+MAYA: Has that actually happened in real life, or is that a scary example?
+
+DEV: It's happened. In twenty twenty-four, a single-borrower deal backed by an office building at seventeen forty Broadway, in Midtown, took losses that reached the triple A class, the first time that had happened in a deal like that since the financial crisis. The building sold for about a hundred and eighty-five million dollars against a loan of about three hundred and eight million. That was the moment the market stopped assuming that triple A meant safe in single-asset office.
+
+MAYA: Let's do the full scorecard. The building was bought for four hundred and five million in twenty nineteen and sold for a hundred and five million in twenty twenty-six.
+
+DEV: Three hundred million of value gone, about seventy-four percent. The equity lost a hundred and sixty-two million. The bondholders lost about a hundred and fifty-five million. The servicers got their advances and fees back in full, because they sit at the top of the waterfall. That's the real lesson of the waterfall. Position is everything. And one more thing. The building itself didn't change. Same bricks, same windows, same address. What changed is that nobody would rent it as an office at a price that covered the debt.
+
+MAYA: Before we move to the buyer, is the servicer allowed to sell the loan instead of the building?
+
+DEV: Yes, and you see it a lot. Selling the note can be faster, because the buyer takes over the foreclosure. A note sale avoids the trust taking ownership, and it moves the problem to someone with the patience and the plan to deal with it. In our case the price to the trust is about the same either way. For the conversion developer, buying the note means more legal risk but sometimes a better price.
+
+[MUSIC]
+
+# SEGMENT 4 — THE CONVERSION
+MAYA: Now the buyer. Why does a conversion developer pay two hundred and thirty-three dollars a foot for a building the office market won't touch?
+
+DEV: Because the developer isn't buying an office building. They're buying the right to build about five hundred apartments in Midtown Manhattan without having to dig a foundation or build a frame. The structure, the steel and concrete, is already there, and the city has made two big changes that make it work.
+
+MAYA: Change number one.
+
+DEV: The rules about which buildings can convert. For a long time, the zoning rules let buildings convert to housing easily only if they were built before nineteen sixty-one, or before nineteen seventy-seven in a few areas. The city's housing plan, City of Yes, moved that cutoff up to around nineteen ninety across much of the city. And our building is in the Garment District, which until recently was mostly zoned for manufacturing and offices, where housing wasn't allowed at all. Last year the City Council approved the Midtown South rezoning, forty-two blocks around the Garment District and Herald Square, that allows housing there for the first time and is projected to make room for about ninety-five hundred new homes.
+
+MAYA: So the building went from can't be housing to can be housing.
+
+DEV: Right, and that alone changed its value. Change number two is money. It's a tax break called four sixty-seven M, after the section of the state tax law. If you convert an office building into rental housing and you set aside at least twenty-five percent of the apartments as affordable, the building gets a large property tax exemption for decades. In Manhattan below Ninety-Sixth Street, the exemption is ninety percent of the property taxes.
+
+MAYA: What does affordable mean here?
+
+DEV: The rents on those apartments have to be set for households earning, on average, eighty percent of the area median income, with some set lower. In practice, that means rents of roughly two thousand dollars a month on the affordable units, compared with five or six thousand for a new market-rate apartment in Midtown. And there's a deadline element that's important right now. The most generous version, a thirty-five year benefit, required construction to start by June thirtieth of this year. Projects starting now get a shorter benefit period, but it's still a long one, and developers rushed to start before the deadline.
+
+MAYA: Before we do the math, the physical question. Can every office building become apartments?
+
+DEV: No, and this is the part people skip. Apartments need windows. Every bedroom needs a window to the outside, by law. Big modern office buildings have deep floor plates, sometimes a hundred feet or more from the core to the windows. The middle of that floor is too far from a window to be a bedroom. Older buildings like ours, with narrow floor plates and windows on several sides, work much better. Then there's the plumbing. An office building has bathrooms in the core. An apartment building needs a kitchen and a bathroom in every unit, so you're cutting new pipe and drain runs through every floor. You often need new elevators, new mechanical systems, and new windows that open. And sometimes, to get light to the middle of a building, you cut out part of the floors to create a courtyard, which is expensive but can turn a bad floor plate into a good one.
+
+MAYA: So what does it cost?
+
+DEV: The city comptroller's office estimated that conversions cost more than four hundred dollars a square foot, counting both construction and soft costs. For the Hadley Building, we'll use about four hundred and twenty-two dollars a foot, a hundred and ninety million dollars for the conversion. Add about twenty million for financing costs and interest during construction. Plus the hundred and five million to buy the building. Total cost, about three hundred and fifteen million dollars.
+
+MAYA: For how many apartments?
+
+DEV: Five hundred. Seventy-five percent market rate, so three hundred and seventy-five apartments, and twenty-five percent affordable, so a hundred and twenty-five. Total cost works out to about six hundred and thirty thousand dollars per apartment. That's a bargain for new housing in Midtown Manhattan. Building a new tower from the ground up would cost much more per unit, and you'd have to find the land first.
+
+MAYA: Now the income.
+
+DEV: The market-rate apartments, a mix of studios, one-bedrooms and some two-bedrooms, average about five thousand eight hundred dollars a month. Three hundred and seventy-five units, times fifty-eight hundred, times twelve months, is about twenty-six point one million dollars a year. The affordable units average about twenty-one hundred a month, so a hundred and twenty-five times twenty-one hundred times twelve, about three point one five million. Take five percent off for vacancy and collection loss, add about eight hundred thousand dollars of other income, from things like storage and amenity fees, and effective gross income is about twenty-eight point six million dollars.
+
+MAYA: And the expenses.
+
+DEV: Running a Manhattan rental building costs about seventeen thousand dollars per apartment per year before real estate taxes. Staff, utilities, insurance, repairs, management. That's eight and a half million. And the taxes. Without the tax break, a building like this would pay roughly ten million dollars a year. With the ninety percent exemption, about one million.
+
+MAYA: So the N O I is twenty-eight point six minus eight and a half minus one.
+
+DEV: About nineteen point one million dollars. On a total cost of three hundred and fifteen million, the yield on cost is just over six percent.
+
+MAYA: Is six percent enough?
+
+DEV: It's enough if the finished building trades at a lower cap rate. New, well-located Manhattan rental buildings are valued at roughly a five percent cap rate. Nineteen point one million at five percent is about three hundred and eighty-two million dollars of value. Against a cost of three hundred and fifteen, that's about sixty-seven million dollars of profit. If the market pays a four and three quarters cap, the value is about four hundred and two million. That one percent spread between the yield on cost and the exit cap rate is the developer's margin for risk.
+
+MAYA: Now do it without the tax break.
+
+DEV: This is the most important calculation in the episode. Without four sixty-seven M, the developer doesn't have to set aside affordable units, so all five hundred apartments rent at market. Revenue goes up. But taxes go from one million to ten million. N O I comes out at about fifteen point four million. On the same three hundred and fifteen million of cost, the yield on cost is about four point nine percent, which is no better than buying a finished building. Nobody takes construction risk for that.
+
+MAYA: So the tax break is the whole deal.
+
+DEV: Look at it from the land side, because that's how developers think. They work backwards. They target a yield, say six percent, figure out the most they can spend in total, subtract the construction and financing costs, and what's left is the most they can pay for the building. With the tax break, nineteen point one million divided by six percent is about three hundred and eighteen million of total cost. Subtract two hundred and ten million of conversion and financing costs, and the developer can pay up to about a hundred and eight million for the building. That's why the bid came in at a hundred and five.
+
+MAYA: And without it?
+
+DEV: Fifteen point four million divided by six percent is about two hundred and fifty-six million. Subtract the same two hundred and ten, and the developer can pay about forty-six million for the building. So the tax break is worth about sixty million dollars of value to the bondholders in our sale, without a single dollar going to them directly. That's the policy working through the capital markets. The city gives up about nine million dollars a year in taxes, and in exchange it gets a hundred and twenty-five permanently affordable apartments, plus three hundred and seventy-five market apartments in a neighborhood that had almost no housing.
+
+MAYA: How does the developer finance the conversion?
+
+DEV: With a construction loan, usually from a debt fund, a bank, or an insurance company. Let's say sixty percent of cost, about a hundred and eighty-nine million dollars, at about sofer plus four hundred, so roughly eight percent. The developer puts in about a hundred and twenty-six million of equity. Against the finished value of about three hundred and eighty-two million, that loan is about fifty percent loan to value. That's a comfortable spot for a lender. And the takeout, once the building is leased, can be an agency loan from Fanny May or Freddy Mack, or a life company, at a much lower rate.
+
+MAYA: Let's do the real-world check. Are people actually doing this?
+
+DEV: More than at any time in the city's history. The best known is two twenty-two Broadway in the Financial District. G F P Real Estate and T P G bought the thirty-one story tower from D W S in twenty twenty-four for a hundred and fifty million dollars. That's under two hundred dollars a foot for about seven hundred and seventy thousand square feet. B D T and M S D lent two hundred and eighty-eight million dollars for the construction. It'll have about eight hundred apartments, and it's already leasing under the name Ray. In Midtown, the Vanbarton Group bought six East Forty-Third Street from Emigrant Bank for a hundred and thirty-five million dollars for a conversion into about four hundred and forty apartments, including more than a hundred affordable units, with Brookfield providing a loan of about three hundred million. And on East Forty-Second Street, Bushburg bought three hundred East Forty-Second from the Rudin family for a hundred and sixty million and then got a three hundred and twenty million dollar construction loan to convert it.
+
+MAYA: Those numbers look a lot like ours.
+
+DEV: They're the reason I picked ours. Buy the building at two hundred dollars a foot or less, spend another four hundred or so to convert it, and get to a total cost of five to seven hundred thousand dollars a unit. And the pipeline is large. Developers planned to start about nine and a half million square feet of conversions in New York this year, more than double the year before, partly because of that June deadline.
+
+MAYA: What could go wrong for the developer?
+
+DEV: Three things. One, construction costs. Old buildings hide surprises, asbestos, structural problems, facades that need more work than expected. Two, interest rates. The Fed raised rates again on December ninth, to a range of four to four and a quarter percent, and the ten-year Treasury closed at about four point nine eight percent on Friday. Higher rates make the construction loan more expensive and push up the cap rate on the finished building. If the exit cap rate moves from five percent to five and a half, the value of our building drops from three hundred and eighty-two million to about three hundred and forty-seven, and most of the profit is gone. And three, lease-up. Five hundred apartments is a lot to lease at once, even in Manhattan.
+
+MAYA: And across the river? Is New Jersey doing this too?
+
+DEV: Some, but the math is different. In places like Jersey City or Newark, rents are lower, so the conversion has to be cheaper, and the tools there are mostly local tax deals called pilots, which stands for payments in lieu of taxes, negotiated building by building rather than a citywide program. And in suburban New Jersey office parks, the answer is often to knock the building down and build warehouses or townhouses instead. Conversion is a city solution, for older buildings with good windows near transit.
+
+[MUSIC]
+
+# WRAP — FIVE THINGS TO REMEMBER
+MAYA: Let's wrap up. Five things to remember about office distress and conversions in New York.
+
+DEV: Number one. Manhattan has two office markets. Availability is about thirteen point seven percent and falling, and trophy buildings are nearly full. But office C M B S delinquency is still near twelve percent, at eleven point eight seven in November, and more than sixteen percent of office loans are with a special servicer. Tenants are moving up, not out, and the older buildings they leave behind are where the loans fail.
+
+MAYA: Number two.
+
+DEV: Operating leverage kills office loans. In our Hadley Building, rent fell by about forty percent, but N O I fell by about two thirds, from twenty point one million to six and a half, because the expenses don't leave with the tenants. Add a floating rate and an expensive rate cap, and a sixty percent loan to value loan becomes a point four times coverage loan.
+
+MAYA: Number three.
+
+DEV: The appraisal reduction moves control. Everything owed, minus ninety percent of the new appraisal, is written against the bonds from the bottom up. In our case a hundred and thirty million of reduction wiped out every class below triple A on paper, which cut the advances and handed control to the senior bondholders, the people who would actually bear the loss.
+
+MAYA: Number four.
+
+DEV: The servicer picks the highest recovery in present value terms, not the highest number on paper. Holding and re-leasing had an expected value of about eighty-seven million and needed seventy million of new capital. The conversion buyer paid a hundred and five million in cash. After costs and advances, bondholders got about eighty-eight million, a sixty-four percent loss severity, and even the triple A class lost about a quarter of its principal, just as at seventeen forty Broadway.
+
+MAYA: And number five.
+
+DEV: Conversions work at the right basis, and the tax break sets the basis. At about two hundred and thirty dollars a foot to buy and four hundred and twenty to convert, our five hundred apartments cost six hundred and thirty thousand dollars each, for a yield on cost of about six percent and a value of about three hundred and eighty million at a five percent cap rate. Without four sixty-seven M the developer could pay only about forty-six million for the building instead of a hundred and five. The tax break, plus the rezoning that made the building eligible, is the difference between a deal and no deal.
+
+MAYA: Now the interview line. Someone asks, how would you think about a defaulted loan on an older Manhattan office building?
+
+DEV: Say this: "I'd start with what the building is worth to its best buyer today, which for an older Midtown building with good windows is often a conversion developer, not an office investor. I'd compare that cash price with the present value of holding and re-leasing, including the leasing capital and the downside case, because the trust has to fund every dollar of that. Then I'd run the waterfall, advances first, and look at the appraisal reduction to see which bondholders really control the decision. In New York the conversion bid is set by the four sixty-seven M tax break, so I'd underwrite the developer's residual land value to know where the floor is."
+
+MAYA: That's the answer. Best buyer, hold versus sell, waterfall, control, and the residual land value.
+
+[MUSIC]
+
+# TEASE
+MAYA: Next week, we follow the money one more step. Our conversion developer put in a hundred and twenty-six million dollars of equity. But who wrote those checks, and how does the developer get paid more than its share when the deal works?
+
+DEV: J V waterfalls, promotes, and the economics between the G P and the L P. We'll take the Hadley Building's sixty-seven million dollars of profit and split it, hurdle by hurdle, so you can see exactly why developers love a promote and why investors negotiate so hard over it.
+
+MAYA: Thanks for listening to The CRE Grind. See you next week.
