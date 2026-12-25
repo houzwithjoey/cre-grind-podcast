@@ -90,6 +90,18 @@
    "sounds_like": "pis-KAT-uh-way",
    "ipa": "pˈɪskˈæɾɐwˈeɪ",
    "source": "CRE Grind e06, 2026-12-13"
+  },
+  "SoHo": {
+   "say": "Soho",
+   "sounds_like": "SOH-hoh",
+   "ipa": "sˈoʊhoʊ",
+   "source": "Joey, 2026-12-25"
+  },
+  "NoHo": {
+   "say": "Noho",
+   "sounds_like": "NOH-hoh",
+   "ipa": "nˈoʊhoʊ",
+   "source": "Joey, 2026-12-25 (same pattern as SoHo)"
   }
  }
 }
