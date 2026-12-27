@@ -50,7 +50,7 @@ DEV: Very simple. All the equity goes in on day one, nothing comes out along the
 
 MAYA: So if there were no special deal between the partners, how would that hundred and ninety-three million be divided?
 
-DEV: Ninety and ten, straight down the line. The phrase for that is pari passu, which is Latin for "on equal footing." The LP would get about a hundred and seventy-four million, the GP would get about nineteen, and both would earn the same return, about fifteen point three percent a year.
+DEV: Ninety and ten, straight down the line. The phrase for that is pari passu, which is Latin for "with equal step." Everybody moves together. The LP would get about a hundred and seventy-four million, the GP would get about nineteen, and both would earn the same return, about fifteen point three percent a year.
 
 MAYA: So why would the LP ever agree to anything different?
 

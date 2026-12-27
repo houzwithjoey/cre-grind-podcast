@@ -10,7 +10,7 @@
     "custom_domain": "podcast.houzrealestate.com"
   },
   "ticker": {
-    "as_of": "2026-12-20",
+    "as_of": "2026-12-27",
     "items": [
       {
         "label": "FED FUNDS",
@@ -19,7 +19,7 @@
       },
       {
         "label": "10-YR UST",
-        "value": "4.98%",
+        "value": "5.04% ▲6bp",
         "tone": "bad"
       },
       {
@@ -33,25 +33,18 @@
         "tone": "good"
       },
       {
-        "label": "OFFICE SPECIAL SERVICING (NOV)",
-        "value": "16.47% ▼13bp",
-        "tone": "neutral"
+        "label": "MULTIFAMILY DQ (NOV)",
+        "value": "8.25% ▲16bp",
+        "tone": "bad"
       },
       {
-        "label": "MANHATTAN OFFICE AVAILABILITY (NOV)",
-        "value": "13.7% ▼270bp YoY",
-        "tone": "good"
+        "label": "PRIVATE RE FUNDRAISING (Q3)",
+        "value": "$30.7B ▼35% YoY",
+        "tone": "bad"
       }
     ]
   },
   "upcoming": [
-    {
-      "number": 8,
-      "date": "2026-12-27",
-      "type": "Capital Markets",
-      "title": "JV Waterfalls, Promotes and GP/LP Economics",
-      "season": 1
-    },
     {
       "number": 9,
       "date": "2027-01-03",
@@ -64,6 +57,13 @@
       "date": "2027-01-10",
       "type": "Capital Markets",
       "title": "Ground Leases, 1031 Exchanges and Tax Structuring",
+      "season": 1
+    },
+    {
+      "number": 11,
+      "date": "2027-01-17",
+      "type": "Asset Types",
+      "title": "Alternatives: Self-Storage, Senior Housing, Life Science, SFR",
       "season": 1
     }
   ],
@@ -491,6 +491,71 @@
         [
           "$1,000",
           "Winning credit bid by the lender at the January 2026 foreclosure auction of 750 Lexington Avenue, a 31-story Midtown tower"
+        ]
+      ],
+      "season": 1
+    },
+    {
+      "number": 8,
+      "slug": "e08-jv-waterfalls",
+      "title": "JV Waterfalls, Promotes and GP/LP Economics",
+      "headline": "Who Gets the Next Dollar",
+      "summary": "Two partners own the same building: one earns about 14% a year, the other 28%. We split the $67 million profit on last week's fictional Garment District conversion hurdle by hurdle, then change the timing, the exit cap rate and a few words in the contract to see what happens to the promote. Plus capital calls, sponsor removal, why a promote behaves like an option, and what a lender should check, with current figures from PERE, Cornell and Hodes Weill, BREIT, Brookfield, Prologis and SL Green.",
+      "type": "Capital Markets",
+      "date": "2026-12-27",
+      "audio_file": "cre-grind-e08.mp3",
+      "duration_sec": 2452,
+      "size_bytes": 19618605,
+      "interview_line": "I'd start with alignment. I want to see how much of the co-investment is the sponsor's own cash, and how it compares with the fees they collect along the way. Then I'd run the waterfall in the base case and the downside, to see where the promote sits. If a small move in the exit cap rate wipes it out, I know the sponsor will want to hold on longer than the investor or the lender does. So I'd look at who controls a sale, who has to fund a capital call, and whether the limited partner can step in as a replacement sponsor that the lender has already approved.",
+      "panel": {
+        "title": "Worked example · Hadley Building conversion (fictional), Manhattan: splitting the JV profit",
+        "rows": [
+          [
+            "Equity: LP 90% / GP 10%",
+            "$113.4M / $12.6M"
+          ],
+          [
+            "Sale in year 3, after the loan",
+            "$193M ($67M profit, 15.3% IRR)"
+          ],
+          [
+            "Bucket 1: capital + 8% pref (90/10)",
+            "$158.7M"
+          ],
+          [
+            "Bucket 2: 20% promote to a 12% LP IRR",
+            "$22.9M (LP 72% / GP 28%)"
+          ],
+          [
+            "Bucket 3: 30% promote above that",
+            "$11.4M (LP 63% / GP 37%)"
+          ],
+          [
+            "Promote / LP IRR / GP IRR",
+            "$8.0M / 13.7% / 28.1%"
+          ],
+          [
+            "Promote if sold a year later",
+            "$4.3M"
+          ],
+          [
+            "Promote at a 5.5% exit cap / with full catch-up",
+            "$0 / $13.4M"
+          ]
+        ]
+      },
+      "stats": [
+        [
+          "$30.7B",
+          "Raised by private real estate funds in Q3 2026, down about 35% from a year earlier and the lowest quarter since early 2013 (PERE)"
+        ],
+        [
+          "9.5%",
+          "Institutions' average actual allocation to real estate, against a 10.7% target (Hodes Weill and Cornell, 2026)"
+        ],
+        [
+          "$562.8M",
+          "BREIT's performance participation allocation in the first nine months of 2026, up from $355.0M a year earlier (Form 10-Q)"
         ]
       ],
       "season": 1
