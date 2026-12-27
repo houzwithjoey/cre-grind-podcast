@@ -1,0 +1,429 @@
+# EPISODE 8 — JV Waterfalls, Promotes and GP/LP Economics
+# COLD OPEN
+MAYA: Two people go into the same building. Same deal, same day in, same day out. One of them earns about fourteen percent a year. The other earns about twenty-eight. Nobody cheated, and nobody got lucky. It was all written down before they bought the building.
+
+DEV: And here's the part I like. Take that same building, sell it for the same price, but sell it one year later. The extra money that second person earned gets cut almost in half. Now leave the timing alone, and let the exit cap rate move by half of one percent. The extra money goes to zero.
+
+MAYA: That extra money has a name. It's called the promote. It's how developers and sponsors get rich in real estate, it's what their investors negotiate hardest over, and it explains a lot of behavior that looks strange from the outside.
+
+DEV: Including behavior that lenders should worry about. If you want to know what a sponsor is going to do when a deal gets into trouble, don't ask them. Look at where they sit in the waterfall.
+
+[MUSIC]
+
+# INTRO
+MAYA: Welcome to The CRE Grind, the show where we take one commercial real estate topic per episode and go deep enough that you could talk about it in an interview. I'm Maya.
+
+DEV: And I'm Dev. I spent my career lending on commercial real estate and then working out the loans that went bad. I've gone through a lot of joint venture agreements, usually at the worst possible moment, when the partners had stopped speaking to each other.
+
+MAYA: Last week we left you with a cliffhanger. We took a fictional office tower in the Garment District, the Hadley Building, through a default, a loss, and a sale to a developer who's turning it into five hundred apartments. That developer has sixty-seven million dollars of profit on paper. Today we split it up.
+
+DEV: Hurdle by hurdle. And you don't need to have heard last week's episode. We'll give you everything you need.
+
+MAYA: Here's the plan. Segment one, who's actually in the deal. The general partner, the limited partner, what each one brings, and what the market for that equity looks like right now. Segment two, the waterfall itself, step by step, with real arithmetic. Segment three, what moves the promote, which is time, price, and a few words in the contract that are worth millions. And segment four, what happens when it goes wrong. Capital calls, removal, conflicts, and how a lender should think about all of it.
+
+DEV: There's more math than usual today. But it's all the same move repeated. Fill up one bucket, then let the rest spill into the next.
+
+# SEGMENT 1 — WHO IS IN THE DEAL
+MAYA: Let's start with the people. GP and LP. Everybody uses those letters. What do they mean?
+
+DEV: General partner and limited partner. The GP is the one who does the work. They find the deal, arrange the loan, hire the architect, run the construction, lease the building, and decide when to sell. You'll also hear them called the sponsor, the operator, or the developer. The LP is the one who brings most of the money. That might be a pension fund, an insurance company, an endowment, a private equity real estate fund, or a group of wealthy individuals.
+
+MAYA: And the "limited" part means what?
+
+DEV: Limited liability, and limited control. The LP can lose what it put in, but it's not on the hook for the partnership's debts. In exchange, it doesn't run things day to day. In practice, most of these ventures today are limited liability companies, so the legal words are member and managing member. But everyone still says GP and LP.
+
+MAYA: What does a typical split of the money look like?
+
+DEV: Ninety and ten is the classic one. The LP puts in ninety percent of the equity, the GP puts in ten. You'll see ninety-five and five on larger deals, and eighty and twenty when an investor wants the sponsor to have more at stake.
+
+MAYA: Let's put numbers on it. Set up the Hadley Building for us.
+
+DEV: The total cost to buy the tower and convert it is three hundred and fifteen million dollars. A construction lender puts up sixty percent, which is a hundred and eighty-nine million. That leaves a hundred and twenty-six million of equity. The LP, let's call it a state pension fund, puts in ninety percent. That's a hundred and thirteen point four million. The developer, the GP, puts in ten percent. Twelve point six million.
+
+MAYA: And the building at the end?
+
+DEV: When it's finished and leased, it earns nineteen point one million dollars of NOI. At a five percent cap rate, that's three hundred and eighty-two million of value. Pay back the hundred and eighty-nine million loan, and there's a hundred and ninety-three million left for the partners. They put in a hundred and twenty-six. So the profit is sixty-seven million.
+
+MAYA: And we're keeping it simple on timing.
+
+DEV: Very simple. All the equity goes in on day one, nothing comes out along the way, and the building sells at the end of year three. We're also ignoring selling costs, the same as last week. A real model would run month by month, with equity drawn first and the loan drawn after it. But the logic is identical.
+
+MAYA: So if there were no special deal between the partners, how would that hundred and ninety-three million be divided?
+
+DEV: Ninety and ten, straight down the line. The phrase for that is pari passu, which is Latin for "on equal footing." The LP would get about a hundred and seventy-four million, the GP would get about nineteen, and both would earn the same return, about fifteen point three percent a year.
+
+MAYA: So why would the LP ever agree to anything different?
+
+DEV: Because the GP is doing all the work. And because the LP wants the GP to care about the result, not just about collecting fees. So the LP says, "First, get me my money back with a decent return. After that, I'll give you more than your share." That extra share is the promoted interest. The promote. In a private equity fund, the same idea is called carried interest, or carry.
+
+MAYA: You mentioned fees. Let's not skip those, because I think people underestimate them.
+
+DEV: They do. The GP usually gets paid along the way too. On a deal like this, you might see an acquisition fee of one percent of the purchase price. The building cost a hundred and five million, so that's a bit over a million dollars. A development fee of, say, four percent of the hundred and ninety million construction budget. That's seven point six million. And an asset management fee of one percent a year on the LP's money, which is about three point four million over three years.
+
+MAYA: Add that up.
+
+DEV: About twelve million dollars. We'll assume it's all inside the three hundred and fifteen million budget. Now compare that with what the GP invested, which was twelve point six million.
+
+MAYA: So the GP gets back almost its whole investment in fees, win or lose.
+
+DEV: Before overhead, yes. And I want to be fair here. That fee pays for real people. Running a conversion for three years takes a team. But an investor should always look at the fees next to the co-investment. If the fees are as large as the check, the sponsor's downside is a lot smaller than ten percent makes it sound.
+
+MAYA: And is the ten percent even the GP's own money?
+
+DEV: Good question, and one that lenders should ask too. Often it isn't, at least not all of it. The GP's twelve point six million might be two and a half million of its own cash and ten million raised from friends, family, or a co-GP investor. That's an investor who puts money into the GP's side of the deal and gets a piece of the promote for it.
+
+MAYA: Is that a real market?
+
+DEV: It is, and it's organized. In April, a firm called TriPost Capital Partners announced it was committing more than fifty million dollars alongside Eagle Real Estate Partners, for the GP side of a program buying up to about one and a half billion dollars of apartments. Fifty million of GP money can sit under a lot of buildings, when you only need a small share of each.
+
+MAYA: Run it for our developer. Two and a half million of its own money.
+
+DEV: Let's say the developer puts up twenty percent of the GP check, about two and a half million, and gives its co-GP investors a quarter of the promote. When we finish the waterfall, you'll see the developer ends up with about nine point seven million dollars on two and a half. That's almost four times its money. And its own cash is two percent of the equity in the deal, not ten.
+
+MAYA: Two percent. That's a very different sentence from "the sponsor has ten percent in the deal."
+
+DEV: It's the first thing I'd check.
+
+# SEGMENT 1 continued — THE MARKET
+MAYA: So who has the power right now, the people with the money or the people with the deals?
+
+DEV: The people with the money, and it isn't even a contest. PERE, the trade publication that tracks private real estate funds, counted about thirty point seven billion dollars raised in the third quarter. That's down roughly thirty-five percent from a year earlier, and it's the lowest quarter since early twenty thirteen.
+
+MAYA: The lowest in thirteen years.
+
+DEV: Yes. For the first nine months it's about a hundred and thirty-seven billion, down around thirty-one percent. And a lot of what does get raised goes to a few very large managers. Starwood's latest opportunity fund alone was over ten billion.
+
+MAYA: There was another data point I liked, from Cornell and the advisory firm Hodes Weill. They survey big institutions every year about how much real estate they want to own.
+
+DEV: That's a good one, and it's done with Cornell's Baker Program. A hundred and forty-nine institutions this year. On average they want ten point seven percent of their portfolio in real estate, and they actually have nine and a half. So they're below target by a bit more than a full point, and the gap has widened three years in a row.
+
+MAYA: That sounds like good news. They need to buy.
+
+DEV: It is, eventually. But look at why they're slow. Those same institutions earned about three point three percent on their real estate last year. And the ten-year Treasury just moved above five percent this week. If a pension fund can earn five with no risk, and its real estate made three, a sponsor walking in with a pitch book is going to face some hard questions.
+
+MAYA: And that shows up in the terms.
+
+DEV: It has to. There's no official survey of these terms, so take the ranges as approximate, but the guides that advisors publish put preferred returns mostly between seven and nine percent, with some value-add deals quoted higher, and promotes between twenty and thirty-five percent above the hurdles. When Treasuries were at one and a half percent, an eight percent preferred return was a real achievement. With Treasuries at five, it's only three points of extra return for owning a construction site.
+
+MAYA: So LPs ask for higher hurdles, more co-investment, and lower fees.
+
+DEV: And more control. Let's look at what they're negotiating over.
+
+[MUSIC]
+
+# SEGMENT 2 — THE WATERFALL
+MAYA: Segment two. The waterfall. We have a hundred and ninety-three million dollars sitting in an account at the end of year three. Walk us through it.
+
+DEV: Picture a stack of buckets. Money pours in at the top. When the first bucket is full, it spills into the second, and so on. Each bucket has its own rule for how the partners share it. That's all a waterfall is.
+
+MAYA: What's in ours?
+
+DEV: Three buckets. Bucket one. Everybody gets their money back, plus an eight percent annual return, compounded. That's the preferred return, or the pref. It's shared ninety and ten, no promote. Bucket two. From there until the LP has earned a twelve percent IRR, the GP gets a twenty percent promote. Bucket three. Everything above that, the GP gets a thirty percent promote.
+
+MAYA: Let me stop you on the word preferred, because in episode one we talked about preferred equity. Is this the same thing?
+
+DEV: No, and people mix them up in interviews. Preferred equity is a separate layer of the capital stack. It has a fixed return, it gets paid ahead of all the common equity, and it often has rights to take over. A preferred return is just a hurdle inside the common equity. It says who gets paid first, but nobody guarantees it. If the building doesn't earn it, the LP doesn't get it, and it can't call a default.
+
+MAYA: Great. Bucket one. How much money does it take to fill?
+
+DEV: Take a hundred and twenty-six million and grow it at eight percent for three years. Year one, a hundred and thirty-six million. Year two, about a hundred and forty-seven. Year three, a hundred and fifty-eight point seven. So bucket one holds a hundred and fifty-eight point seven million. That's the hundred and twenty-six of original capital plus thirty-two point seven million of preferred return.
+
+MAYA: And it's shared ninety and ten.
+
+DEV: Right. The LP takes a hundred and forty-two point nine, the GP takes fifteen point nine. So far the GP is being treated just like any other investor.
+
+MAYA: How much is left?
+
+DEV: A hundred and ninety-three, minus a hundred and fifty-eight point seven, leaves thirty-four point three million. That's the money everyone has been fighting about.
+
+MAYA: Bucket two. Until the LP hits twelve percent.
+
+DEV: So first, what does the LP need for twelve percent? It put in a hundred and thirteen point four million. Grow that at twelve percent for three years and you get a hundred and fifty-nine point three million. It already has a hundred and forty-two point nine from the first bucket. So it needs about sixteen and a half million more.
+
+MAYA: But the LP doesn't get every dollar in this bucket.
+
+DEV: No, and this is where people slip. The promote is twenty percent. That comes off the top and goes to the GP. The other eighty percent is shared by the partners according to their investment, ninety and ten. So the LP gets ninety percent of eighty percent, which is seventy-two cents of each dollar. The GP gets twenty cents of promote, plus eight cents as an investor. Twenty-eight cents.
+
+MAYA: So seventy-two and twenty-eight.
+
+DEV: Right. Now, if the LP needs sixteen and a half million, and it gets seventy-two cents on the dollar, the bucket has to hold about twenty-two point nine million. Sixteen and a half to the LP, the rest to the GP. And inside the GP's part, the pure promote is twenty percent of the bucket. About four point six million.
+
+MAYA: What's left for bucket three?
+
+DEV: Thirty-four point three, minus twenty-two point nine, leaves eleven point four million. Here the promote is thirty percent. That's three point four million to the GP off the top. The other seventy percent is shared ninety and ten, so the LP gets sixty-three cents on the dollar, about seven point two million.
+
+MAYA: Okay. Add it all up.
+
+DEV: The promote is four point six plus three point four. Eight million dollars. In total, the LP walks away with a hundred and sixty-six and a half million on its hundred and thirteen point four. That's about one point four seven times its money, and a thirteen point seven percent IRR. The GP walks away with twenty-six and a half million on its twelve point six. That's two point one times its money, and an IRR of about twenty-eight percent.
+
+MAYA: And there's our cold open. Fourteen percent and twenty-eight percent, same building.
+
+DEV: And notice the building itself earned fifteen point three. The LP gave up about one point six points of return a year to pay for the promote. That gap, between the deal's return and the LP's return, is called the promote drag, or the gross to net spread. When a sponsor shows you a return, your first question should be whether it's before or after the promote, and before or after fees.
+
+MAYA: So the eight million is about twelve percent of the sixty-seven million profit. That's less than I expected, for a twenty and thirty percent promote.
+
+DEV: That's a really useful observation. The headline percentage only applies above the hurdle. About half the profit in this deal sat in bucket one, where there's no promote at all. So a twenty percent promote over an eight percent hurdle isn't twenty percent of the profit.
+
+# SEGMENT 2 continued — THE CATCH-UP AND THE LANGUAGE
+MAYA: Is there a version where it is?
+
+DEV: Yes. It's called a catch-up. It's very common in funds, and less common in single-building ventures. With a catch-up, once the LP has its preferred return, the GP gets all of the next dollars, or half of them, until it has caught up to its full share of all the profit. After that, they share eighty and twenty.
+
+MAYA: Run it on the Hadley Building.
+
+DEV: Preferred return paid out, thirty-two point seven million. With a full catch-up, the next eight point two million all goes to the GP. At that point the GP has twenty percent of all the profit distributed so far. From then on, it takes twenty percent of every dollar. So its promote is simply twenty percent of the whole sixty-seven million. Thirteen point four million.
+
+MAYA: Against eight million without it.
+
+DEV: Five point four million dollars, for one paragraph. And both term sheets could honestly say "eight percent pref and a twenty percent promote" on the front page.
+
+MAYA: Is there a well-known example with a catch-up?
+
+DEV: The biggest one is public. Blackstone's non-traded real estate trust, the one everybody calls B-REIT. Its offering terms give the manager twelve and a half percent of the total return each year, as long as investors earn at least five percent, with a catch-up, and with a high water mark, which means the manager has to make up earlier losses before it earns again. In the first nine months of this year, that allocation came to about five hundred and sixty-three million dollars, according to its quarterly filing. That's up from three hundred and fifty-five million a year earlier. And it's on top of about five hundred and thirty million of management fees.
+
+MAYA: So the incentive piece was larger than the management fee.
+
+DEV: It was. That's a promote on a whole company. Same bucket logic, different scale.
+
+MAYA: You said people slip on the seventy-two and twenty-eight. What's the other way to describe it?
+
+DEV: This trips up experienced people. Someone says, "It's an eighty-twenty split after the pref." Do they mean a twenty percent promote, and then ninety and ten on the rest? Or do they mean the LP gets eighty cents and the GP gets twenty cents in total, including the GP's share as an investor? In the first case, the LP gets seventy-two cents. In the second, it gets eighty.
+
+MAYA: On ten million dollars, that's eight hundred thousand.
+
+DEV: Exactly. And in the second version, the true promote is only about eleven percent, not twenty. So never settle for the shorthand. Ask one question. "Out of the next dollar, how many cents does the LP get?" That answer can't be misunderstood.
+
+MAYA: I'm going to steal that. "Out of the next dollar, how many cents does the LP get?"
+
+DEV: Please do. It makes you sound like you've done this before.
+
+[MUSIC]
+
+# SEGMENT 3 — WHAT MOVES THE PROMOTE
+MAYA: Segment three. What moves the promote. You teased this at the top. One extra year, same price.
+
+DEV: Same hundred and ninety-three million, but it arrives at the end of year four instead of year three. Maybe the building department was slow, or lease-up dragged. Profit is still sixty-seven million. What changes?
+
+MAYA: The preferred return keeps growing.
+
+DEV: Right. Bucket one gets bigger every day. After four years at eight percent, it holds a hundred and seventy-one point four million, instead of a hundred and fifty-eight point seven. So only twenty-one and a half million spills over, instead of thirty-four. And the LP never reaches twelve percent, so bucket three stays empty. The promote is twenty percent of twenty-one and a half. About four point three million.
+
+MAYA: Down from eight.
+
+DEV: Down forty-six percent. The LP's IRR falls from thirteen point seven to ten point six. But here's the odd part. The LP actually gets more dollars. A hundred and sixty-nine point eight million, instead of a hundred and sixty-six and a half.
+
+MAYA: Because the GP got less.
+
+DEV: Right. Same pie, bigger slice for the LP, but a year late. That's why this structure works as an incentive. Delay hurts the GP immediately, and in a way the GP feels.
+
+MAYA: Now the cap rate.
+
+DEV: This one's brutal. Go back to a three-year sale, but the exit cap rate is five and a half percent instead of five. Nineteen point one million of NOI is now worth about three hundred and forty-seven million. Pay off the loan and there's a hundred and fifty-eight point three million for the partners.
+
+MAYA: And bucket one needs a hundred and fifty-eight point seven.
+
+DEV: So it doesn't even fill. The promote is zero. The deal still made thirty-two million dollars of profit. Everyone earned about seven point nine percent a year. And the GP's extra compensation for three years of work is nothing.
+
+MAYA: Half a point on the cap rate. And in between?
+
+DEV: At five and a quarter, the promote is about three point two million. At five, eight million. At four and three quarters, it jumps to about fourteen million. So let me line those up. Five and a half, zero. Five and a quarter, three. Five, eight. Four and three quarters, fourteen.
+
+MAYA: So it behaves like an option.
+
+DEV: It's exactly an option. The preferred return is the strike price. Below it, the promote is worthless. Above it, it climbs quickly. And what do we know about people who own options?
+
+MAYA: They like volatility.
+
+DEV: They love it. Hold that thought, because it matters a lot in segment four.
+
+# SEGMENT 3 continued — THE WORDS THAT MATTER
+MAYA: Before we get there, let's do the contract language. You said a few words are worth millions. What should someone look for?
+
+DEV: Four things. The first is the hurdle itself. Is it an IRR, or a multiple of the money invested, or both?
+
+MAYA: Why does that matter?
+
+DEV: Because an IRR rewards speed. Imagine a sponsor sells after one year with a twenty percent gain. The IRR is twenty percent, which clears every hurdle we have. But the LP only made one point two times its money, and now it has to go find another deal. So LPs often ask for both tests. Say, the greater of a twelve percent IRR and one and a half times their money.
+
+MAYA: Does that change our deal?
+
+DEV: It does. Our LP got about one point four seven times its money, so it never reaches one and a half. With the double test, the thirty percent bucket never opens. The promote falls from eight million to about six point nine. A bit more than a million dollars, for a few extra words.
+
+MAYA: Second?
+
+DEV: How the preferred return is calculated. Compounded or simple. Our pref, compounded once a year, was thirty-two point seven million. At simple interest it'd be thirty point two. Two and a half million dollars of difference in the size of bucket one. Some agreements compound monthly, which pushes it up a little further.
+
+MAYA: Third?
+
+DEV: Whether deals are crossed. This is the big one when the same partners do several deals together, which is called a programmatic joint venture.
+
+MAYA: Give me an example.
+
+DEV: Suppose our pension fund and our developer also do a warehouse outside Dallas. Sixty million of equity, same ninety and ten. It goes badly, and after three years they get only thirty million back. They lose half. Meanwhile the Hadley Building makes sixty-seven million. If each deal has its own waterfall, the GP collects its eight million promote on Hadley, and simply takes its share of the loss on Dallas.
+
+MAYA: And the LP is annoyed.
+
+DEV: The LP is furious, because it paid a bonus to a partner whose two deals, taken together, made thirty-seven million on a hundred and eighty-six million invested. Over three years that's about six point two percent a year. Below the pref. If the deals are crossed, meaning they go through one combined waterfall, the promote is zero.
+
+MAYA: Eight million or nothing.
+
+DEV: On one word. In the fund world, people call the deal-by-deal version an American waterfall, and the whole-fund version a European waterfall. In the American one, the LP gets its protection from a clawback. If the GP was paid a promote early, and later deals lose money, the GP has to give some of it back.
+
+MAYA: How good is a clawback, really?
+
+DEV: As good as the person who signed it. The money has usually been distributed to individuals, they've paid tax on it, and they've bought a house. So LPs ask for personal guarantees, or for part of the promote to sit in escrow until the end.
+
+MAYA: And the fourth thing?
+
+DEV: When the promote gets paid. At a sale, or along the way from a refinancing. And whether it's real cash or a number on paper. The large managers show you that difference nicely. On its third quarter call, Brookfield said it had about thirteen billion dollars of accumulated carried interest that it hasn't realized yet, on a gross basis. What it actually realized into income in the quarter, after costs, was two hundred and twenty-two million.
+
+MAYA: Thirteen billion on paper, two hundred and twenty-two million in the quarter.
+
+DEV: They expect that to pick up next year as they sell assets. But that's the state of the whole industry. A lot of promote has been earned on a spreadsheet, and it's waiting for a buyer.
+
+MAYA: And Prologis?
+
+DEV: The largest warehouse owner in the world runs funds for other investors and earns promotes on them. For twenty twenty-six its guidance assumes no net promote income at all. In the third quarter the line was actually a small expense, about ten million dollars. That's why its earnings release shows funds from operations with and without promotes. Analysts don't want to pay a steady multiple for something that might show up once every few years.
+
+MAYA: What about tax? People argue about carried interest every election.
+
+DEV: One sentence, and then see a tax adviser. Under current law, promote on assets held more than three years generally gets long-term capital gains treatment, and much of the gain from selling rental real estate falls under a separate rule that's treated more favorably still. We'll do real estate tax properly in episode ten.
+
+[MUSIC]
+
+# SEGMENT 4 — WHEN IT GOES WRONG
+MAYA: Segment four. When it goes wrong. Start with the most common problem. The deal needs more money.
+
+DEV: The construction crew opens up the walls of the Hadley Building and finds asbestos nobody expected, and the facade needs far more work. The overrun is fourteen million dollars. The lender won't increase the loan. In fact, the lender stops funding until the budget is back in balance. So the partners get a capital call.
+
+MAYA: Ninety and ten?
+
+DEV: Twelve point six million from the LP and one point four from the GP. Now suppose the GP can't pay its one point four million, because it has three other deals in trouble. What happens?
+
+MAYA: The LP covers it?
+
+DEV: It usually can, and the agreement says what it gets in return. There are two standard remedies. The first is a partner loan. The LP lends the GP's share at a high rate, often in the mid to high teens, and it's repaid before the GP sees another dollar.
+
+MAYA: And the second?
+
+DEV: Dilution. The GP's ownership shrinks. If you do it straight, the GP has twelve point six million out of a hundred and forty million of total equity. Nine percent. But most agreements add a penalty. For every dollar you miss, you lose one and a half dollars' worth of ownership. The shortfall was one percent of the total, so the GP drops by one and a half points. From ten percent to eight and a half.
+
+MAYA: And what does the overrun do to the promote?
+
+DEV: Assume the partners do fund it together, and to keep it simple, that it all went in at the start. Equity goes from a hundred and twenty-six million to a hundred and forty. The building still sells for the same price. Profit drops to fifty-three million. The deal's IRR drops from about fifteen percent to about eleven. And the promote drops from eight million to three point three.
+
+MAYA: So a fourteen million dollar overrun costs the GP almost five million of promote.
+
+DEV: And many LPs go further. They'll say that if the overrun was the developer's fault, the GP pays for it alone and gets no credit for it in the waterfall. That's a cost overrun guarantee, and it sits right next to the completion guarantee that the lender already has.
+
+MAYA: What does it look like when nobody answers the capital call?
+
+DEV: We've watched that happen this year. The Real Deal has covered a large Dallas apartment sponsor called S Two Capital. In January it asked investors in its private REIT for seventy million dollars, and got about thirty. Then in July it told investors in a separate vehicle, its first value-add fund, which The Real Deal describes as a four hundred million dollar fund, that no capital would be coming back. Not to the limited partners, and not to the preferred equity either.
+
+MAYA: So even the investors who were ahead of the common equity got nothing.
+
+DEV: That was the notice. Then the firm went out to raise a new vehicle to buy twenty-six properties from its own earlier funds. It said it would waive the acquisition, construction management and asset management fees, and it disclosed that being on both sides of the sale is a conflict. That's a hard position for everyone in it.
+
+MAYA: From a waterfall point of view, what's the lesson?
+
+DEV: That a new vehicle resets the waterfall. When the old investors have lost everything, the old promote is worthless too. In a new one, everyone starts from a fresh hurdle. That can be healthy, because you want the person running the building to have a reason to show up. But an investor should ask who sets the price, and what the old investors get.
+
+# SEGMENT 4 continued — THE OPTION PROBLEM
+MAYA: Let's go back to your option. The GP likes volatility. Show me the problem.
+
+DEV: Year three. Someone offers a price that would give the partners a hundred and fifty-eight million. At that price, bucket one doesn't quite fill, so the promote is zero. The alternative is to wait a year. Let's say there's a fifty-fifty chance. Either the market improves and they get a hundred and ninety-three, or it gets worse and they get a hundred and twenty-three.
+
+MAYA: The average of those two is a hundred and fifty-eight. The same number.
+
+DEV: The same number, a year later, with a lot more risk. So for the deal as a whole, waiting is a bad idea. You're taking risk and getting paid nothing for it.
+
+MAYA: But for the GP?
+
+DEV: If they sell today, the promote is zero. If they wait and it goes badly, the promote is also zero. If they wait and it goes well, the promote is four point three million. So waiting is worth about two million dollars of expected promote to the GP. Meanwhile, the LP's expected payout goes from a hundred and forty-two point two million today to about a hundred and forty point three, a year later.
+
+MAYA: So the GP says, "Let's be patient, the market is coming back," and it might even believe it.
+
+DEV: It probably does believe it. I've sat across from a lot of sponsors who said exactly that, and they weren't lying. But I always knew what the option was worth to them. The same math runs the other way when the promote is deep in the money. Then the GP wants to sell quickly and lock it in, even when holding might be better for the LP.
+
+MAYA: So how do LPs protect themselves?
+
+DEV: With control rights. The first layer is major decisions. The GP runs the building, but it needs the LP's consent to sell, refinance, change the budget, sign a big lease, or hire its own affiliate. The second layer is exit rights. After a certain date, either partner can force a sale. Or there's a buy-sell, where one partner names a price and the other chooses whether to buy or sell at that price.
+
+MAYA: I love the buy-sell. It's one kid cutting the cake and the other choosing the slice.
+
+DEV: It's the same idea, with one flaw. It favors the partner with more cash. If the pension fund names a price, the developer may not be able to raise a hundred million in sixty days. So good GPs negotiate more time, or a right of first offer instead.
+
+MAYA: And the third layer?
+
+DEV: Removal. If the GP commits fraud, or misappropriates money, or breaks the agreement in a serious way, the LP can remove it as manager. That's removal for cause. The fight is over the promote. For cause, the GP often loses some or all of it. Some LPs also negotiate removal without cause, or removal if the deal misses certain targets, and then the GP usually keeps what it had already earned up to that day.
+
+MAYA: The law firm Torys wrote about this. They said that limited partners have been using forced sales and removal more often, as relationships got strained.
+
+DEV: And they made a point that lenders should underline. You can't just swap out the sponsor. The loan documents almost always treat that as a change of control, which needs the lender's consent. And the sponsor is usually the guarantor on the loan. So the LP has to bring a replacement guarantor that the lender accepts.
+
+# SEGMENT 4 continued — THE LENDER'S VIEW
+MAYA: Let's finish there. You're the lender. The hundred and eighty-nine million is your money. The waterfall sits entirely below you. Why do you care how they split it?
+
+DEV: Because it tells me how they'll behave. I want to know five things. One, how much of the GP's money is really its own. We saw that ten percent can turn out to be two. Two, who can make decisions, and whether I'll end up in the middle of a deadlock. Three, who has to fund a capital call, and whether they have the cash. A pension fund with a ninety percent interest and no obligation to put in more isn't really support.
+
+MAYA: Four?
+
+DEV: Four, whether the LP can step in. If the sponsor falls apart, I'd much rather have a well-capitalized LP take over in thirty days than spend two years in a New York foreclosure. So I'll often approve the LP in advance as a permitted replacement. That's a benefit for both of us.
+
+MAYA: And five?
+
+DEV: Where the promote is today. If it's worth something, the sponsor will answer the phone at midnight. If it's hopelessly under water, the sponsor is working for fees, and it has other deals. In a workout, sometimes the smartest thing is to let the sponsor earn a small new promote, behind my recovery. People call it a hope note, or a back-end participation. I've seen a one million dollar incentive save ten million dollars of loan.
+
+MAYA: So the lender ends up designing a waterfall of its own.
+
+DEV: That's what a workout is. You're deciding who gets the next dollar, and making sure the person holding the keys has a reason to create it.
+
+MAYA: One more market example before we wrap. Not every joint venture is ninety and ten.
+
+DEV: No. Look at what SL Green did this month. It bought three fifty Madison Avenue together with Mori Building, the big Japanese developer, as part of a site for a tower of about one point eight million square feet. SL Green owns fifty-one percent and Mori owns forty-nine. And SL Green is the development and leasing manager.
+
+MAYA: So that's closer to a partnership of equals.
+
+DEV: In ownership, yes. They didn't publish the waterfall, so we don't know if there's a promote. But one partner is running the job, and partners who run the job normally get paid for it, in fees, in promote, or both. And there's a middle version too. Apartment Income REIT has a venture where it owns thirty percent, but its filings say it's entitled to fifty percent of the operating cash flow. That's extra economics for the operating partner, just without a bucket diagram.
+
+MAYA: So whenever ownership and cash flow don't match, somebody is being paid for something.
+
+DEV: That's the whole episode in one line.
+
+[MUSIC]
+
+# WRAP — FIVE THINGS TO REMEMBER
+MAYA: Let's wrap up. Five things to remember about waterfalls and promotes.
+
+DEV: Number one. The promote is extra profit above a hurdle, not a share of all the profit. In our deal, the LP put in ninety percent and the GP put in ten. After an eight percent preferred return, the GP earned a promote of about eight million dollars, which was twelve percent of the profit. The building earned about fifteen percent a year, the LP about fourteen, and the GP twenty-eight.
+
+MAYA: Number two.
+
+DEV: Time and price hit the promote first. One year of delay cut it from eight million to about four point three. Half a point on the exit cap rate cut it to zero, even though the deal still made thirty-two million dollars.
+
+MAYA: Number three.
+
+DEV: The words matter as much as the percentages. A full catch-up raised the promote from eight million to thirteen point four. Crossing it with one bad deal took it to nothing. So ask how many cents of the next dollar the LP gets, whether the hurdle is an IRR or a multiple, and whether the deals are crossed.
+
+MAYA: Number four.
+
+DEV: Look at what the sponsor really has at stake. Set the fees next to the co-investment, and ask whose money the co-investment is. In our example, the fees were about twelve million against a check of twelve point six, and the developer's own cash could be as little as two percent of the equity.
+
+MAYA: And number five.
+
+DEV: A promote is an option, and options change behavior. A sponsor whose promote is just out of the money wants to wait. A sponsor whose promote is hopeless may stop trying. Lenders and LPs should always know which one they're dealing with, and make sure they have the control rights to act on it.
+
+MAYA: Now the interview line. Someone asks, how do you evaluate the sponsor's side of a joint venture?
+
+DEV: Say this: "I'd start with alignment. I want to see how much of the co-investment is the sponsor's own cash, and how it compares with the fees they collect along the way. Then I'd run the waterfall in the base case and the downside, to see where the promote sits. If a small move in the exit cap rate wipes it out, I know the sponsor will want to hold on longer than the investor or the lender does. So I'd look at who controls a sale, who has to fund a capital call, and whether the limited partner can step in as a replacement sponsor that the lender has already approved."
+
+MAYA: That's the answer. Alignment, waterfall, control, and who writes the next check.
+
+[MUSIC]
+
+# TEASE
+MAYA: Next week, we go to the biggest property type of them all. Apartments.
+
+DEV: Multifamily. We'll look at how Fannie Mae and Freddie Mac actually lend, what rent regulation does to a building's value in New York and New Jersey, and when Texas finally works through all those new apartments. It's also where C M B S delinquency went up in November, to about eight and a quarter percent, even as the overall rate went down, so we'll talk about why.
+
+MAYA: Thanks for listening to The CRE Grind. See you next week.

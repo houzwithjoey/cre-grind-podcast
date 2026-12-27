@@ -17,6 +17,7 @@ SR = 24000
 
 # Spoken forms for terms the TTS would mangle.
 PRON = {
+    r"\bB-REIT\b": "bee-reet",  # Blackstone's non-traded REIT; must run before the general REIT rule
     r"\bCMBS\b": "C M B S", r"\bCRE\b": "C R E", r"\b467-m\b": "four sixty-seven M", r"\b485-x\b": "four eighty-five X", r"\bGIC\b": "G I C", r"\bTPG\b": "T P G", r"\bMSD\b": "M S D", r"\bBDT\b": "B D T", r"\bBNY\b": "B N Y", r"\bPAC\b": "pack", r"\bSoMA\b": "Soma", r"\bWrey\b": "Ray", r"CetraRuddy": "Cetra Ruddy", r"Fudosan": "Foo-doh-sahn",  r"\bMTA\b": "M T A", r"\bKKR\b": "K K R", r"\bPIMCO\b": "pim co", r"\bQTS\b": "Q T S", r"L'Oréal": "Lor-ee-al", r"\bCBRE\b": "C B R E", r"\bKBRA\b": "K B R A", r"\bHUD\b": "H U D", r"\bREITs?\b": lambda m: "reets" if m.group(0).endswith("s") else "reet",
     r"\bDSCR\b": "D S C R", r"\bLTV\b": "L T V", r"\bLTC\b": "L T C", r"\bNOI\b": "N O I", r"\bIRR\b": "I R R",
     r"\bSOFR\b": "sofer", r"\bCLOs?\b": lambda m: "C L Os" if m.group(0).endswith("s") else "C L O",
@@ -36,6 +37,7 @@ PRON = {
     r"\bNareit\b": "Nair-eet", r"\bPrologis\b": "Pro-low-jis", r"\bAffinius\b": "Af-fin-ee-us", r"\bVeris\b": "Vair-iss", r"\bMack Cali\b": "Mack Callie",
     r"\bAvalonBay\b": "Avalon Bay", r"\bEBITDA\b": "E B I T D A", r"\bGAAP\b": "gap", r"\bBXP\b": "B X P", r"\bAI\b": "A I", r"\bEquinix\b": "Eck-win-icks",
     r"\bDCF\b": "D C F", r"\bABS\b": "A B S", r"\bPUE\b": "P U E", r"\bGPUs?\b": lambda m: "G P Us" if m.group(0).endswith("s") else "G P U", r"\bAWS\b": "A W S", r"\bPJM\b": "P J M", r"\bERCOT\b": "Er-cot", r"\bBXDC\b": "B X D C", r"\bARD\b": "A R D", r"\bMW\b": "megawatts", r"\bkW\b": "kilowatts", r"\bGW\b": "gigawatts", r"\bMWh\b": "megawatt hours", r"\bIT\b": "I T", r"\bOpenAI\b": "Open A I", r"\bOM\b": "O M", r"\bNCF\b": "N C F", r"\bSF\b": "square feet", r"\bpsf\b": "per square foot", r"\bYoY\b": "year over year", r"\bGFP\b": "G F P", r"\bDWS\b": "D W S", r"\bHRR\b": "H R R", r"\bAMI\b": "A M I", r"\bPILOTs?\b": lambda m: "pilots" if m.group(0).endswith("s") else "pilot", r"\bMSMX\b": "Midtown South rezoning", r"\bARA\b": "appraisal reduction amount",
+    r"\bGPs\b": "G P's", r"\bLPs\b": "L P's", r"\bJVs?\b": lambda m: "J V's" if m.group(0).endswith("s") else "J V", r"\bPERE\b": "P E R E", r"\bSL Green\b": "S L Green",
 }
 
 _LEX = os.path.join(os.path.dirname(os.path.abspath(__file__)), "pronunciations.json")
